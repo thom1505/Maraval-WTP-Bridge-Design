@@ -1,0 +1,35 @@
+﻿# Confidential and raw data
+/Private_Data/
+/02_Survey_Data/*
+!/02_Survey_Data/.gitkeep
+.env
+.env.*
+*.pem
+*.key
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Large GIS and hydraulic model files
+*.tif
+*.tiff
+*.hdf
+*.h5
+*.gpkg
+*.gdb/
+
+# Temporary files
+*.tmp
+*.bak
+*.log
+~$*
+Thumbs.db
+.DS_Store
+
+# Software output
+*.out
+*.dss
