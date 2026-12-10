@@ -10,9 +10,60 @@
 **Engineering project:** Rheal Thomas  
 **Study area:** Maraval, Trinidad and Tobago  
 **Last updated:** 9 December 2026  
-**Current stage:** Preliminary GIS and catchment assessment
+**Current stage:** Preliminary GIS and hydrological assessment
 
 > **PRELIMINARY — NOT FOR CONSTRUCTION.** Internal computational checks have been completed for the selected catchment; physical verification and engineering design remain outstanding.
+
+
+<!-- HYDROLOGY_CHECKPOINT_START -->
+
+## Latest Hydrological Research
+
+| Research Indicator | Result |
+|---|---:|
+| Catchment area | 13.1076 km2 |
+| Outlet candidates tested | 29 |
+| Maximum outlet sensitivity | 1.188% |
+| Tree cover | 78.085% |
+| Built-up area | 13.125% |
+| Soil groups D and D/D | 97.062% |
+| Reference Curve Number | 81.007 |
+| Rainfall-runoff experiments | 24 |
+| Time of concentration | 48.67-68.13 minutes |
+| Reference basin lag | 37.39 minutes |
+
+### Figure 04 - Outlet Sensitivity
+
+![Outlet sensitivity](03_GIS_Mapping/Hydrological_Atlas/04_Maraval_Outlet_Sensitivity.png)
+
+### Figure 05 - Land Cover
+
+![Land cover](03_GIS_Mapping/Hydrological_Atlas/05_Maraval_Land_Cover.png)
+
+### Figure 06 - Hydrological Soil Groups
+
+![Hydrological soils](03_GIS_Mapping/Hydrological_Atlas/06_Maraval_Hydrological_Soils.png)
+
+### Figure 07 - Spatial Curve Number
+
+![Curve Number](03_GIS_Mapping/Hydrological_Atlas/07_Maraval_Reference_Curve_Number.png)
+
+### Figure 08 - Rainfall-Runoff Sensitivity
+
+![Runoff sensitivity](03_GIS_Mapping/Hydrological_Atlas/08_Maraval_Rainfall_Runoff_Sensitivity.png)
+
+### Figure 09 - Catchment Response Time
+
+![Response time](03_GIS_Mapping/Hydrological_Atlas/09_Maraval_Response_Time_Comparison.png)
+
+## Technical Documentation
+
+[Complete Hydrological Research Report](03_GIS_Mapping/Hydrological_Atlas/README.md)
+
+Results remain preliminary. Physical validation,
+design rainfall and hydraulic assessment are outstanding.
+
+<!-- HYDROLOGY_CHECKPOINT_END -->
 
 ## Project overview
 
