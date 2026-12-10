@@ -9,245 +9,245 @@
 
 **Engineering project:** Rheal Thomas  
 **Study area:** Maraval, Trinidad and Tobago  
-**Last updated:** 9 December 2026  
-**Current stage:** Preliminary GIS and hydrological assessment
+**Research checkpoint:** 9 December 2026  
+**Current stage:** Preliminary GIS and hydrological assessment; design rainfall acquisition next.
 
-> **PRELIMINARY — NOT FOR CONSTRUCTION.** Internal computational checks have been completed for the selected catchment; physical verification and engineering design remain outstanding.
+> **PRELIMINARY — NOT FOR CONSTRUCTION.** Internal computational checks are complete for the selected basin. Independent physical verification and engineering design remain outstanding.
 
+## 1. Project overview
 
-<!-- HYDROLOGY_CHECKPOINT_START -->
+This project develops an integrated engineering assessment for a proposed bridge crossing over the Maraval River providing access towards the Maraval Water Treatment Plant. The objective is to establish an evidence-based design that considers flood conveyance, hydraulic performance, structural safety, durability and access requirements.
 
-## Latest Hydrological Research
+The investigation progresses from watershed characterization and rainfall-runoff analysis to hydraulic modelling, bridge opening and deck elevation assessment, scour and foundation investigation, structural design and construction documentation.
 
-| Research Indicator | Result |
-|---|---:|
-| Catchment area | 13.1076 km2 |
-| Outlet candidates tested | 29 |
-| Maximum outlet sensitivity | 1.188% |
-| Tree cover | 78.085% |
-| Built-up area | 13.125% |
-| Soil groups D and D/D | 97.062% |
-| Reference Curve Number | 81.007 |
-| Rainfall-runoff experiments | 24 |
-| Time of concentration | 48.67-68.13 minutes |
-| Reference basin lag | 37.39 minutes |
-
-### Figure 04 - Outlet Sensitivity
-
-![Outlet sensitivity](03_GIS_Mapping/Hydrological_Atlas/04_Maraval_Outlet_Sensitivity.png)
-
-### Figure 05 - Land Cover
-
-![Land cover](03_GIS_Mapping/Hydrological_Atlas/05_Maraval_Land_Cover.png)
-
-### Figure 06 - Hydrological Soil Groups
-
-![Hydrological soils](03_GIS_Mapping/Hydrological_Atlas/06_Maraval_Hydrological_Soils.png)
-
-### Figure 07 - Spatial Curve Number
-
-![Curve Number](03_GIS_Mapping/Hydrological_Atlas/07_Maraval_Reference_Curve_Number.png)
-
-### Figure 08 - Rainfall-Runoff Sensitivity
-
-![Runoff sensitivity](03_GIS_Mapping/Hydrological_Atlas/08_Maraval_Rainfall_Runoff_Sensitivity.png)
-
-### Figure 09 - Catchment Response Time
-
-![Response time](03_GIS_Mapping/Hydrological_Atlas/09_Maraval_Response_Time_Comparison.png)
-
-## Technical Documentation
-
-[Complete Hydrological Research Report](03_GIS_Mapping/Hydrological_Atlas/README.md)
-
-Results remain preliminary. Physical validation,
-design rainfall and hydraulic assessment are outstanding.
-
-<!-- HYDROLOGY_CHECKPOINT_END -->
-
-## Project overview
-
-This project develops an integrated engineering assessment for a proposed bridge crossing over the Maraval River providing access towards the Maraval Water Treatment Plant. The work establishes a structured progression from terrain and drainage analysis through hydrological modelling, hydraulic assessment, scour evaluation, foundation and structural design.
-
-The objective is to support an evidence-based design that considers flood conveyance, hydraulic performance, structural safety, durability and access requirements. Design flood discharge, bridge opening, deck elevation and foundation conditions have not yet been established.
-
-## Project at a glance
+## 2. Engineering results at a glance
 
 | Engineering indicator | Preliminary result |
 |---|---:|
-| Contributing catchment area | **13.1076 km²** |
-| Catchment area | 1,310.76 ha |
-| Terrain grid resolution | 30 m |
-| Catchment cells | 14,564 |
+| **Terrain and catchment** | |
+| Contributing catchment area | **13.1076 km² (1,310.76 ha)** |
+| Terrain grid / catchment cells | 30 m / 14,564 |
 | Raster-derived perimeter | 20.82 km |
-| Minimum surface elevation | 52.24 m |
-| Maximum surface elevation | 653.63 m |
-| Mean surface elevation | 256.36 m |
+| Minimum / maximum surface elevation | 52.24 / 653.63 m |
 | Catchment relief | 601.40 m |
-| Mean terrain slope | 39.54% |
-| Median terrain slope | 38.73% |
-| Maximum terrain slope | 164.85% |
-| Longest modelled drainage path | **7.328 km** |
-| Longitudinal profile cells | 208 |
-| Elevation drop along longest path | 590.41 m |
-| Flow-path endpoint gradient | 8.06% |
-| Computational drainage connectivity | **100%** |
-| Negative accumulation cells within basin | 0 |
-| Engineering map sheets | 3 |
-| Internal computational verification | Completed for selected basin |
-| Physical outlet and survey verification | Outstanding |
-| Design flood and structural design | Not yet established |
+| Mean / median terrain slope | 39.54 / 38.73% |
+| Longest modelled drainage path | 7.328 km |
+| Flow-path elevation drop / endpoint gradient | 590.41 m / 8.057% |
+| **Outlet sensitivity** | |
+| Candidate cells tested / screened | 29 / 5 |
+| Screened catchment area range | 12.9519–13.1328 km² |
+| Maximum absolute area variation | 1.188% |
+| **Land cover and soils** | |
+| Tree cover / built-up / grassland | 78.085 / 13.125 / 8.743% |
+| Shrubland / bare or sparse vegetation | 0.036 / 0.011% |
+| Hydrological soil group C | 2.938% |
+| Hydrological soil group D | 84.215% |
+| Hydrological soil group D/D | 12.848% |
+| Combined group D and D/D | 97.062% |
+| **Runoff and catchment response** | |
+| Lower / reference / upper weighted Curve Number | 78.127 / 81.007 / 85.378 |
+| Hypothetical rainfall-runoff comparisons | 24 |
+| Reference direct runoff at 150 mm hypothetical rainfall | 96.723 mm / 1,267,801 m³ |
+| Empirical time of concentration | 48.67–68.13 min |
+| Empirical basin lag | 29.20–40.88 min |
+| Reference NRCS basin lag | 37.39 min |
+| **Documentation** | |
+| Published engineering maps / analytical charts | 7 / 2 |
+| Detailed technical reports | 2 |
 
-## Engineering map gallery
-
-### Figure 01 — Project location and regional terrain context
-
-The initial map establishes the project setting and provides regional terrain and modelled drainage context.
-
-![Maraval bridge location map](03_GIS_Mapping/Location_Map/01_Maraval_Bridge_Location_Map.png)
-
-[View PDF](03_GIS_Mapping/Location_Map/01_Maraval_Bridge_Location_Map.pdf)
-
-### Figure 02 — Preliminary catchment delineation
-
-The preliminary contributing area was derived using the D8 drainage-direction grid. The map presents the modelled upstream catchment, drainage network, terrain and crossing marker. The crossing and hydrological outlet require independent verification.
-
-![Preliminary catchment delineation](03_GIS_Mapping/Catchment_Map/02_Maraval_Catchment_With_Bridge.png)
-
-[View PDF](03_GIS_Mapping/Catchment_Map/02_Maraval_Catchment_With_Bridge.pdf)
-
-### Figure 03 — Integrated terrain, drainage, roads and localities
-
-The integrated map combines regional terrain, the preliminary catchment, modelled drainage, named roads and localities, a bridge-vicinity inset and catchment statistics. Geographic context is derived from OpenStreetMap; road geometry is not a substitute for site survey.
-
-![Integrated catchment and access roads](03_GIS_Mapping/Integrated_Map/03_Maraval_Integrated_Catchment_Map.png)
-
-[View PDF](03_GIS_Mapping/Integrated_Map/03_Maraval_Integrated_Catchment_Map.pdf)
-
-## Main engineering capabilities
-
-### Completed preliminary work
-
-- Regional surface-elevation data acquisition and projection onto a metric grid.
-- Terrain elevation, slope, aspect and hillshade processing.
-- Single-flow-direction (D8) drainage modelling and flow accumulation.
-- Preliminary outlet-based catchment delineation.
-- Catchment area, relief, slope and perimeter assessment.
-- Longest connected drainage-path tracing and longitudinal profile generation.
-- Geographic context mapping using named OpenStreetMap roads and localities.
-- Automated engineering map generation and internal raster consistency checks.
-
-### Planned engineering applications
-
-- Design rainfall and rainfall-runoff modelling to estimate design hydrographs.
-- Existing and proposed crossing hydraulic modelling, including water levels, velocities and afflux.
-- Evaluation of bridge opening, deck elevation and freeboard against approved design criteria.
-- Scour, erosion and geotechnical assessment.
-- Structural and foundation design, drawings, specifications and cost estimates.
-
-## Engineering methodology
-
-The workflow separates preliminary computational analysis from physical validation and subsequent design decisions.
+## 3. Engineering methodology
 
 ```mermaid
 flowchart TD
-    A[Copernicus GLO-30 surface model] --> B[Metric terrain grid and derivatives]
-    B --> C[D8 flow direction and accumulation]
-    C --> D[Preliminary catchment delineation]
-    D --> E[Catchment metrics and longest flow path]
-    E --> F[GIS mapping and computational checks]
-    F --> G[Outlet sensitivity and survey verification]
-    G --> H[Rainfall soils and land cover]
-    H --> I[Design hydrographs and hydrology]
-    I --> J[Hydraulic model and crossing alternatives]
+    A[Copernicus GLO-30 surface model] --> B[Terrain derivatives and D8 drainage]
+    B --> C[Catchment delineation and morphometry]
+    C --> D[Outlet sensitivity and internal checks]
+    D --> E[Land cover and hydrological soils]
+    E --> F[Curve Number and runoff scenarios]
+    F --> G[Empirical response time]
+    G --> H[Survey verification and design rainfall]
+    H --> I[HEC-HMS rainfall-runoff modelling]
+    I --> J[HEC-RAS river and crossing hydraulics]
     J --> K[Scour and geotechnical assessment]
     K --> L[Structural design and independent review]
+    classDef done fill:#e7f3e8,stroke:#428653,color:#153b20
+    classDef next fill:#fff3d8,stroke:#b58a32,color:#533d10
+    class A,B,C,D,E,F,G done
+    class H next
 ```
 
-Stages through GIS mapping and internal checks are completed on a preliminary basis. Subsequent stages are planned, not completed.
+Green nodes denote completed preliminary computational work; the remaining stages are outstanding. Physical verification is required throughout subsequent design development.
 
-## Computational testing and verification
+## 4. Engineering map gallery
+
+### 4.1 Terrain and catchment mapping
+
+#### Figure 01 — Project location and regional terrain
+
+Establishes the geographic setting and regional terrain and drainage context.
+
+![Maraval bridge location map](03_GIS_Mapping/Location_Map/01_Maraval_Bridge_Location_Map.png)
+
+[PDF export](03_GIS_Mapping/Location_Map/01_Maraval_Bridge_Location_Map.pdf)
+
+#### Figure 02 — Preliminary catchment delineation
+
+Presents the upstream contributing area derived from the D8 drainage-direction grid.
+
+![Preliminary catchment delineation](03_GIS_Mapping/Catchment_Map/02_Maraval_Catchment_With_Bridge.png)
+
+[PDF export](03_GIS_Mapping/Catchment_Map/02_Maraval_Catchment_With_Bridge.pdf)
+
+#### Figure 03 — Integrated terrain, drainage, roads and localities
+
+Combines the regional catchment, terrain, named roads and localities, and an enlarged vicinity inset.
+
+![Integrated catchment and access roads](03_GIS_Mapping/Integrated_Map/03_Maraval_Integrated_Catchment_Map.png)
+
+[PDF export](03_GIS_Mapping/Integrated_Map/03_Maraval_Integrated_Catchment_Map.pdf)
+
+### 4.2 Hydrological characterization
+
+#### Figure 04 — Outlet sensitivity
+
+Compares local drainage candidates against the retained catchment baseline.
+
+![Outlet sensitivity](03_GIS_Mapping/Hydrological_Atlas/04_Maraval_Outlet_Sensitivity.png)
+
+[PDF export](03_GIS_Mapping/Hydrological_Atlas/04_Maraval_Outlet_Sensitivity.pdf)
+
+#### Figure 05 — Land-cover classification
+
+Shows the ESA WorldCover 2021 classification within the retained catchment.
+
+![Land cover](03_GIS_Mapping/Hydrological_Atlas/05_Maraval_Land_Cover.png)
+
+[PDF export](03_GIS_Mapping/Hydrological_Atlas/05_Maraval_Land_Cover.pdf)
+
+#### Figure 06 — Hydrological soil groups
+
+Shows the regional HYSOGs250m classifications aligned with the land-cover analysis grid.
+
+![Hydrological soils](03_GIS_Mapping/Hydrological_Atlas/06_Maraval_Hydrological_Soils.png)
+
+[PDF export](03_GIS_Mapping/Hydrological_Atlas/06_Maraval_Hydrological_Soils.pdf)
+
+#### Figure 07 — Spatial Curve Number
+
+Shows the exploratory reference CN scenario derived from the land-cover–soil intersection.
+
+![Curve Number](03_GIS_Mapping/Hydrological_Atlas/07_Maraval_Reference_Curve_Number.png)
+
+[PDF export](03_GIS_Mapping/Hydrological_Atlas/07_Maraval_Reference_Curve_Number.pdf)
+
+### 4.3 Runoff and response-time analysis
+
+#### Figure 08 — Rainfall-runoff sensitivity
+
+Compares calculated direct runoff across three CN scenarios and eight hypothetical rainfall depths.
+
+![Runoff sensitivity](03_GIS_Mapping/Hydrological_Atlas/08_Maraval_Rainfall_Runoff_Sensitivity.png)
+
+[PDF export](03_GIS_Mapping/Hydrological_Atlas/08_Maraval_Rainfall_Runoff_Sensitivity.pdf)
+
+#### Figure 09 — Catchment response time
+
+Compares Kirpich and NRCS empirical time-of-concentration and basin lag estimates.
+
+![Response time](03_GIS_Mapping/Hydrological_Atlas/09_Maraval_Response_Time_Comparison.png)
+
+[PDF export](03_GIS_Mapping/Hydrological_Atlas/09_Maraval_Response_Time_Comparison.pdf)
+
+## 5. Computational verification
 
 | Verification check | Reported outcome |
 |---|---|
-| Regional flow accumulation, direction, basins and stream raster readability | Passed |
-| Raster grids and CRS compared with projected DEM | Matched |
+| Regional drainage raster readability and grid/CRS alignment | Passed |
 | Unexpected regional drainage-direction codes | 0 |
-| Catchment cells connected to a terminal cell | 14,564 of 14,564 |
-| Terminal cells within traced basin | 1 |
-| Outlet accumulation compared with catchment cell count | Matched |
-| Negative accumulation cells in selected catchment | 0 |
+| Catchment cells connected to one terminal cell | 14,564 of 14,564 (100%) |
+| Baseline accumulation and reconstructed basin mask | Exact agreement |
+| Negative accumulation cells within selected basin | 0 |
 | DEM, slope and accumulation coverage within basin | 100% each |
-| Selected catchment touches regional raster boundary | No |
+| Selected basin touches regional raster boundary | No |
+| Repeat outlet sensitivity summaries | Identical |
+| Land-cover and soil assignment coverage | 100% each |
+| Land-cover–soil intersection area reconciliation | Passed |
+| CN assignment | 131,076 cells; matches reported baseline |
 
-These are the reported internal checks from the project console output. They establish computational consistency for the selected basin, not independent accuracy of the selected outlet, river alignment, elevations or flood response. Regional flow accumulation included negative values outside the selected catchment; their absence within the basin is not proof of physical completeness.
+These internal checks establish numerical consistency for the selected computational baseline, not independent physical accuracy. Regional negative accumulation values occur outside the retained basin. No new outlet was selected during sensitivity testing.
 
-## Principal engineering findings
+## 6. Engineering interpretation
 
-The preliminary contributing area is calculated from 14,564 cells, each representing 900 m². The substantial relief and steep terrain suggest potential for rapid runoff response under intense rainfall. Design investigations should therefore consider flow conveyance, flood levels, velocities, sediment movement, debris and scour.
+The local outlet sensitivity results support retaining the existing computational basin for exploratory modelling, pending survey confirmation. Steep terrain, substantial relief and the predominance of soil groups D and D/D warrant investigation of potentially rapid runoff, even where tree cover is extensive.
 
-The longest modelled drainage path provides a preliminary input to time-of-concentration studies. Its endpoint gradient is not a surveyed channel-bed slope, and the mean terrain slope is a separate spatial statistic. These results alone do not establish a flood discharge or final bridge dimensions.
+The Curve Number experiments quantify sensitivity to assumed vegetation condition and built-up imperviousness under average antecedent runoff conditions. Distributed and composite CN calculations give similar total runoff depths for the larger hypothetical storms tested; this supports investigating a lumped model initially but does not establish equivalent peak discharges or timing.
 
-## Technical documentation
+The empirical response-time calculations provide starting scenarios for model testing, not calibrated design values. Subsequent hydraulic investigations should evaluate conveyance, water levels, velocity, afflux, debris, sediment transport, scour and foundation conditions before crossing dimensions are adopted.
 
-- [Preliminary GIS and Catchment Assessment — complete technical report](03_GIS_Mapping/Preliminary_GIS_Results.md)
-- [Map 01 — published location and terrain outputs](03_GIS_Mapping/Location_Map/)
-- [Map 02 — published catchment outputs](03_GIS_Mapping/Catchment_Map/)
-- [Map 03 — published integrated mapping outputs](03_GIS_Mapping/Integrated_Map/)
+## 7. Technical documentation
 
-## Engineering software and data environment
+| Report | Scope |
+|---|---|
+| [Preliminary GIS and Catchment Assessment](03_GIS_Mapping/Preliminary_GIS_Results.md) | Terrain, D8 drainage, catchment delineation, morphometry, longitudinal profile and Maps 01–03 |
+| [Preliminary Hydrological Assessment](03_GIS_Mapping/Hydrological_Atlas/README.md) | Outlet screening, land-cover and soil statistics, CN lookup assumptions, all 24 runoff comparisons, response-time calculations and Figures 04–09 |
 
-| Tool or dataset | Role | Status |
+Detailed tables, calculation methods and phase-specific evidence are retained in these reports rather than repeated on the homepage.
+
+## 8. Software and data environment
+
+| Tool or dataset | Engineering application | Status |
 |---|---|---|
-| QGIS 3.44.16 | Spatial analysis and cartography | Used |
-| GRASS GIS 8.5 | Terrain drainage and catchment modelling | Used |
+| QGIS 3.44.16 | GIS analysis and cartography | Used |
+| GRASS GIS 8.5 | Terrain drainage and watershed modelling | Used |
 | GDAL 3.13.3 | Raster processing | Used |
-| Python / PyQGIS | Computational analysis and map generation | Used locally |
-| Copernicus GLO-30 DSM | Regional surface elevation | Used |
-| OpenStreetMap | Named road and locality context | Used |
+| Python / PyQGIS | Computational workflows and map generation | Used locally |
+| Copernicus GLO-30 DSM | Regional surface elevation (30 m working grid) | Used |
+| OpenStreetMap | Named roads and localities | Used |
+| ESA WorldCover 2021 v200 | Land-cover classification (10 m analysis grid) | Used |
+| HYSOGs250m | Hydrological soil groups (approx. 250 m source resolution) | Used |
+| NRCS Curve Number tables | Exploratory rainfall-loss parameters | Used |
 | HEC-HMS | Rainfall-runoff modelling | Planned |
 | HEC-RAS | River and bridge hydraulics | Planned |
-| Structural analysis and CAD software | Detailed design and documentation | To be selected or confirmed |
+| Structural analysis and CAD software | Detailed design and documentation | To be confirmed |
 
-**Horizontal coordinate reference system:** WGS 84 / UTM zone 20N (EPSG:32620). Vertical datum compatibility requires verification.
+**Horizontal CRS:** WGS 84 / UTM zone 20N (EPSG:32620). Vertical datum compatibility remains to be verified.
 
-## Development roadmap
+## 9. Development roadmap
 
-- [x] Project initiation and preliminary GIS data collection
-- [x] Regional terrain projection and derivative generation
-- [x] D8 drainage network and flow accumulation
-- [x] Preliminary catchment delineation
-- [x] Catchment morphometry and computational checks
-- [x] Longest drainage path and longitudinal profile
-- [x] Location, catchment and integrated engineering maps
-- [x] Preliminary technical results documentation
-- [ ] Outlet sensitivity and physical catchment verification
-- [ ] Detailed site, channel and crossing surveys
-- [ ] Soil and land-cover characterization
-- [ ] Rainfall frequency and intensity-duration-frequency assessment
-- [ ] Design criteria and return-period selection
-- [ ] Time of concentration and design hydrographs
-- [ ] HEC-HMS or equivalent rainfall-runoff assessment
-- [ ] HEC-RAS or equivalent hydraulic assessment
-- [ ] Bridge opening, afflux and freeboard evaluation
-- [ ] Scour and geotechnical assessment
-- [ ] Structural and foundation design
+### Completed preliminary investigations
+
+- [x] Terrain preparation and D8 drainage analysis
+- [x] Catchment delineation, morphometry and longitudinal profile
+- [x] Local outlet sensitivity and internal numerical checks
+- [x] Land-cover and hydrological soil characterization
+- [x] Spatial Curve Number and rainfall-runoff scenarios
+- [x] Empirical response-time screening
+- [x] Engineering maps, analytical charts and technical documentation
+
+### Next — hydrology and hydraulics
+
+- [ ] Independent outlet, topographic and channel survey verification
+- [ ] Local rainfall data acquisition and intensity-duration-frequency analysis
+- [ ] Applicable design criteria and return-period selection
+- [ ] Hydrological subcatchment development and travel-time assessment
+- [ ] HEC-HMS rainfall-runoff modelling, sensitivity and calibration
+- [ ] Design hydrograph development
+- [ ] HEC-RAS hydraulic modelling and validation
+- [ ] Bridge opening, afflux, deck elevation and freeboard assessment
+
+### Subsequent — detailed engineering design
+
+- [ ] Scour and geotechnical investigations
+- [ ] Foundation and structural analysis
 - [ ] Drawings, specifications, quantities and cost estimates
 - [ ] Independent engineering review and approval
 
-## Project significance
+## 10. Limitations, data governance and attribution
 
-The integrated workflow connects regional watershed behaviour with the later hydraulic and structural design stages. It is intended to improve the traceability of engineering assumptions and help ensure that crossing alternatives are assessed against appropriate hydrological, hydraulic and geotechnical evidence before structural design decisions are finalized.
+- The 30 m surface model is not a detailed bare-earth or river-bed survey; modelled drainage gradients are not surveyed channel slopes.
+- The 2021 land-cover product may not represent current development. Built-up coverage is not directly connected impervious area. Resampling approximately 250 m soil data to 10 m adds no new soil detail.
+- CN and lag scenarios are exploratory assumptions, not calibrated parameters or confidence intervals. Rainfall depths are hypothetical; no return-period rainfall, design discharge, validated flood level, scour depth, bridge opening, foundation capacity or structural adequacy has been established.
+- This public repository presents selected maps and aggregate findings. Restricted survey records, proprietary drawings, private GIS datasets and new computational scripts remain outside this update. Disclosure permissions must be respected.
+- Results are based on the reported project computational outputs. The underlying local datasets and scripts have not been independently rerun for this summary.
 
-## Data governance and scientific integrity
-
-This public repository documents selected engineering outputs. Private survey information, proprietary drawings, detailed coordinates, editable GIS datasets, confidential calculations and new computational scripts are not part of this README update. Public mapping should be reviewed against applicable disclosure permissions. Previously published material is not altered by this update.
-
-The 30 m Copernicus DSM is not a detailed bare-earth or river-bed survey. Modelled drainage paths, catchment boundaries and OpenStreetMap features require appropriate physical verification. No validated design flood, hydraulic performance, scour depth, foundation capacity or structural adequacy is claimed.
-
-**Sources:** project computational outputs and mapping records dated 9 December 2026; Copernicus GLO-30; GRASS GIS drainage analysis; © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright). The underlying private data and scripts have not been independently rerun for this public summary.
-
----
-
-**Author:** Rheal Thomas  
-**Status:** Preliminary engineering assessment — not approved for construction.
+**Sources:** project computational checkpoint dated 9 December 2026; Copernicus GLO-30; GRASS GIS; [ESA WorldCover](https://esa-worldcover.org/en/data-access); [HYSOGs250m](https://doi.org/10.3334/ORNLDAAC/1566); [HEC-HMS Curve Number tables](https://www.hec.usace.army.mil/confluence/hmsdocs/hmstrm/cn-tables); © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright).
