@@ -281,3 +281,18 @@ Detailed tables, calculation methods and phase-specific evidence are retained in
 
 **Sources:** project computational checkpoint dated 9 December 2026; Copernicus GLO-30; GRASS GIS; [ESA WorldCover](https://esa-worldcover.org/en/data-access); [HYSOGs250m](https://doi.org/10.3334/ORNLDAAC/1566); [HEC-HMS Curve Number tables](https://www.hec.usace.army.mil/confluence/hmsdocs/hmstrm/cn-tables); Â© [OpenStreetMap contributors](https://www.openstreetmap.org/copyright).
 
+
+
+## Historical Rainfall and Flood Modelling Figures
+
+Figures 10-13 extend the engineering atlas with:
+
+- Annual catchment rainfall, 2020-2024.
+- Historical maximum rainfall depth-duration analysis.
+- Python and HEC-HMS flood sensitivity comparison.
+- Rainfall water balance and runoff verification.
+
+[View the historical hydrology figure gallery](04_Hydrological_Analysis/Historical_Storm_Figures/README.md)
+
+![Historical flood sensitivity](04_Hydrological_Analysis/Historical_Storm_Figures/12_Maraval_Historical_Peak_Sensitivity.png)
+

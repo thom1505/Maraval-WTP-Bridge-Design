@@ -4,7 +4,7 @@
 
 **Engineering investigation:** Rheal Thomas
 
-**Status: PRELIMINARY - NOT FOR CONSTRUCTION**
+**Status: Preliminary Engineering Assessment - Design Verification Pending**
 
 ## 1. Catchment characterization
 
@@ -249,3 +249,4 @@ scripts remain in the local private project folder.
 
 Results are based on project computational logs
 dated 10 December 2026.
+
