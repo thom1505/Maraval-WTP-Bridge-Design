@@ -250,3 +250,51 @@ scripts remain in the local private project folder.
 Results are based on project computational logs
 dated 10 December 2026.
 
+
+## 13. Matched-Interval Hydrograph Verification
+
+The historical six-hour storm of 27 June 2023
+was used to compare the Python triangular unit
+hydrograph with the standard HEC-HMS SCS unit
+hydrograph.
+
+Instantaneous HEC-HMS discharge samples were
+converted to estimated five-minute interval means
+using adjacent endpoint averages, consistent with
+piecewise-linear trapezoidal integration.
+
+The comparison includes 102 common intervals,
+from 15:00 to 23:30 UTC.
+
+| Metric | Result |
+|---|---:|
+| Python integrated runoff volume (m3) | 524356.273232 |
+| HEC-HMS integrated runoff volume (m3) | 524317.230494 |
+| Python interval-average peak (m3/s) | 75.408523 |
+| HEC-HMS interval-average peak (m3/s) | 73.630917 |
+| RMSE (m3/s) | 1.037935 |
+| MAE (m3/s) | 0.705040 |
+| Mean signed difference (m3/s) | -0.001276 |
+| Maximum absolute difference (m3/s) | 2.290564 |
+
+The mean signed difference is calculated as
+HEC-HMS minus Python.
+
+The low runoff volume discrepancy and comparatively
+small discharge residuals support numerical consistency
+for this shared-input historical simulation.
+
+The final HEC-HMS discharge was 0.037230 m3/s,
+indicating a small remaining recession tail.
+
+No statistical confidence interval, independently
+calibrated discharge or approved design flood has
+been established.
+
+### Historical storm figures
+
+[Figures 14-18](Historical_Storm_Figures/README.md)
+
+**Engineering status:** Preliminary Engineering
+Assessment - Design Verification Pending.
+

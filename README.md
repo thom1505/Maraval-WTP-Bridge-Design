@@ -296,3 +296,38 @@ Figures 10-13 extend the engineering atlas with:
 
 ![Historical flood sensitivity](04_Hydrological_Analysis/Historical_Storm_Figures/12_Maraval_Historical_Peak_Sensitivity.png)
 
+
+## Historical Flood Hydrograph Verification
+
+**Preliminary Engineering Assessment - Design Verification Pending**
+
+The Python and HEC-HMS reference hydrographs were
+compared across 102 matched five-minute intervals
+for the historical storm of 27 June 2023.
+
+| Verification metric | Result |
+|---|---:|
+| Historical rainfall | 84.660425 mm |
+| Matched intervals | 102 |
+| Python interval-average peak | 75.408523 m3/s |
+| HEC-HMS interval-average peak | 73.630917 m3/s |
+| HEC-HMS instantaneous peak | 73.770797 m3/s |
+| RMSE | 1.037935 m3/s |
+| MAE | 0.705040 m3/s |
+| Mean signed difference | -0.001276 m3/s |
+| Maximum absolute difference | 2.290564 m3/s |
+| Runoff volume difference | -0.007446% |
+
+### Comparative flood hydrographs
+
+![Comparative flood hydrographs](04_Hydrological_Analysis/Historical_Storm_Figures/15_Maraval_Comparative_Hydrographs.png)
+
+### Historical flood sensitivity
+
+![Flood sensitivity](04_Hydrological_Analysis/Historical_Storm_Figures/18_Maraval_Flood_Scenarios.png)
+
+[View the complete historical hydrology gallery](04_Hydrological_Analysis/Historical_Storm_Figures/README.md)
+
+These results demonstrate shared-input computational
+consistency, not independent field calibration.
+

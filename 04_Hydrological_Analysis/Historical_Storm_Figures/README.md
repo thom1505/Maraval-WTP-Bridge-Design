@@ -32,3 +32,41 @@ The six-hour event rainfall partition reconciles to the stored rainfall depth. I
 ## Evidence and limitations
 
 Sources: verified Phase 8F/9A numerical output and HEC-HMS DSS extraction log, 10 December 2026. The figures use reported aggregate results only; underlying local datasets have not been independently rerun. Historical rainfall frequency, local gauge calibration, survey verification and final design approval remain outstanding. Full time-series comparison is a subsequent figure, not fabricated from peak statistics. Raw rainfall, scripts and model databases are excluded from this publication.
+
+## Figures 14â€“18 â€” Historical storm hydrograph assessment
+
+**Preliminary Engineering Assessment â€” Design Verification Pending**
+
+27 June 2023, catchment-weighted IMERG rainfall (84.660 mm). The original 30-minute rainfall is shown in Figure 14. For Figures 15â€“17 the instantaneous HEC-HMS samples are converted to five-minute interval means using adjacent endpoint averages (piecewise-linear/trapezoidal approximation); comparison is restricted to 102 common intervals ending 23:30 UTC. Figure 18 displays the three Python sensitivity scenarios and the HEC-HMS instantaneous reference separately.
+
+| Common-window comparison | Value |
+|---|---:|
+| RMSE (mÂ³/s) | 1.0379 |
+| MAE (mÂ³/s) | 0.7050 |
+| Mean signed difference, HEC-HMS minus Python (mÂ³/s) | -0.0013 |
+| Python integrated volume (mÂ³) | 524,356.27 |
+| HEC-HMS integrated volume (mÂ³) | 524,317.23 |
+
+These are shared-input computational comparisons, not calibration against observations. No design flood or return period is established. The Python scenario range is not a statistical confidence interval. The HEC-HMS recession is not entirely complete.
+
+### Figure 14 â€” Historical rainfall hyetograph
+
+![Historical rainfall hyetograph](14_Maraval_Storm_Hyetograph.png)
+
+### Figure 15 â€” Comparative flood hydrographs
+
+![Comparative flood hydrographs](15_Maraval_Comparative_Hydrographs.png)
+
+### Figure 16 â€” Cumulative runoff
+
+![Cumulative runoff](16_Maraval_Cumulative_Runoff.png)
+
+### Figure 17 â€” Discharge residuals
+
+![Discharge residuals](17_Maraval_Discharge_Residuals.png)
+
+### Figure 18 â€” Historical sensitivity scenarios
+
+![Historical sensitivity scenarios](18_Maraval_Flood_Scenarios.png)
+
+
