@@ -1,333 +1,206 @@
-﻿# Maraval Water Treatment Plant â€” Bridge Engineering Design
+# Maraval Water Treatment Plant — Bridge Engineering Design
 
-### Integrated Geospatial, Hydrological, Hydraulic and Structural Engineering Assessment
+### Integrated geospatial, hydrological, hydraulic and structural engineering assessment
 
-![QGIS](https://img.shields.io/badge/QGIS-3.44-green)
-![GRASS GIS](https://img.shields.io/badge/GRASS_GIS-8.5-green)
-![GDAL](https://img.shields.io/badge/GDAL-3.13-blue)
-![Status](https://img.shields.io/badge/Status-Preliminary-orange)
-
-**Engineering project:** Rheal Thomas  
+**Engineering investigation:** Rheal Thomas  
 **Study area:** Maraval, Trinidad and Tobago  
-**Research checkpoint:** 10 December 2026  
-**Current stage:** Historical rainfall-runoff modelling and first HEC-HMS computational verification completed.
+**Research checkpoint:** 11 December 2026  
+**Status:** Preliminary Engineering Assessment — Design Verification Pending
 
-> **PRELIMINARY â€” NOT FOR CONSTRUCTION.** Internal computational checks are complete for the selected basin. Independent physical verification and engineering design remain outstanding.
+## 1. Executive summary and project purpose
 
+The investigation supports preliminary engineering of a proposed crossing over the Maraval River providing access towards the Maraval Water Treatment Plant. The objective is to develop an evidence-based basis for flood conveyance, crossing hydraulics, foundation and structural design, durability and access requirements. The project has progressed from watershed characterization to historical rainfall-runoff modelling and cross-model computational verification.
 
-## Historical Rainfall and HEC-HMS Results - 10 December 2026
+The retained catchment is 13.1076 km². Five complete IMERG rainfall years (2020–2024) yielded 263,088 source records, 87,696 catchment-weighted half-hour intervals and 35 annual maxima. Nine Python simulations and three HEC-HMS 4.14 simulations have been computed. For the 27 June 2023 six-hour rainfall window (84.660 mm), HEC-HMS instantaneous peaks range from 63.851 to 89.793 m³/s. Matched-interval peak discrepancies relative to Python are 1.90–2.63%, with runoff-volume discrepancies about 0.015% or less. The results are historical sensitivity estimates, not adopted design floods.
 
-The first HEC-HMS historical flood simulation has
-been completed and numerically compared with the
-independently implemented Python rainfall-runoff model.
+## 2. GIS and catchment characterization
 
-| Engineering result | Value |
+| Indicator | Result |
 |---|---:|
-| Verified historical rainfall years | 2020-2024 |
-| Source rainfall observations | 263,088 |
-| Weighted rainfall intervals | 87,696 |
-| Annual rainfall maxima | 35 |
-| Python historical simulations | 9 |
-| HEC-HMS historical simulations verified | 1 |
-| Selected storm rainfall | 84.660425 mm |
-| Python reference peak | 75.408523 m3/s |
-| HEC-HMS reference peak | 73.770797 m3/s |
-| Peak discharge difference | -2.171805% |
-| Runoff volume difference | -0.007446% |
-| HEC-HMS runoff volume | 524317.230494 m3 |
-
-The results establish computational consistency,
-not independent field validation or an approved
-bridge design discharge.
-
-[Read the detailed historical rainfall and HEC-HMS assessment](04_Hydrological_Analysis/Historical_Rainfall_HEC_HMS_Assessment.md)
-
-## 1. Project overview
-
-This project develops an integrated engineering assessment for a proposed bridge crossing over the Maraval River providing access towards the Maraval Water Treatment Plant. The objective is to establish an evidence-based design that considers flood conveyance, hydraulic performance, structural safety, durability and access requirements.
-
-The investigation progresses from watershed characterization and rainfall-runoff analysis to hydraulic modelling, bridge opening and deck elevation assessment, scour and foundation investigation, structural design and construction documentation.
-
-## 2. Engineering results at a glance
-
-| Engineering indicator | Preliminary result |
-|---|---:|
-| **Terrain and catchment** | |
-| Contributing catchment area | **13.1076 kmÂ² (1,310.76 ha)** |
-| Terrain grid / catchment cells | 30 m / 14,564 |
+| Catchment area | 13.1076 km² (1,310.76 ha) |
+| DEM grid / catchment cells | 30 m / 14,564 |
 | Raster-derived perimeter | 20.82 km |
-| Minimum / maximum surface elevation | 52.24 / 653.63 m |
-| Catchment relief | 601.40 m |
-| Mean / median terrain slope | 39.54 / 38.73% |
-| Longest modelled drainage path | 7.328 km |
-| Flow-path elevation drop / endpoint gradient | 590.41 m / 8.057% |
-| **Outlet sensitivity** | |
-| Candidate cells tested / screened | 29 / 5 |
-| Screened catchment area range | 12.9519â€“13.1328 kmÂ² |
+| Surface elevation range | 52.24–653.63 m |
+| Relief | 601.40 m |
+| Mean / median slope | 39.54 / 38.73% |
+| Longest drainage path | 7.328 km |
+| Flow path drop / endpoint gradient | 590.41 m / 8.057% |
+| Outlet candidates / screened candidates | 29 / 5 |
+| Screened catchment area range | 12.9519–13.1328 km² |
 | Maximum absolute area variation | 1.188% |
-| **Land cover and soils** | |
 | Tree cover / built-up / grassland | 78.085 / 13.125 / 8.743% |
 | Shrubland / bare or sparse vegetation | 0.036 / 0.011% |
-| Hydrological soil group C | 2.938% |
-| Hydrological soil group D | 84.215% |
-| Hydrological soil group D/D | 12.848% |
-| Combined group D and D/D | 97.062% |
-| **Runoff and catchment response** | |
-| Lower / reference / upper weighted Curve Number | 78.127 / 81.007 / 85.378 |
-| Hypothetical rainfall-runoff comparisons | 24 |
-| Reference direct runoff at 150 mm hypothetical rainfall | 96.723 mm / 1,267,801 mÂ³ |
-| Empirical time of concentration | 48.67â€“68.13 min |
-| Empirical basin lag | 29.20â€“40.88 min |
-| Reference NRCS basin lag | 37.39 min |
-| **Documentation** | |
-| Published engineering maps / analytical charts | 7 / 2 |
-| Detailed technical reports | 2 |
+| Hydrological soil groups C / D / D-D | 2.938 / 84.215 / 12.848% |
+| Combined D and D/D | 97.062% |
+| Empirical time of concentration range | 48.67–68.13 min |
+| Empirical lag range | 29.20–40.88 min |
 
-## 3. Engineering methodology
+The terrain workflow uses Copernicus GLO-30, GRASS D8 drainage and QGIS in WGS 84 / UTM zone 20N (EPSG:32620). All 14,564 retained basin cells connect to one terminal cell; the reconstructed catchment agrees exactly with the baseline accumulation. DEM, slope and accumulation coverage are complete. No negative accumulation cells occur in the retained basin. Outlet sensitivity supports retaining the existing computational outlet pending field confirmation. Land-cover and soil assignment coverage and area reconciliation passed; 131,076 analysis-grid cells were assigned CN values.
+
+## 3. Rainfall losses and catchment response
+
+ESA WorldCover 2021 and HYSOGs250m provide exploratory composite CN estimates. The 24 hypothetical runoff comparisons and empirical Kirpich/NRCS response-time estimates inform the following coupled scenarios. At 150 mm hypothetical rainfall the reference direct runoff estimate was 96.723 mm (1,267,801 m³).
+
+| Parameter | Lower | Reference | Upper |
+|---|---:|---:|---:|
+| Composite Curve Number | 78.127 | 81.007 | 85.378 |
+| Initial abstraction (mm) | 14.222 | 11.910 | 8.700 |
+| Basin lag (min) | 40.879 | 37.387 | 32.289 |
+
+## 4. Historical rainfall and Python simulations
+
+NASA GPM IMERG V07 half-hourly rainfall was weighted over three cells (77.1285%, 18.9302%, 3.9412%). Annual totals for 2020–2024 are 1,368.104, 2,013.099, 2,209.926, 1,501.271 and 1,481.996 mm respectively. The Python implementation uses cumulative SCS CN losses (initial abstraction = 0.2 times potential maximum retention) and a mass-normalized triangular unit hydrograph. All nine historical runs passed numerical mass-balance checks. Peak values below are five-minute interval averages in m³/s.
+
+| Duration | Event start (UTC) | Rainfall (mm) | Lower peak | Reference peak | Upper peak |
+|---|---|---:|---:|---:|---:|
+| 60 min | 2022-10-05 14:30 | 41.216 | 23.814 | 32.647 | 50.655 |
+| 360 min | 2023-06-27 15:00 | 84.660 | 65.524 | 75.409 | 91.267 |
+| 1440 min | 2022-10-05 12:30 | 121.913 | 51.312 | 62.955 | 83.464 |
+
+## 5. HEC-HMS historical sensitivity assessment
+
+Three basin parameter cases were evaluated using identical 84.660425 mm rainfall, five-minute steps, SCS CN loss, standard SCS unit hydrograph (PRF 484), zero separate impervious percentage and no baseflow. The simulation covers 15:00–23:30 UTC, including the six-hour rainfall window and a 150-minute recession window. All three runs produced 103 valid instantaneous discharge samples.
+
+| Metric | Lower | Reference | Upper |
+|---|---:|---:|---:|
+| Instantaneous HEC-HMS peak (m³/s) | 63.851070 | 73.770797 | 89.793440 |
+| Instantaneous peak time (UTC) | 18:25 | 18:20 | 18:15 |
+| Integrated HEC-HMS runoff (m³) | 459,371.35 | 524,317.23 | 633,094.79 |
+| Effective rainfall (mm) | 35.051700 | 40.003639 | 48.300186 |
+| Rainfall losses (mm) | 49.608725 | 44.656787 | 36.360239 |
+| Runoff coefficient (%) | 41.396 | 47.249 | 57.051 |
+| Final discharge (m³/s) | 0.060496 | 0.037230 | 0.010836 |
+
+![HEC-HMS sensitivity hydrographs](04_Hydrological_Analysis/Historical_Storm_Figures/19_Maraval_HECHMS_Sensitivity_Hydrographs.png)
+
+## 6. Cross-model computational verification
+
+Adjacent HEC-HMS endpoint values were averaged to estimate five-minute means for comparison with Python across 102 common intervals. Differences are HEC-HMS minus Python, divided by Python for percentages.
+
+| Matched-interval metric | Lower | Reference | Upper |
+|---|---:|---:|---:|
+| Common intervals | 102 | 102 | 102 |
+| Python peak mean (m³/s) | 65.523534 | 75.408523 | 91.266680 |
+| HEC-HMS estimated peak mean (m³/s) | 63.803082 | 73.630917 | 89.531844 |
+| Peak difference (%) | -2.625701 | -2.357302 | -1.900842 |
+| Peak interval end (UTC), both models | 18:30 | 18:25 | 18:15 |
+| RMSE (m³/s) | 0.967179 | 1.037935 | 1.179072 |
+| MAE (m³/s) | 0.660042 | 0.705040 | 0.761935 |
+| Maximum absolute residual (m³/s) | 2.141382 | 2.290564 | 3.611450 |
+| Mean signed residual (m³/s) | -0.002247 | -0.001276 | -0.000229 |
+| Python integrated volume (m³) | 459,440.10 | 524,356.27 | 633,101.79 |
+| Relative volume difference (%) | -0.014965 | -0.007446 | -0.001107 |
+
+![Cross-model peak comparison](04_Hydrological_Analysis/Historical_Storm_Figures/20_Maraval_Cross_Model_Peaks.png)
+
+The upper case yields about 40.6% higher instantaneous peak and 37.8% higher integrated volume than the lower case, with a peak ten minutes earlier. These findings show combined sensitivity to CN, abstraction and lag, not their separately isolated effects.
+
+## 7. Engineering workflow
 
 ```mermaid
 flowchart TD
-    A[Copernicus GLO-30 surface model] --> B[Terrain derivatives and D8 drainage]
-    B --> C[Catchment delineation and morphometry]
-    C --> D[Outlet sensitivity and internal checks]
-    D --> E[Land cover and hydrological soils]
-    E --> F[Curve Number and runoff scenarios]
-    F --> G[Empirical response time]
-    G --> H[Survey verification and design rainfall]
-    H --> I[HEC-HMS rainfall-runoff modelling]
-    I --> J[HEC-RAS river and crossing hydraulics]
-    J --> K[Scour and geotechnical assessment]
-    K --> L[Structural design and independent review]
-    classDef done fill:#e7f3e8,stroke:#428653,color:#153b20
-    classDef next fill:#fff3d8,stroke:#b58a32,color:#533d10
-    class A,B,C,D,E,F,G done
-    class H next
+ A[Terrain and D8 drainage] --> B[Catchment and outlet checks]
+ B --> C[Land cover, soils, CN and lag]
+ C --> D[Five-year rainfall assessment]
+ D --> E[Nine Python simulations]
+ E --> F[Three six-hour HEC-HMS runs and verification]
+ F --> G[Remaining historical runs and field verification]
+ G --> H[Frequency analysis and design discharge]
+ H --> I[HEC-RAS bridge hydraulics]
+ I --> J[Scour and geotechnical assessment]
+ J --> K[Structural design and independent review]
+ classDef done fill:#e7f3e8,stroke:#428653,color:#153b20
+ class A,B,C,D,E,F done
 ```
 
-Green nodes denote completed preliminary computational work; the remaining stages are outstanding. Physical verification is required throughout subsequent design development.
+## 8. Engineering atlas and technical documentation
 
-## 4. Engineering map gallery
+The atlas comprises 23 numbered figures. Figures 01–09 cover spatial and hydrological characterization; Figures 10–23 cover rainfall and flood modelling. The earlier figures remain available as historical checkpoints.
 
-### 4.1 Terrain and catchment mapping
+### Figure 01 — Project location and regional terrain
 
-#### Figure 01 â€” Project location and regional terrain
-
-Establishes the geographic setting and regional terrain and drainage context.
-
-![Maraval bridge location map](03_GIS_Mapping/Location_Map/01_Maraval_Bridge_Location_Map.png)
+![Project location and regional terrain](03_GIS_Mapping/Location_Map/01_Maraval_Bridge_Location_Map.png)
 
 [PDF export](03_GIS_Mapping/Location_Map/01_Maraval_Bridge_Location_Map.pdf)
 
-#### Figure 02 â€” Preliminary catchment delineation
-
-Presents the upstream contributing area derived from the D8 drainage-direction grid.
+### Figure 02 — Preliminary catchment delineation
 
 ![Preliminary catchment delineation](03_GIS_Mapping/Catchment_Map/02_Maraval_Catchment_With_Bridge.png)
 
 [PDF export](03_GIS_Mapping/Catchment_Map/02_Maraval_Catchment_With_Bridge.pdf)
 
-#### Figure 03 â€” Integrated terrain, drainage, roads and localities
+### Figure 03 — Integrated terrain, drainage and access
 
-Combines the regional catchment, terrain, named roads and localities, and an enlarged vicinity inset.
-
-![Integrated catchment and access roads](03_GIS_Mapping/Integrated_Map/03_Maraval_Integrated_Catchment_Map.png)
+![Integrated terrain, drainage and access](03_GIS_Mapping/Integrated_Map/03_Maraval_Integrated_Catchment_Map.png)
 
 [PDF export](03_GIS_Mapping/Integrated_Map/03_Maraval_Integrated_Catchment_Map.pdf)
 
-### 4.2 Hydrological characterization
-
-#### Figure 04 â€” Outlet sensitivity
-
-Compares local drainage candidates against the retained catchment baseline.
+### Figure 04 — Outlet sensitivity
 
 ![Outlet sensitivity](03_GIS_Mapping/Hydrological_Atlas/04_Maraval_Outlet_Sensitivity.png)
 
 [PDF export](03_GIS_Mapping/Hydrological_Atlas/04_Maraval_Outlet_Sensitivity.pdf)
 
-#### Figure 05 â€” Land-cover classification
-
-Shows the ESA WorldCover 2021 classification within the retained catchment.
+### Figure 05 — Land cover
 
 ![Land cover](03_GIS_Mapping/Hydrological_Atlas/05_Maraval_Land_Cover.png)
 
 [PDF export](03_GIS_Mapping/Hydrological_Atlas/05_Maraval_Land_Cover.pdf)
 
-#### Figure 06 â€” Hydrological soil groups
+### Figure 06 — Hydrological soil groups
 
-Shows the regional HYSOGs250m classifications aligned with the land-cover analysis grid.
-
-![Hydrological soils](03_GIS_Mapping/Hydrological_Atlas/06_Maraval_Hydrological_Soils.png)
+![Hydrological soil groups](03_GIS_Mapping/Hydrological_Atlas/06_Maraval_Hydrological_Soils.png)
 
 [PDF export](03_GIS_Mapping/Hydrological_Atlas/06_Maraval_Hydrological_Soils.pdf)
 
-#### Figure 07 â€” Spatial Curve Number
+### Figure 07 — Spatial reference Curve Number
 
-Shows the exploratory reference CN scenario derived from the land-coverâ€“soil intersection.
-
-![Curve Number](03_GIS_Mapping/Hydrological_Atlas/07_Maraval_Reference_Curve_Number.png)
+![Spatial reference Curve Number](03_GIS_Mapping/Hydrological_Atlas/07_Maraval_Reference_Curve_Number.png)
 
 [PDF export](03_GIS_Mapping/Hydrological_Atlas/07_Maraval_Reference_Curve_Number.pdf)
 
-### 4.3 Runoff and response-time analysis
+### Figure 08 — Rainfall-runoff sensitivity
 
-#### Figure 08 â€” Rainfall-runoff sensitivity
-
-Compares calculated direct runoff across three CN scenarios and eight hypothetical rainfall depths.
-
-![Runoff sensitivity](03_GIS_Mapping/Hydrological_Atlas/08_Maraval_Rainfall_Runoff_Sensitivity.png)
+![Rainfall-runoff sensitivity](03_GIS_Mapping/Hydrological_Atlas/08_Maraval_Rainfall_Runoff_Sensitivity.png)
 
 [PDF export](03_GIS_Mapping/Hydrological_Atlas/08_Maraval_Rainfall_Runoff_Sensitivity.pdf)
 
-#### Figure 09 â€” Catchment response time
+### Figure 09 — Catchment response time
 
-Compares Kirpich and NRCS empirical time-of-concentration and basin lag estimates.
-
-![Response time](03_GIS_Mapping/Hydrological_Atlas/09_Maraval_Response_Time_Comparison.png)
+![Catchment response time](03_GIS_Mapping/Hydrological_Atlas/09_Maraval_Response_Time_Comparison.png)
 
 [PDF export](03_GIS_Mapping/Hydrological_Atlas/09_Maraval_Response_Time_Comparison.pdf)
 
-## 5. Computational verification
+### Historical hydrology — Figures 10–23
 
-| Verification check | Reported outcome |
+[View all 14 rainfall and flood modelling figures](04_Hydrological_Analysis/Historical_Storm_Figures/README.md)
+
+| Technical report | Scope |
 |---|---|
-| Regional drainage raster readability and grid/CRS alignment | Passed |
-| Unexpected regional drainage-direction codes | 0 |
-| Catchment cells connected to one terminal cell | 14,564 of 14,564 (100%) |
-| Baseline accumulation and reconstructed basin mask | Exact agreement |
-| Negative accumulation cells within selected basin | 0 |
-| DEM, slope and accumulation coverage within basin | 100% each |
-| Selected basin touches regional raster boundary | No |
-| Repeat outlet sensitivity summaries | Identical |
-| Land-cover and soil assignment coverage | 100% each |
-| Land-coverâ€“soil intersection area reconciliation | Passed |
-| CN assignment | 131,076 cells; matches reported baseline |
-
-These internal checks establish numerical consistency for the selected computational baseline, not independent physical accuracy. Regional negative accumulation values occur outside the retained basin. No new outlet was selected during sensitivity testing.
-
-## 6. Engineering interpretation
-
-The local outlet sensitivity results support retaining the existing computational basin for exploratory modelling, pending survey confirmation. Steep terrain, substantial relief and the predominance of soil groups D and D/D warrant investigation of potentially rapid runoff, even where tree cover is extensive.
-
-The Curve Number experiments quantify sensitivity to assumed vegetation condition and built-up imperviousness under average antecedent runoff conditions. Distributed and composite CN calculations give similar total runoff depths for the larger hypothetical storms tested; this supports investigating a lumped model initially but does not establish equivalent peak discharges or timing.
-
-The empirical response-time calculations provide starting scenarios for model testing, not calibrated design values. Subsequent hydraulic investigations should evaluate conveyance, water levels, velocity, afflux, debris, sediment transport, scour and foundation conditions before crossing dimensions are adopted.
-
-## 7. Technical documentation
-
-| Report | Scope |
-|---|---|
-| [Preliminary GIS and Catchment Assessment](03_GIS_Mapping/Preliminary_GIS_Results.md) | Terrain, D8 drainage, catchment delineation, morphometry, longitudinal profile and Maps 01â€“03 |
-| [Preliminary Hydrological Assessment](03_GIS_Mapping/Hydrological_Atlas/README.md) | Outlet screening, land-cover and soil statistics, CN lookup assumptions, all 24 runoff comparisons, response-time calculations and Figures 04â€“09 |
-
-Detailed tables, calculation methods and phase-specific evidence are retained in these reports rather than repeated on the homepage.
-
-## 8. Software and data environment
-
-| Tool or dataset | Engineering application | Status |
-|---|---|---|
-| QGIS 3.44.16 | GIS analysis and cartography | Used |
-| GRASS GIS 8.5 | Terrain drainage and watershed modelling | Used |
-| GDAL 3.13.3 | Raster processing | Used |
-| Python / PyQGIS | Computational workflows and map generation | Used locally |
-| Copernicus GLO-30 DSM | Regional surface elevation (30 m working grid) | Used |
-| OpenStreetMap | Named roads and localities | Used |
-| ESA WorldCover 2021 v200 | Land-cover classification (10 m analysis grid) | Used |
-| HYSOGs250m | Hydrological soil groups (approx. 250 m source resolution) | Used |
-| NRCS Curve Number tables | Exploratory rainfall-loss parameters | Used |
-| HEC-HMS 4.14 | Historical rainfall-runoff modelling | First simulation completed |
-| HEC-RAS | River and bridge hydraulics | Planned |
-| Structural analysis and CAD software | Detailed design and documentation | To be confirmed |
-
-**Horizontal CRS:** WGS 84 / UTM zone 20N (EPSG:32620). Vertical datum compatibility remains to be verified.
+| [Preliminary GIS and Catchment Assessment](03_GIS_Mapping/Preliminary_GIS_Results.md) | Terrain, D8 drainage, catchment, morphometry and maps 01–03 |
+| [Preliminary Hydrological Assessment](03_GIS_Mapping/Hydrological_Atlas/README.md) | Outlet screening, land cover, soil and CN lookup assumptions, hypothetical runoff and response-time calculations |
+| [Historical Rainfall and HEC-HMS Assessment](04_Hydrological_Analysis/Historical_Rainfall_HEC_HMS_Assessment.md) | Rainfall processing, Python runs, HEC-HMS configuration, DSS verification, three-scenario results and residual analysis |
 
 ## 9. Development roadmap
 
-### Completed preliminary investigations
+| Workstream | Status |
+|---|---|
+| GIS, drainage, outlet sensitivity, land cover, soils and CN | Preliminary computational work complete |
+| Historical rainfall 2020–2024 | Five years processed; gauge comparison pending |
+| Python historical modelling | 9 of 9 planned simulations computed |
+| HEC-HMS historical modelling | 3 of 9 planned simulations computed; 1 h and 24 h cases pending |
+| Matched hydrograph verification | All three six-hour scenarios checked |
+| Long-term rainfall / frequency analysis | Pending; 2001–2019 not yet processed |
+| Survey, measured flow calibration, design criteria and adopted discharge | Pending |
+| HEC-RAS, opening, afflux, freeboard, scour and geotechnical analysis | Pending |
+| Structural design, drawings, quantities and independent review | Pending |
 
-- [x] Terrain preparation and D8 drainage analysis
-- [x] Catchment delineation, morphometry and longitudinal profile
-- [x] Local outlet sensitivity and internal numerical checks
-- [x] Land-cover and hydrological soil characterization
-- [x] Spatial Curve Number and rainfall-runoff scenarios
-- [x] Empirical response-time screening
-- [x] Engineering maps, analytical charts and technical documentation
+## 10. Software, evidence and limitations
 
-### Next â€” hydrology and hydraulics
+QGIS 3.44.16, GRASS GIS 8.5, GDAL 3.13.3, Python/PyQGIS, HEC-HMS 4.14, HEC-DSS and PowerShell/Jython support the completed computational work. HEC-RAS and structural software are planned for subsequent stages.
 
-- [ ] Independent outlet, topographic and channel survey verification
-- [ ] Local rainfall data acquisition and intensity-duration-frequency analysis
-- [ ] Applicable design criteria and return-period selection
-- [ ] Hydrological subcatchment development and travel-time assessment
-- [x] First HEC-HMS historical rainfall-runoff simulation
-- [ ] Additional HEC-HMS sensitivity simulations and field calibration
-- [ ] Design hydrograph development
-- [ ] HEC-RAS hydraulic modelling and validation
-- [ ] Bridge opening, afflux, deck elevation and freeboard assessment
+The 30 m surface model is not a surveyed channel or bare-earth model. Vertical datum, outlet location and channel geometry require field verification. WorldCover 2021 may not reflect recent development; built-up land is not directly connected impervious area. Resampling the approximately 250 m soil product to a 10 m grid adds no new soil information. The satellite rainfall series requires ground-gauge assessment; five years of annual maxima are not sufficient to establish a defensible design-frequency analysis alone. Historical windows can overlap and are not necessarily complete storms. Each event starts with fresh initial abstraction; antecedent moisture adjustment, baseflow and explicit channel routing are excluded. Lower, reference and upper cases are coupled parameter scenarios, not statistical confidence bounds. Shared-input computational agreement is not independent calibration. No return-period flood, approved design discharge, hydraulic capacity, freeboard, scour depth, foundation or structural adequacy has been established.
 
-### Subsequent â€” detailed engineering design
+This public repository contains selected maps, figures and aggregate findings. Private model databases, raw rainfall, restricted GIS and survey data, proprietary drawings and new computational scripts are excluded from this update. Evidence is the reported local computational output from 9–11 December 2026; the underlying datasets have not been independently rerun for this documentation.
 
-- [ ] Scour and geotechnical investigations
-- [ ] Foundation and structural analysis
-- [ ] Drawings, specifications, quantities and cost estimates
-- [ ] Independent engineering review and approval
-
-## 10. Limitations, data governance and attribution
-
-- The 30 m surface model is not a detailed bare-earth or river-bed survey; modelled drainage gradients are not surveyed channel slopes.
-- The 2021 land-cover product may not represent current development. Built-up coverage is not directly connected impervious area. Resampling approximately 250 m soil data to 10 m adds no new soil detail.
-- CN and lag scenarios are exploratory assumptions, not calibrated parameters or confidence intervals. Earlier hypothetical rainfall scenarios and recent historical satellite rainfall simulations are exploratory; no return-period rainfall, design discharge, validated flood level, scour depth, bridge opening, foundation capacity or structural adequacy has been established.
-- This public repository presents selected maps and aggregate findings. Restricted survey records, proprietary drawings, private GIS datasets and new computational scripts remain outside this update. Disclosure permissions must be respected.
-- Results are based on the reported project computational outputs. The underlying local datasets and scripts have not been independently rerun for this summary.
-
-**Sources:** project computational checkpoint dated 9 December 2026; Copernicus GLO-30; GRASS GIS; [ESA WorldCover](https://esa-worldcover.org/en/data-access); [HYSOGs250m](https://doi.org/10.3334/ORNLDAAC/1566); [HEC-HMS Curve Number tables](https://www.hec.usace.army.mil/confluence/hmsdocs/hmstrm/cn-tables); Â© [OpenStreetMap contributors](https://www.openstreetmap.org/copyright).
-
-
-
-## Historical Rainfall and Flood Modelling Figures
-
-Figures 10-13 extend the engineering atlas with:
-
-- Annual catchment rainfall, 2020-2024.
-- Historical maximum rainfall depth-duration analysis.
-- Python and HEC-HMS flood sensitivity comparison.
-- Rainfall water balance and runoff verification.
-
-[View the historical hydrology figure gallery](04_Hydrological_Analysis/Historical_Storm_Figures/README.md)
-
-![Historical flood sensitivity](04_Hydrological_Analysis/Historical_Storm_Figures/12_Maraval_Historical_Peak_Sensitivity.png)
-
-
-## Historical Flood Hydrograph Verification
-
-**Preliminary Engineering Assessment - Design Verification Pending**
-
-The Python and HEC-HMS reference hydrographs were
-compared across 102 matched five-minute intervals
-for the historical storm of 27 June 2023.
-
-| Verification metric | Result |
-|---|---:|
-| Historical rainfall | 84.660425 mm |
-| Matched intervals | 102 |
-| Python interval-average peak | 75.408523 m3/s |
-| HEC-HMS interval-average peak | 73.630917 m3/s |
-| HEC-HMS instantaneous peak | 73.770797 m3/s |
-| RMSE | 1.037935 m3/s |
-| MAE | 0.705040 m3/s |
-| Mean signed difference | -0.001276 m3/s |
-| Maximum absolute difference | 2.290564 m3/s |
-| Runoff volume difference | -0.007446% |
-
-### Comparative flood hydrographs
-
-![Comparative flood hydrographs](04_Hydrological_Analysis/Historical_Storm_Figures/15_Maraval_Comparative_Hydrographs.png)
-
-### Historical flood sensitivity
-
-![Flood sensitivity](04_Hydrological_Analysis/Historical_Storm_Figures/18_Maraval_Flood_Scenarios.png)
-
-[View the complete historical hydrology gallery](04_Hydrological_Analysis/Historical_Storm_Figures/README.md)
-
-These results demonstrate shared-input computational
-consistency, not independent field calibration.
-
+**Attribution:** Copernicus GLO-30; GRASS GIS; [ESA WorldCover](https://esa-worldcover.org/en/data-access); [HYSOGs250m](https://doi.org/10.3334/ORNLDAAC/1566); NASA GPM IMERG V07; USACE HEC-HMS and HEC-DSS; NRCS SCS methodology; [OpenStreetMap contributors](https://www.openstreetmap.org/copyright).
