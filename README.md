@@ -11,7 +11,7 @@
 
 The investigation supports preliminary engineering of a proposed crossing over the Maraval River providing access towards the Maraval Water Treatment Plant. The objective is to develop an evidence-based basis for flood conveyance, crossing hydraulics, foundation and structural design, durability and access requirements. The project has progressed from watershed characterization to historical rainfall-runoff modelling and cross-model computational verification.
 
-The retained catchment is 13.1076 km². Five complete IMERG rainfall years (2020–2024) yielded 263,088 source records, 87,696 catchment-weighted half-hour intervals and 35 annual maxima. Nine Python simulations and three HEC-HMS 4.14 simulations have been computed. For the 27 June 2023 six-hour rainfall window (84.660 mm), HEC-HMS instantaneous peaks range from 63.851 to 89.793 m³/s. Matched-interval peak discrepancies relative to Python are 1.90–2.63%, with runoff-volume discrepancies about 0.015% or less. The results are historical sensitivity estimates, not adopted design floods.
+The retained catchment is 13.1076 km². Five complete IMERG years (2020–2024) yielded 263,088 source records, 87,696 weighted half-hour intervals and 35 annual maxima. Nine Python and nine HEC-HMS historical simulations have been compared over 1,386 scenario-interval pairs. Three additional one-hour recession reruns confirmed runoff recovery. The largest tested native HEC-HMS peak is 89.793 m³/s (six-hour upper case). These historical sensitivity estimates are not adopted design floods.
 
 ## 2. GIS and catchment characterization
 
@@ -59,41 +59,57 @@ NASA GPM IMERG V07 half-hourly rainfall was weighted over three cells (77.1285%,
 
 ## 5. HEC-HMS historical sensitivity assessment
 
-Three basin parameter cases were evaluated using identical 84.660425 mm rainfall, five-minute steps, SCS CN loss, standard SCS unit hydrograph (PRF 484), zero separate impervious percentage and no baseflow. The simulation covers 15:00–23:30 UTC, including the six-hour rainfall window and a 150-minute recession window. All three runs produced 103 valid instantaneous discharge samples.
+All nine scenarios use five-minute steps, SCS CN loss, standard SCS unit hydrograph (PRF 484), no separate impervious fraction and no baseflow. Native instantaneous discharge is distinct from interval-average flow.
 
-| Metric | Lower | Reference | Upper |
-|---|---:|---:|---:|
-| Instantaneous HEC-HMS peak (m³/s) | 63.851070 | 73.770797 | 89.793440 |
-| Instantaneous peak time (UTC) | 18:25 | 18:20 | 18:15 |
-| Integrated HEC-HMS runoff (m³) | 459,371.35 | 524,317.23 | 633,094.79 |
-| Effective rainfall (mm) | 35.051700 | 40.003639 | 48.300186 |
-| Rainfall losses (mm) | 49.608725 | 44.656787 | 36.360239 |
-| Runoff coefficient (%) | 41.396 | 47.249 | 57.051 |
-| Final discharge (m³/s) | 0.060496 | 0.037230 | 0.010836 |
+| Rainfall duration / scenario | Native HMS peak (m³/s) | Python mean peak (m³/s) | HMS estimated mean peak (m³/s) | Difference (%) | RMSE (m³/s) |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| 1 h / Lower | 25.389 | 23.814 | 25.349 | +6.448 | 1.225 |
+| 1 h / Reference | 34.576 | 32.647 | 34.511 | +5.711 | 1.488 |
+| 1 h / Upper | 52.710 | 50.655 | 52.491 | +3.626 | 1.829 |
+| 6 h / Lower | 63.851 | 65.524 | 63.803 | -2.626 | 0.967 |
+| 6 h / Reference | 73.771 | 75.409 | 73.631 | -2.357 | 1.038 |
+| 6 h / Upper | 89.793 | 91.267 | 89.532 | -1.901 | 1.179 |
+| 24 h / Lower | 52.052 | 51.312 | 51.872 | +1.092 | 0.642 |
+| 24 h / Reference | 63.452 | 62.955 | 63.101 | +0.233 | 0.684 |
+| 24 h / Upper | 82.703 | 83.464 | 82.579 | -1.060 | 0.733 |
 
-![HEC-HMS sensitivity hydrographs](04_Hydrological_Analysis/Historical_Storm_Figures/19_Maraval_HECHMS_Sensitivity_Hydrographs.png)
+![Nine-scenario flood peaks](04_Hydrological_Analysis/Historical_Storm_Figures/24_Maraval_Nine_Scenario_Peaks.png)
+
+![Historical hydrograph response](04_Hydrological_Analysis/Historical_Storm_Figures/25_Maraval_Historical_Hydrograph_Response.png)
 
 ## 6. Cross-model computational verification
 
-Adjacent HEC-HMS endpoint values were averaged to estimate five-minute means for comparison with Python across 102 common intervals. Differences are HEC-HMS minus Python, divided by Python for percentages.
+Adjacent HEC-HMS endpoint values are averaged for comparison with Python interval means. The six-hour window produces the largest peak in all three coupled scenarios in both implementations. Matched peak differences range from -2.626% to +6.448%; RMSE ranges from 0.642 to 1.829 m³/s. Absolute matched-window volume differences do not exceed 0.5375%. Matched peak endpoints agree within five minutes. This is shared-input computational consistency, not independent calibration or a quantified prediction uncertainty.
 
-| Matched-interval metric | Lower | Reference | Upper |
-|---|---:|---:|---:|
-| Common intervals | 102 | 102 | 102 |
-| Python peak mean (m³/s) | 65.523534 | 75.408523 | 91.266680 |
-| HEC-HMS estimated peak mean (m³/s) | 63.803082 | 73.630917 | 89.531844 |
-| Peak difference (%) | -2.625701 | -2.357302 | -1.900842 |
-| Peak interval end (UTC), both models | 18:30 | 18:25 | 18:15 |
-| RMSE (m³/s) | 0.967179 | 1.037935 | 1.179072 |
-| MAE (m³/s) | 0.660042 | 0.705040 | 0.761935 |
-| Maximum absolute residual (m³/s) | 2.141382 | 2.290564 | 3.611450 |
-| Mean signed residual (m³/s) | -0.002247 | -0.001276 | -0.000229 |
-| Python integrated volume (m³) | 459,440.10 | 524,356.27 | 633,101.79 |
-| Relative volume difference (%) | -0.014965 | -0.007446 | -0.001107 |
+| Duration / scenario | Common intervals | Python volume (m³) | HMS volume (m³) | Difference (%) | MAE (m³/s) | Max abs residual (m³/s) |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| 1 h / Lower | 42 | 97,355.80 | 96,832.53 | -0.537482 | 0.976 | 2.737 |
+| 1 h / Reference | 42 | 126,690.47 | 126,381.60 | -0.243796 | 1.179 | 3.436 |
+| 1 h / Upper | 42 | 182,313.10 | 182,258.97 | -0.029690 | 1.402 | 4.160 |
+| 6 h / Lower | 102 | 459,440.10 | 459,371.35 | -0.014965 | 0.660 | 2.141 |
+| 6 h / Reference | 102 | 524,356.27 | 524,317.23 | -0.007446 | 0.705 | 2.291 |
+| 6 h / Upper | 102 | 633,101.79 | 633,094.79 | -0.001107 | 0.762 | 3.611 |
+| 24 h / Lower | 318 | 850,169.62 | 850,018.33 | -0.017795 | 0.316 | 3.631 |
+| 24 h / Reference | 318 | 935,452.46 | 935,375.85 | -0.008190 | 0.323 | 3.697 |
+| 24 h / Upper | 318 | 1,072,038.09 | 1,072,026.06 | -0.001123 | 0.333 | 3.815 |
 
-![Cross-model peak comparison](04_Hydrological_Analysis/Historical_Storm_Figures/20_Maraval_Cross_Model_Peaks.png)
+![Matched runoff volumes](04_Hydrological_Analysis/Historical_Storm_Figures/26_Maraval_Matched_Runoff_Volumes.png)
 
-The upper case yields about 40.6% higher instantaneous peak and 37.8% higher integrated volume than the lower case, with a peak ten minutes earlier. These findings show combined sensitivity to CN, abstraction and lag, not their separately isolated effects.
+![Numerical discrepancies](04_Hydrological_Analysis/Historical_Storm_Figures/27_Maraval_Cross_Model_Error.png)
+
+### One-hour recession convergence
+
+For the one-hour cases, zero-rainfall recession was extended from 150 to 330 minutes (43 to 79 instantaneous samples). All original discharge samples were unchanged; final discharge is zero in all three cases. The recovered volumes reconcile with effective rainfall volume to numerical precision. Extended volume results are separate from original matched-window comparisons.
+
+| Scenario | Original volume (m³) | Extended volume (m³) | Recovered volume (m³) | Extended vs Python full (%) | Final flow (m³/s) |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Lower | 96,832.53 | 97,358.00 | 525.47 | +0.002260 | 0.000 |
+| Reference | 126,381.60 | 126,689.72 | 308.12 | -0.000591 | 0.000 |
+| Upper | 182,258.97 | 182,312.12 | 53.14 | -0.000541 | 0.000 |
+
+![Recession convergence](04_Hydrological_Analysis/Historical_Storm_Figures/28_Maraval_Recession_Convergence.png)
+
+The 60-minute and 1440-minute windows overlap on 5 October 2022 and are not independent events. The 360-minute window is from 27 June 2023. Comparisons use source-aligned elapsed time: the earlier six-hour HMS control retained Trinidad local-time metadata while the input clock labels were taken from UTC rainfall. Absolute physical timestamps require confirmation before field comparison. Original five-minute common windows are retained; six-hour and 24-hour recession tails have not been extended. No design discharge or return period is adopted.
 
 ## 7. Engineering workflow
 
@@ -103,8 +119,8 @@ flowchart TD
  B --> C[Land cover, soils, CN and lag]
  C --> D[Five-year rainfall assessment]
  D --> E[Nine Python simulations]
- E --> F[Three six-hour HEC-HMS runs and verification]
- F --> G[Remaining historical runs and field verification]
+ E --> F[Nine HEC-HMS runs and matched verification]
+ F --> G[Recession checks and field verification]
  G --> H[Frequency analysis and design discharge]
  H --> I[HEC-RAS bridge hydraulics]
  I --> J[Scour and geotechnical assessment]
@@ -115,7 +131,7 @@ flowchart TD
 
 ## 8. Engineering atlas and technical documentation
 
-The atlas comprises 23 numbered figures. Figures 01–09 cover spatial and hydrological characterization; Figures 10–23 cover rainfall and flood modelling. The earlier figures remain available as historical checkpoints.
+The atlas comprises 28 numbered figures. Figures 01–09 cover spatial and hydrological characterization; Figures 10–28 cover rainfall and flood modelling. The earlier figures remain available as historical checkpoints.
 
 ### Figure 01 — Project location and regional terrain
 
@@ -171,15 +187,15 @@ The atlas comprises 23 numbered figures. Figures 01–09 cover spatial and hydro
 
 [PDF export](03_GIS_Mapping/Hydrological_Atlas/09_Maraval_Response_Time_Comparison.pdf)
 
-### Historical hydrology — Figures 10–23
+### Historical hydrology — Figures 10–28
 
-[View all 14 rainfall and flood modelling figures](04_Hydrological_Analysis/Historical_Storm_Figures/README.md)
+[View all 19 rainfall and flood modelling figures](04_Hydrological_Analysis/Historical_Storm_Figures/README.md)
 
 | Technical report | Scope |
 |---|---|
 | [Preliminary GIS and Catchment Assessment](03_GIS_Mapping/Preliminary_GIS_Results.md) | Terrain, D8 drainage, catchment, morphometry and maps 01–03 |
 | [Preliminary Hydrological Assessment](03_GIS_Mapping/Hydrological_Atlas/README.md) | Outlet screening, land cover, soil and CN lookup assumptions, hypothetical runoff and response-time calculations |
-| [Historical Rainfall and HEC-HMS Assessment](04_Hydrological_Analysis/Historical_Rainfall_HEC_HMS_Assessment.md) | Rainfall processing, Python runs, HEC-HMS configuration, DSS verification, three-scenario results and residual analysis |
+| [Historical Rainfall and HEC-HMS Assessment](04_Hydrological_Analysis/Historical_Rainfall_HEC_HMS_Assessment.md) | Rainfall processing, Python runs, HEC-HMS configuration, DSS verification, nine-scenario results and residual analysis |
 
 ## 9. Development roadmap
 
@@ -188,8 +204,9 @@ The atlas comprises 23 numbered figures. Figures 01–09 cover spatial and hydro
 | GIS, drainage, outlet sensitivity, land cover, soils and CN | Preliminary computational work complete |
 | Historical rainfall 2020–2024 | Five years processed; gauge comparison pending |
 | Python historical modelling | 9 of 9 planned simulations computed |
-| HEC-HMS historical modelling | 3 of 9 planned simulations computed; 1 h and 24 h cases pending |
-| Matched hydrograph verification | All three six-hour scenarios checked |
+| HEC-HMS historical modelling | 9 of 9 planned simulations computed; three additional recession reruns passed |
+| Matched hydrograph verification | All nine scenarios checked; 1,386 scenario-interval pairs |
+| Individual CN, abstraction and lag sensitivity | Pending |
 | Long-term rainfall / frequency analysis | Pending; 2001–2019 not yet processed |
 | Survey, measured flow calibration, design criteria and adopted discharge | Pending |
 | HEC-RAS, opening, afflux, freeboard, scour and geotechnical analysis | Pending |
