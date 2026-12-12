@@ -1,4 +1,4 @@
-# Historical rainfall and flood modelling — Figures 10–28
+# Historical rainfall and flood modelling — Figures 10–33
 
 **Engineering investigation:** Rheal Thomas  
 **Study area:** Maraval, Trinidad and Tobago  
@@ -7,7 +7,7 @@
 
 [Technical assessment](../Historical_Rainfall_HEC_HMS_Assessment.md) | [GIS atlas](../../03_GIS_Mapping/Hydrological_Atlas/README.md)
 
-Figures 10–18 retain the earlier computational checkpoints; Figures 19–23 extend the six-hour comparison to all three HEC-HMS parameter scenarios; Figures 24–28 consolidate all nine scenarios and one-hour recession convergence.
+Figures 10–18 retain the earlier computational checkpoints; Figures 19–23 extend the six-hour comparison to all three HEC-HMS parameter scenarios; Figures 24–28 consolidate all nine scenarios and one-hour recession convergence. Figures 29–33 document Phase 12 individual parameter sensitivity and deterministic factorial envelopes.
 
 ## Figure 10 — Annual catchment rainfall
 
@@ -123,6 +123,36 @@ Matched interval-average peak differences and RMSE, not observed-flow errors.
 
 One-hour recession extension recovers remaining runoff without altering the original hydrograph.
 
+## Figure 29 — Individual parameter sensitivity
+
+![Individual parameter sensitivity](29_Maraval_Individual_Parameter_Sensitivity.png)
+
+Seven six-hour cases, comparing each implementation against its own reference.
+
+## Figure 30 — Historical scenario envelopes
+
+![Historical scenario envelopes](30_Maraval_Historical_Scenario_Envelopes.png)
+
+Minimum, reference and maximum peaks and volumes over 27 parameter combinations per window.
+
+## Figure 31 — Pointwise hydrograph envelopes
+
+![Pointwise hydrograph envelopes](31_Maraval_Hydrograph_Envelopes.png)
+
+Pointwise ranges across scenarios; the envelope boundary need not be a realizable hydrograph.
+
+## Figure 32 — Factorial contributions
+
+![Factorial contributions](32_Maraval_Factorial_Contributions.png)
+
+Arithmetic factorial variation shares for peak, volume and timing, not probabilities.
+
+## Figure 33 — Conditional sensitivity ranges
+
+![Conditional sensitivity ranges](33_Maraval_Conditional_Sensitivity.png)
+
+Conditional ranges at fixed levels of the other two factors.
+
 ## Interpretation and limitations
 
 The 27 June 2023 six-hour event used 84.660 mm of identical catchment-weighted rainfall. The three matched comparisons span 102 five-minute intervals; RMSE ranges from 0.967 to 1.179 m³/s. Relative integrated volume discrepancies are approximately 0.0150%, 0.0074% and 0.0011%. The scenarios are not confidence limits or return-period floods; gauge calibration, survey verification and design flood selection remain pending. Small HEC-HMS recession tails remain. Evidence: reported local Phase 9K, 10E and 10F outputs, 10–11 December 2026. Raw data and new scripts are excluded.
@@ -130,4 +160,6 @@ The 27 June 2023 six-hour event used 84.660 mm of identical catchment-weighted r
 
 The six-hour window produces the largest peak in all three coupled scenarios in both implementations. Matched peak differences range from -2.626% to +6.448%; RMSE ranges from 0.642 to 1.829 m³/s. Absolute matched-window volume differences do not exceed 0.5375%. Matched peak endpoints agree within five minutes. This is shared-input computational consistency, not independent calibration or a quantified prediction uncertainty.
 
-The 60-minute and 1440-minute windows overlap on 5 October 2022 and are not independent events. The 360-minute window is from 27 June 2023. Comparisons use source-aligned elapsed time: the earlier six-hour HMS control retained Trinidad local-time metadata while the input clock labels were taken from UTC rainfall. Absolute physical timestamps require confirmation before field comparison. Original five-minute common windows are retained; six-hour and 24-hour recession tails have not been extended. No design discharge or return period is adopted.
+The 60-minute and 1440-minute windows overlap on 5 October 2022 and are not independent events. The 360-minute window is from 27 June 2023. Comparisons use source-aligned elapsed time: the earlier six-hour HMS control retained Trinidad local-time metadata while the input clock labels were taken from UTC rainfall. Absolute physical timestamps require confirmation before field comparison. Original five-minute common windows are retained; the original six-hour and 24-hour Phase 11 recession windows were not extended in that phase. Phase 12 subsequently extended the six-hour reference and individual sensitivity cases; all 81 Python factorial cases use the longer recession. No design discharge or return period is adopted.
+
+Phase 12 uses 81 Python combinations across three historical windows and seven paired six-hour sensitivity runs. Grid shares are not probabilistic; pointwise hydrograph envelopes are not necessarily realizable single hydrographs. Refer to the technical assessment for numerical results and limitations.

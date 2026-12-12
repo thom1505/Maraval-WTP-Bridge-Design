@@ -173,7 +173,7 @@ For the one-hour cases, zero-rainfall recession was extended from 150 to 330 min
 | Reference | 126,381.60 | 126,689.72 | 308.12 | -0.000591 | 0.000 |
 | Upper | 182,258.97 | 182,312.12 | 53.14 | -0.000541 | 0.000 |
 
-The 60-minute and 1440-minute windows overlap on 5 October 2022 and are not independent events. The 360-minute window is from 27 June 2023. Comparisons use source-aligned elapsed time: the earlier six-hour HMS control retained Trinidad local-time metadata while the input clock labels were taken from UTC rainfall. Absolute physical timestamps require confirmation before field comparison. Original five-minute common windows are retained; six-hour and 24-hour recession tails have not been extended. No design discharge or return period is adopted.
+The 60-minute and 1440-minute windows overlap on 5 October 2022 and are not independent events. The 360-minute window is from 27 June 2023. Comparisons use source-aligned elapsed time: the earlier six-hour HMS control retained Trinidad local-time metadata while the input clock labels were taken from UTC rainfall. Absolute physical timestamps require confirmation before field comparison. Original five-minute common windows are retained; the original six-hour and 24-hour Phase 11 recession windows were not extended in that phase. Phase 12 subsequently extended the six-hour reference and individual sensitivity cases; all 81 Python factorial cases use the longer recession. No design discharge or return period is adopted.
 
 ![Maraval Nine Scenario Peaks](Historical_Storm_Figures/24_Maraval_Nine_Scenario_Peaks.png)
 
@@ -185,6 +185,61 @@ The 60-minute and 1440-minute windows overlap on 5 October 2022 and are not inde
 
 ![Maraval Recession Convergence](Historical_Storm_Figures/28_Maraval_Recession_Convergence.png)
 
+### Phase 12 — Individual sensitivity, interactions and historical scenario envelopes
+
+The six-hour 27 June 2023 window (84.660425 mm) was used for seven one-factor-at-a-time simulations in Python and HEC-HMS. A separate 27-combination Python factorial experiment was then extended to all three historical rainfall windows (81 combinations in total, including the 27 six-hour combinations). The same 13.1076 km² area, loss and transform assumptions apply. Each window uses a 330-minute zero-rainfall recession, with five-minute computation and a 2.5-minute Python refinement test. The rounded parameters below differ slightly from the original Phase 9A exact parameter values. CN and initial abstraction are deliberately independent here, rather than imposing Ia = 0.2S.
+
+| Parameter | Low | Reference | High |
+|---|---:|---:|---:|
+| CN | 78.127 | 81.007 | 85.378 |
+| Ia (mm) | 8.700 | 11.910 | 14.222 |
+| Lag (min) | 32.289 | 37.387 | 40.879 |
+
+| Six-hour case | Python mean peak (m³/s) | HMS estimated mean peak (m³/s) | HMS full runoff (m³) | HMS vs Python peak (%) |
+|---|---:|---:|---:|---:|
+| Reference | 75.408 | 73.631 | 524,351.69 | -2.356 |
+| CN low | 69.356 | 67.787 | 482,222.92 | -2.262 |
+| CN high | 85.640 | 83.466 | 596,757.29 | -2.538 |
+| Ia low | 78.418 | 76.661 | 558,104.02 | -2.240 |
+| Ia high | 73.051 | 71.300 | 500,296.26 | -2.397 |
+| Lag short | 77.644 | 76.358 | 524,351.69 | -1.656 |
+| Lag long | 73.808 | 71.730 | 524,351.69 | -2.815 |
+
+The seven comparisons cover 966 scenario-interval pairs. Maximum absolute peak difference is 2.8154%; maximum relative full-volume difference is approximately 7.843e-7 percent (less than 0.005 m³ absolute). All seven HEC-HMS runs end at zero flow. The six-hour reference rerun using UTC control metadata and longer recession reproduced all original discharge samples exactly. The original Phase 11 common-window metrics remain unchanged; absolute field timing is not independently verified. The one-factor peak ranges relative to each model's reference are CN 21.595% / 21.294%, Ia 7.117% / 7.281%, and lag 5.088% / 6.286% (Python / HMS). Lag conserves full runoff volume.
+
+| Rainfall window | Rainfall (mm) | Minimum peak | Reference peak | Maximum peak | Full runoff volume range (m³) | Peak timing range (min) |
+|---|---:|---:|---:|---:|---:|---:|
+| 1 h | 41.216 | 23.814 | 32.646 | 50.654 | 97,358–182,312 | 80–95 |
+| 6 h | 84.660 | 65.524 | 75.408 | 91.266 | 459,444–633,100 | 195–210 |
+| 24 h | 121.913 | 51.313 | 62.954 | 83.463 | 850,174–1,072,035 | 195–210 |
+
+Peaks are Python five-minute interval means (m³/s); timing is elapsed from the window start. The six-hour window produces the largest peak among the three tested windows, not a proven critical design duration. Minimum peaks occur at CN low / Ia high / lag long; maximum peaks at CN high / Ia low / lag short. Volume is independent of lag to numerical precision. The 81 cases include 15,390 scenario-interval pairs (27 × (78 + 138 + 354)); they are deterministic parameter combinations, not independent storm observations. Maximum absolute mass balance residual is 2.33e-10 m³; maximum absolute fine-step peak differences for 1, 6 and 24 hours are 3.172%, 0.993% and 2.007% respectively. Uniform subdivision adds no rainfall information.
+
+| Factorial share of peak variation | 1 h | 6 h | 24 h |
+|---|---:|---:|---:|
+| CN | 50.026% | 85.897% | 69.643% |
+| Ia | 34.864% | 9.143% | 15.394% |
+| Lag | 14.444% | 4.921% | 14.770% |
+| Interactions combined | 0.666% | 0.039% | 0.193% |
+
+| Conditional peak range (m³/s), min–max | 1 h | 6 h | 24 h |
+|---|---:|---:|---:|
+| CN | 9.159–13.334 | 15.915–16.893 | 15.138–18.007 |
+| Ia | 7.885–11.224 | 5.086–5.685 | 7.157–8.525 |
+| Lag | 4.682–7.638 | 3.448–4.488 | 6.587–8.814 |
+
+CN has the largest arithmetic peak-variation share in each window; short-window conditional CN and Ia ranges overlap, so uniform conditional dominance is not established for that window. Six-hour runoff volume variation is 79.701% CN, 20.242% Ia and 0.057% CN–Ia interaction; lag accounts for 80.929% of six-hour peak timing variation. These are equal-grid deterministic variance shares, not statistical probabilities, significance tests or confidence limits. Field priorities include soil/land-cover verification, antecedent conditions and timing observations. Physical joint plausibility of parameter combinations remains unverified. Pointwise envelope boundaries do not necessarily represent a single realizable hydrograph. The two October 2022 windows overlap. No measured flow calibration, baseflow, channel routing, rainfall frequency, adopted design discharge or hydraulic capacity has been established. The factorial runs are Python only; the seven six-hour individual cases have HEC-HMS cross-checks, not all 81 cases.
+
+![Individual parameter sensitivity](Historical_Storm_Figures/29_Maraval_Individual_Parameter_Sensitivity.png)
+
+![Historical scenario envelopes](Historical_Storm_Figures/30_Maraval_Historical_Scenario_Envelopes.png)
+
+![Pointwise hydrograph envelopes](Historical_Storm_Figures/31_Maraval_Hydrograph_Envelopes.png)
+
+![Factorial contributions](Historical_Storm_Figures/32_Maraval_Factorial_Contributions.png)
+
+![Conditional sensitivity ranges](Historical_Storm_Figures/33_Maraval_Conditional_Sensitivity.png)
+
 ## 10. Research progress and next steps
 
 | Workstream | Status |
@@ -194,7 +249,7 @@ The 60-minute and 1440-minute windows overlap on 5 October 2022 and are not inde
 | Python historical modelling | 9 of 9 planned simulations computed |
 | HEC-HMS historical modelling | 9 of 9 planned simulations computed; three additional recession reruns passed |
 | Matched hydrograph verification | All nine scenarios checked; 1,386 scenario-interval pairs |
-| Individual CN, abstraction and lag sensitivity | Pending |
+| Individual CN, abstraction and lag sensitivity | Seven paired runs verified; 81 Python factorial combinations across three windows |
 | Long-term rainfall / frequency analysis | Pending; 2001–2019 not yet processed |
 | Survey, measured flow calibration, design criteria and adopted discharge | Pending |
 | HEC-RAS, opening, afflux, freeboard, scour and geotechnical analysis | Pending |
@@ -208,6 +263,6 @@ Public documentation contains selected maps, aggregate results and figures. Raw 
 
 ## 12. Supporting figures and evidence
 
-[Historical rainfall and flood modelling gallery — Figures 10–28](Historical_Storm_Figures/README.md).
+[Historical rainfall and flood modelling gallery — Figures 10–33](Historical_Storm_Figures/README.md).
 
-Evidence: reported Phase 8F/9A rainfall and Python simulation results, Phase 9C DSS readback, Phase 9H/9K reference comparison, Phase 10E sensitivity extraction and Phase 10F matched-interval checks, Phase 11C–11G DSS audits, pilot recovery, batch computations, recession convergence and independent metric recalculation, dated 10–11 December 2026. Data and software attribution: NASA GPM IMERG V07, USACE HEC-HMS 4.14 and HEC-DSS, QGIS, GRASS GIS, Copernicus GLO-30, ESA WorldCover 2021, HYSOGs250m, NRCS SCS methodology, Python and PowerShell. This write-up is based on the reported outputs, not an independent rerun of private model data.
+Evidence: reported Phase 8F/9A rainfall and Python simulation results, Phase 9C DSS readback, Phase 9H/9K reference comparison, Phase 10E sensitivity extraction and Phase 10F matched-interval checks, Phase 11C–11G DSS audits, pilot recovery, batch computations, recession convergence and independent metric recalculation, dated 10–11 December 2026. Phase 12A–12E reported controlled sensitivity, factorial envelope and figure verification outputs, 11 December 2026. Data and software attribution: NASA GPM IMERG V07, USACE HEC-HMS 4.14 and HEC-DSS, QGIS, GRASS GIS, Copernicus GLO-30, ESA WorldCover 2021, HYSOGs250m, NRCS SCS methodology, Python and PowerShell. This write-up is based on the reported outputs, not an independent rerun of private model data.
