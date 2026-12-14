@@ -1,10 +1,46 @@
 # Maraval Water Treatment Plant — Bridge Engineering Design
 
+<!-- LONG_TERM_RAINFALL_START -->
+
+## Latest Research Milestone - 14 December 2026
+
+The Maraval hydrological investigation now includes
+a complete 24-year satellite rainfall database
+covering 2001-2024.
+
+| Research Indicator | Result |
+|---|---:|
+| Historical rainfall coverage | 24 years |
+| Source observations | 1,262,304 |
+| Weighted rainfall intervals | 420,768 |
+| Catchment area | 13.1076 km2 |
+| Independent spatial coverage | 100% |
+| Annual maximum rainfall depths | 168 |
+| Mean annual rainfall | 1,636.40 mm |
+| Historical 24-hour maximum | 121.911 mm |
+| Historical data integrity | PASS |
+| Independent spatial verification | PASS |
+| Annual maximum extraction | PASS |
+
+[View the complete long-term rainfall assessment](04_Hydrological_Analysis/Long_Term_Rainfall_Assessment_2026-12-14.md)
+
+Earlier Python and HEC-HMS simulations remain
+documented as previous research checkpoints.
+
+**Current stage:** Gumbel and GEV frequency analysis,
+statistical uncertainty and IDF development.
+
+**Design status:** Physical and engineering
+validation outstanding.
+
+<!-- LONG_TERM_RAINFALL_END -->
+
+
 ### Integrated geospatial, hydrological, hydraulic and structural engineering assessment
 
 **Engineering investigation:** Rheal Thomas  
 **Study area:** Maraval, Trinidad and Tobago  
-**Research checkpoint:** 11 December 2026  
+**Research checkpoint:** 14 December 2026  
 **Status:** Preliminary Engineering Assessment — Design Verification Pending
 
 ## 1. Executive summary and project purpose
@@ -263,7 +299,7 @@ The atlas comprises 33 numbered figures. Figures 01–09 cover spatial and hydro
 | HEC-HMS historical modelling | 9 of 9 planned simulations computed; three additional recession reruns passed |
 | Matched hydrograph verification | All nine scenarios checked; 1,386 scenario-interval pairs |
 | Individual CN, abstraction and lag sensitivity | Seven paired runs verified; 81 Python factorial combinations across three windows |
-| Long-term rainfall / frequency analysis | Pending; 2001–2019 not yet processed |
+| Long-term rainfall / frequency analysis | 2001–2024 processed; frequency modelling pending |
 | Survey, measured flow calibration, design criteria and adopted discharge | Pending |
 | HEC-RAS, opening, afflux, freeboard, scour and geotechnical analysis | Pending |
 | Structural design, drawings, quantities and independent review | Pending |
