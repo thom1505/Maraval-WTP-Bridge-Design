@@ -1,41 +1,5 @@
 # Maraval Water Treatment Plant — Bridge Engineering Design
 
-<!-- LONG_TERM_RAINFALL_START -->
-
-## Latest Research Milestone - 14 December 2026
-
-The Maraval hydrological investigation now includes
-a complete 24-year satellite rainfall database
-covering 2001-2024.
-
-| Research Indicator | Result |
-|---|---:|
-| Historical rainfall coverage | 24 years |
-| Source observations | 1,262,304 |
-| Weighted rainfall intervals | 420,768 |
-| Catchment area | 13.1076 km2 |
-| Independent spatial coverage | 100% |
-| Annual maximum rainfall depths | 168 |
-| Mean annual rainfall | 1,636.40 mm |
-| Historical 24-hour maximum | 121.911 mm |
-| Historical data integrity | PASS |
-| Independent spatial verification | PASS |
-| Annual maximum extraction | PASS |
-
-[View the complete long-term rainfall assessment](04_Hydrological_Analysis/Long_Term_Rainfall_Assessment_2026-12-14.md)
-
-Earlier Python and HEC-HMS simulations remain
-documented as previous research checkpoints.
-
-**Current stage:** Gumbel and GEV frequency analysis,
-statistical uncertainty and IDF development.
-
-**Design status:** Physical and engineering
-validation outstanding.
-
-<!-- LONG_TERM_RAINFALL_END -->
-
-
 ### Integrated geospatial, hydrological, hydraulic and structural engineering assessment
 
 **Engineering investigation:** Rheal Thomas  
@@ -43,11 +7,57 @@ validation outstanding.
 **Research checkpoint:** 14 December 2026  
 **Status:** Preliminary Engineering Assessment — Design Verification Pending
 
-## 1. Executive summary and project purpose
+## 1. Executive Summary and Project Purpose
 
-The investigation supports preliminary engineering of a proposed crossing over the Maraval River providing access towards the Maraval Water Treatment Plant. The objective is to develop an evidence-based basis for flood conveyance, crossing hydraulics, foundation and structural design, durability and access requirements. The project has progressed from watershed characterization to historical rainfall-runoff modelling and cross-model computational verification.
+### Project background
 
-The retained catchment is 13.1076 km². Five complete IMERG years (2020–2024) yielded 263,088 source records, 87,696 weighted half-hour intervals and 35 annual maxima. Nine Python and nine HEC-HMS historical simulations have been compared over 1,386 scenario-interval pairs. Three additional one-hour recession reruns confirmed runoff recovery. The largest tested native HEC-HMS peak is 89.793 m³/s (six-hour upper case). These historical sensitivity estimates are not adopted design floods. Phase 12 adds seven paired one-factor sensitivity runs and 81 Python factorial combinations across three windows; the largest Phase 12 Python interval-mean peak is 91.266 m³/s. Figures 29–33 document these results.
+The proposed Maraval River bridge crossing is intended to provide reliable and resilient access to the Maraval Water Treatment Plant in Trinidad and Tobago. Given the steep upstream terrain and potential exposure to extreme rainfall and flooding, the crossing requires an integrated engineering assessment that considers catchment hydrology, river hydraulics, erosion, scour, foundation conditions and structural performance.
+
+The objective of this investigation is to establish a scientifically defensible and technically sound basis for the preliminary and detailed engineering design of the proposed bridge, reducing uncertainty in design flood estimation and supporting the long-term safety, durability and operational reliability of critical water supply infrastructure.
+
+### Proposed engineering approach
+
+The investigation integrates geospatial analysis, satellite rainfall assessment, extreme-value statistics, computational hydrology, hydraulic modelling and conventional civil engineering design within a progressive verification framework.
+
+Catchment characteristics are established through digital terrain analysis, drainage network delineation, land-cover classification and hydrological soil assessment. Historical rainfall is then evaluated to determine the magnitude, duration and frequency of extreme precipitation events. These findings will inform rainfall-runoff simulations, design flood hydrographs and hydraulic assessments of the proposed crossing.
+
+The methodology combines Python-based computational analysis with established engineering software, including QGIS, GRASS GIS, Google Earth Engine, HEC-HMS and, in subsequent stages, HEC-RAS. Cross-model comparisons and systematic sensitivity assessments are used to evaluate numerical consistency and identify the parameters that most strongly influence predicted flood response.
+
+### Research findings and progress
+
+The investigation has delineated and computationally verified a contributing catchment of **13.1076 km²**, comprising 14,564 terrain cells at 30 m resolution.
+
+The historical rainfall assessment has been extended to cover the complete 24-year period from 2001 to 2024 using NASA GPM IMERG V07 satellite precipitation data. A comprehensive quality assurance process successfully verified 1,262,304 source rainfall observations, producing 420,768 catchment-weighted half-hourly rainfall depths and 168 annual rainfall maxima across seven storm durations.
+
+Independent spatial verification confirmed complete rainfall grid coverage of the delineated catchment. The estimated mean annual catchment rainfall is 1,636.40 mm, while the maximum historical 24-hour rainfall depth is 121.91 mm.
+
+Extreme-value statistical analysis has subsequently generated 98 exploratory return-period rainfall estimates using Gumbel and Generalized Extreme Value (GEV) distributions. Statistical uncertainty was evaluated through 500 paired-year bootstrap replicates and 2,352 leave-one-year-out return-level estimates.
+
+The results provisionally favour the Gumbel distribution as the reference candidate for preliminary rainfall frequency analysis because of its lower AICc across all seven durations, narrower bootstrap confidence intervals and reduced sensitivity to individual historical years. The GEV distribution is retained as an alternative model for assessing extrapolation uncertainty. The independently fitted 200-year GEV depths decrease between 12 and 24 hours, and all seven GEV duration fits attracted bootstrap stability review flags. No final model or design curve is adopted.
+
+Earlier historical rainfall-runoff investigations also included nine Python and nine HEC-HMS simulations, cross-model comparisons, recession convergence testing and 81 factorial parameter sensitivity simulations. The largest tested historical HEC-HMS instantaneous peak was 89.793 m³/s, while the largest Python factorial interval-average peak was 91.266 m³/s. These values represent exploratory historical scenario responses rather than adopted design discharges. The earlier simulations retain their original five-year rainfall inputs and have not been rerun with the refined weights.
+
+[View the complete long-term rainfall assessment](04_Hydrological_Analysis/Long_Term_Rainfall_Assessment_2026-12-14.md) (through annual maxima).
+
+### Proposed engineering deliverables
+
+The remaining investigation will build upon the completed computational work to develop:
+
+- Preliminary intensity-duration-frequency and depth-duration-frequency relationships.
+- Design rainfall events and return-period flood hydrographs.
+- Hydraulic modelling of the river and proposed bridge crossing.
+- Assessment of bridge opening requirements, flood levels, afflux and freeboard.
+- Erosion, scour and foundation assessments.
+- Structural engineering design, drawings, quantities and construction recommendations.
+- Independent technical verification and field validation.
+
+### Engineering significance and current status
+
+The principal value of the investigation is its integration of reproducible computational methods with established engineering practice. Rather than relying on a single rainfall event, empirical formula or unverified numerical model, the methodology evaluates multiple historical events, statistical distributions, parameter combinations and computational implementations.
+
+The resulting framework is intended to support transparent engineering decisions, identify critical uncertainties and provide a documented technical basis for infrastructure resilience and flood-risk management.
+
+The project remains at the preliminary engineering assessment stage. Local rainfall gauge comparison, topographic and channel surveys, measured-flow assessment, geotechnical investigation and independent engineering review are required before final design rainfall, discharge, hydraulic capacity or structural parameters can be adopted.
 
 ## 2. GIS and catchment characterization
 
@@ -83,9 +93,9 @@ ESA WorldCover 2021 and HYSOGs250m provide exploratory composite CN estimates. T
 | Initial abstraction (mm) | 14.222 | 11.910 | 8.700 |
 | Basin lag (min) | 40.879 | 37.387 | 32.289 |
 
-## 4. Historical rainfall and Python simulations
+## 4. Earlier five-year historical rainfall and Python simulations
 
-NASA GPM IMERG V07 half-hourly rainfall was weighted over three cells (77.1285%, 18.9302%, 3.9412%). Annual totals for 2020–2024 are 1,368.104, 2,013.099, 2,209.926, 1,501.271 and 1,481.996 mm respectively. The Python implementation uses cumulative SCS CN losses (initial abstraction = 0.2 times potential maximum retention) and a mass-normalized triangular unit hydrograph. All nine historical runs passed numerical mass-balance checks. Peak values below are five-minute interval averages in m³/s.
+For the earlier historical simulations, NASA GPM IMERG V07 half-hourly rainfall was weighted over three cells (77.1285%, 18.9302%, 3.9412%). Annual totals for 2020–2024 are 1,368.104, 2,013.099, 2,209.926, 1,501.271 and 1,481.996 mm respectively. The Python implementation uses cumulative SCS CN losses (initial abstraction = 0.2 times potential maximum retention) and a mass-normalized triangular unit hydrograph. All nine historical runs passed numerical mass-balance checks. Peak values below are five-minute interval averages in m³/s.
 
 | Duration | Event start (UTC) | Rainfall (mm) | Lower peak | Reference peak | Upper peak |
 |---|---|---:|---:|---:|---:|
@@ -190,7 +200,7 @@ Peaks are Python five-minute interval means (m³/s); timing is elapsed from the 
 | Ia | 7.885–11.224 | 5.086–5.685 | 7.157–8.525 |
 | Lag | 4.682–7.638 | 3.448–4.488 | 6.587–8.814 |
 
-CN has the largest arithmetic peak-variation share in each window; short-window conditional CN and Ia ranges overlap, so uniform conditional dominance is not established for that window. Six-hour runoff volume variation is 79.701% CN, 20.242% Ia and 0.057% CN–Ia interaction; lag accounts for 80.929% of six-hour peak timing variation. These are equal-grid deterministic variance shares, not statistical probabilities, significance tests or confidence limits. Field priorities include soil/land-cover verification, antecedent conditions and timing observations. Physical joint plausibility of parameter combinations remains unverified. Pointwise envelope boundaries do not necessarily represent a single realizable hydrograph. The two October 2022 windows overlap. No measured flow calibration, baseflow, channel routing, rainfall frequency, adopted design discharge or hydraulic capacity has been established. The factorial runs are Python only; the seven six-hour individual cases have HEC-HMS cross-checks, not all 81 cases.
+CN has the largest arithmetic peak-variation share in each window; short-window conditional CN and Ia ranges overlap, so uniform conditional dominance is not established for that window. Six-hour runoff volume variation is 79.701% CN, 20.242% Ia and 0.057% CN–Ia interaction; lag accounts for 80.929% of six-hour peak timing variation. These are equal-grid deterministic variance shares, not statistical probabilities, significance tests or confidence limits. Field priorities include soil/land-cover verification, antecedent conditions and timing observations. Physical joint plausibility of parameter combinations remains unverified. Pointwise envelope boundaries do not necessarily represent a single realizable hydrograph. The two October 2022 windows overlap. For these earlier historical simulations, measured flow calibration, baseflow and channel routing were not established or included; no adopted design discharge or hydraulic capacity has been established. The factorial runs are Python only; the seven six-hour individual cases have HEC-HMS cross-checks, not all 81 cases.
 
 ![Individual parameter sensitivity](04_Hydrological_Analysis/Historical_Storm_Figures/29_Maraval_Individual_Parameter_Sensitivity.png)
 
@@ -208,7 +218,7 @@ CN has the largest arithmetic peak-variation share in each window; short-window 
 flowchart TD
  A[Terrain and D8 drainage] --> B[Catchment and outlet checks]
  B --> C[Land cover, soils, CN and lag]
- C --> D[Five-year rainfall assessment]
+ C --> D[Initial five-year rainfall assessment]
  D --> E[Nine Python simulations]
  E --> F[Nine HEC-HMS runs and matched verification]
  F --> G[Recession checks and field verification]
@@ -299,7 +309,7 @@ The atlas comprises 33 numbered figures. Figures 01–09 cover spatial and hydro
 | HEC-HMS historical modelling | 9 of 9 planned simulations computed; three additional recession reruns passed |
 | Matched hydrograph verification | All nine scenarios checked; 1,386 scenario-interval pairs |
 | Individual CN, abstraction and lag sensitivity | Seven paired runs verified; 81 Python factorial combinations across three windows |
-| Long-term rainfall / frequency analysis | 2001–2024 processed; frequency modelling pending |
+| Long-term rainfall / frequency analysis | 2001–2024 processed; Gumbel and GEV fitted; bootstrap and influence screening complete; preliminary IDF/DDF verification pending |
 | Survey, measured flow calibration, design criteria and adopted discharge | Pending |
 | HEC-RAS, opening, afflux, freeboard, scour and geotechnical analysis | Pending |
 | Structural design, drawings, quantities and independent review | Pending |
@@ -308,8 +318,8 @@ The atlas comprises 33 numbered figures. Figures 01–09 cover spatial and hydro
 
 QGIS 3.44.16, GRASS GIS 8.5, GDAL 3.13.3, Python/PyQGIS, HEC-HMS 4.14, HEC-DSS and PowerShell/Jython support the completed computational work. HEC-RAS and structural software are planned for subsequent stages.
 
-The 30 m surface model is not a surveyed channel or bare-earth model. Vertical datum, outlet location and channel geometry require field verification. WorldCover 2021 may not reflect recent development; built-up land is not directly connected impervious area. Resampling the approximately 250 m soil product to a 10 m grid adds no new soil information. The satellite rainfall series requires ground-gauge assessment; five years of annual maxima are not sufficient to establish a defensible design-frequency analysis alone. Historical windows can overlap and are not necessarily complete storms. Each event starts with fresh initial abstraction; antecedent moisture adjustment, baseflow and explicit channel routing are excluded. Lower, reference and upper cases are coupled parameter scenarios, not statistical confidence bounds. Shared-input computational agreement is not independent calibration. No return-period flood, approved design discharge, hydraulic capacity, freeboard, scour depth, foundation or structural adequacy has been established.
+The 30 m surface model is not a surveyed channel or bare-earth model. Vertical datum, outlet location and channel geometry require field verification. WorldCover 2021 may not reflect recent development; built-up land is not directly connected impervious area. Resampling the approximately 250 m soil product to a 10 m grid adds no new soil information. The extended 24-year satellite rainfall series requires ground-gauge assessment. Rare return periods involve substantial extrapolation; the bootstrap intervals assume stationary, independent years and do not account for satellite bias or engineering uncertainty. Historical windows can overlap and are not necessarily complete storms. Each event starts with fresh initial abstraction; antecedent moisture adjustment, baseflow and explicit channel routing are excluded. Lower, reference and upper cases are coupled parameter scenarios, not statistical confidence bounds. Shared-input computational agreement is not independent calibration. No return-period flood, approved design discharge, hydraulic capacity, freeboard, scour depth, foundation or structural adequacy has been established.
 
-This public repository contains selected maps, figures and aggregate findings. Private model databases, raw rainfall, restricted GIS and survey data, proprietary drawings and new computational scripts are excluded from this update. Evidence is the reported local computational output from 9–11 December 2026; the underlying datasets have not been independently rerun for this documentation.
+This public repository contains selected maps, figures and aggregate findings. Private model databases, raw rainfall, restricted GIS and survey data, proprietary drawings and new computational scripts are excluded from this update. Evidence is the reported local computational output from 9–14 December 2026; the underlying datasets have not been independently rerun for this documentation.
 
 **Attribution:** Copernicus GLO-30; GRASS GIS; [ESA WorldCover](https://esa-worldcover.org/en/data-access); [HYSOGs250m](https://doi.org/10.3334/ORNLDAAC/1566); NASA GPM IMERG V07; USACE HEC-HMS and HEC-DSS; NRCS SCS methodology; [OpenStreetMap contributors](https://www.openstreetmap.org/copyright).
