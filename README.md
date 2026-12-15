@@ -216,24 +216,52 @@ CN has the largest arithmetic peak-variation share in each window; short-window 
 
 ![Conditional sensitivity ranges](04_Hydrological_Analysis/Historical_Storm_Figures/33_Maraval_Conditional_Sensitivity.png)
 
-## 7. Engineering workflow
+## 7. Integrated engineering workflow
+
+**Current checkpoint (14 December 2026): Phase 11F completed.** See the [synthetic storm and rainfall-runoff verification report](04_Hydrological_Analysis/Synthetic_Storm_Runoff_Checkpoint_2026-12-14.md) for results and Figures 37–43.
 
 ```mermaid
 flowchart TD
- A[Terrain and D8 drainage] --> B[Catchment and outlet checks]
- B --> C[Land cover, soils, CN and lag]
- C --> D[Initial five-year rainfall assessment]
- D --> E[Nine Python simulations]
- E --> F[Nine HEC-HMS runs and matched verification]
- F --> G[Recession checks and field verification]
- G --> L[Individual and factorial sensitivity]
- L --> H[Frequency analysis and design discharge]
- H --> I[HEC-RAS bridge hydraulics]
- I --> J[Scour and geotechnical assessment]
- J --> K[Structural design and independent review]
- classDef done fill:#e7f3e8,stroke:#428653,color:#153b20
- class A,B,C,D,E,F,L done
+    A[Terrain and GIS characterization] --> B[Catchment delineation and connectivity]
+    B --> C[Land cover, soils, CN and lag]
+    C --> D[Historical rainfall and runoff modelling]
+    D --> E[Historical Python and native HEC-HMS checks]
+    E --> F[Recession and factorial sensitivity]
+    B --> G[24-year IMERG archive and integrity audit]
+    G --> H[Independent grid weighting and catchment rainfall]
+    H --> I[Annual maximum rainfall extraction]
+    I --> J[Gumbel and GEV frequency fitting]
+    J --> K[Bootstrap and influence assessment]
+    K --> L[Preliminary IDF and DDF reference candidate]
+    L --> M[196 synthetic storm profiles]
+    F --> N[588 initial Python runoff simulations]
+    M --> N
+    N --> O[27 native HEC-HMS cases and 6972 matched intervals]
+    O --> P[4032 refined runoff scenarios and regression checks]
+    P --> Q[Phase 11G.1: multi-day rainfall extension]
+    Q --> R[Extended duration and uncertainty screening]
+    R --> S[Native checks of newly selected cases]
+    S --> T[Integrated preliminary discharge assessment]
+    V[Gauge validation and observed-flow calibration] --> T
+    T --> U[Design criteria and discharge adoption]
+    W[Field survey and design review] --> U
+    U --> X[HEC-RAS bridge hydraulics and freeboard]
+    W --> X
+    X --> Y[Scour and geotechnical foundation assessment]
+    Y --> Z[Structural design and independent review]
+    classDef complete fill:#e7f3e8,stroke:#428653,color:#153b20
+    classDef next fill:#fff3cd,stroke:#d97706,color:#78350f,stroke-width:3px
+    classDef pending fill:#f1f5f9,stroke:#64748b,color:#334155
+    classDef review fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
+    class A,B,C,D,E,F,G,H,I,J,K,L,M,N,O,P complete
+    class Q next
+    class R,S,T,X,Y,Z pending
+    class U,V,W review
 ```
+
+Green: completed preliminary computations. Amber: next investigation. Grey: pending computational or engineering work. Blue: field validation, review or approval required.
+
+All 588 original scenarios were reproduced exactly by the refined grid. No additional higher peak was identified through 24 hours; 12 of 21 critical groups remain at the upper duration boundary. Phase 11G.1 will test longer historical rainfall windows. The native HEC-HMS batch is a cross-model computational check, not field calibration. No adopted design discharge, bridge geometry, scour depth or structural parameters have been established.
 
 ## 8. Engineering atlas and technical documentation
 
@@ -310,6 +338,8 @@ The atlas comprises 36 numbered figures, including the three preliminary rainfal
 [View all three rainfall frequency figures and statistical results](04_Hydrological_Analysis/Rainfall_Frequency_Assessment_2026-12-14.md)
 
 ## 9. Development roadmap
+
+**Status update:** Phase 11F supersedes earlier computational roadmap milestones below. See Section 7 and the checkpoint report for the current status and next phase.
 
 | Workstream | Status |
 |---|---|
