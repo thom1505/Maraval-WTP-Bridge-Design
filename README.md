@@ -218,50 +218,36 @@ CN has the largest arithmetic peak-variation share in each window; short-window 
 
 ## 7. Integrated engineering workflow
 
-**Current checkpoint (14 December 2026): Phase 11F completed.** See the [synthetic storm and rainfall-runoff verification report](04_Hydrological_Analysis/Synthetic_Storm_Runoff_Checkpoint_2026-12-14.md) for results and Figures 37–43.
+**Current checkpoint (15 December 2026): Phase 11I.2 completed — exploratory computational hydrology, not approved for design.** See the [integrated preliminary hydrology checkpoint](04_Hydrological_Analysis/Integrated_Preliminary_Hydrology_Checkpoint_2026-12-15.md) and Figures 44–47. The [Phase 11F checkpoint](04_Hydrological_Analysis/Synthetic_Storm_Runoff_Checkpoint_2026-12-14.md) remains a historical record.
 
 ```mermaid
 flowchart TD
-    A[Terrain and GIS characterization] --> B[Catchment delineation and connectivity]
-    B --> C[Land cover, soils, CN and lag]
-    C --> D[Historical rainfall and runoff modelling]
-    D --> E[Historical Python and native HEC-HMS checks]
-    E --> F[Recession and factorial sensitivity]
-    B --> G[24-year IMERG archive and integrity audit]
-    G --> H[Independent grid weighting and catchment rainfall]
-    H --> I[Annual maximum rainfall extraction]
-    I --> J[Gumbel and GEV frequency fitting]
-    J --> K[Bootstrap and influence assessment]
-    K --> L[Preliminary IDF and DDF reference candidate]
-    L --> M[196 synthetic storm profiles]
-    F --> N[588 initial Python runoff simulations]
-    M --> N
-    N --> O[27 native HEC-HMS cases and 6972 matched intervals]
-    O --> P[4032 refined runoff scenarios and regression checks]
-    P --> Q[Phase 11G.1: multi-day rainfall extension]
-    Q --> R[Extended duration and uncertainty screening]
-    R --> S[Native checks of newly selected cases]
-    S --> T[Integrated preliminary discharge assessment]
-    V[Gauge validation and observed-flow calibration] --> T
-    T --> U[Design criteria and discharge adoption]
-    W[Field survey and design review] --> U
-    U --> X[HEC-RAS bridge hydraulics and freeboard]
-    W --> X
-    X --> Y[Scour and geotechnical foundation assessment]
-    Y --> Z[Structural design and independent review]
+    A[Terrain and catchment characterization] --> B[24-year weighted IMERG rainfall record]
+    B --> C[Annual maxima and frequency fits to 168 hours]
+    C --> D[500 paired-year bootstrap draws]
+    C --> E[28224 point runoff scenarios]
+    E --> F[Nested rainfall consistency sensitivity]
+    F --> G[Bounded critical duration screening]
+    G --> H[39 selected native HEC-HMS runs]
+    D --> I[19500 conditional uncertainty simulations]
+    H --> I
+    I --> J[Integrated discharge register and 126 interval checks]
+    J --> K[42 exploratory steady-flow sensitivity cases]
+    K --> L[HEC-RAS geometry and boundary condition preparation]
+    M[Survey and observed rainfall and discharge validation] --> L
+    L --> N[Exploratory hydraulic sensitivity and scour]
+    M --> O[Design criteria and independent engineering review]
+    N --> O
+    O --> P[Approved design and structural assessment]
     classDef complete fill:#e7f3e8,stroke:#428653,color:#153b20
-    classDef next fill:#fff3cd,stroke:#d97706,color:#78350f,stroke-width:3px
+    classDef next fill:#fff3cd,stroke:#d97706,color:#78350f
     classDef pending fill:#f1f5f9,stroke:#64748b,color:#334155
-    classDef review fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    class A,B,C,D,E,F,G,H,I,J,K,L,M,N,O,P complete
-    class Q next
-    class R,S,T,X,Y,Z pending
-    class U,V,W review
+    class A,B,C,D,E,F,G,H,I,J,K complete
+    class L next
+    class M,N,O,P pending
 ```
 
-Green: completed preliminary computations. Amber: next investigation. Grey: pending computational or engineering work. Blue: field validation, review or approval required.
-
-All 588 original scenarios were reproduced exactly by the refined grid. No additional higher peak was identified through 24 hours; 12 of 21 critical groups remain at the upper duration boundary. Phase 11G.1 will test longer historical rainfall windows. The native HEC-HMS batch is a cross-model computational check, not field calibration. No adopted design discharge, bridge geometry, scour depth or structural parameters have been established.
+The 100-year rainfall reference case gives a Python five-minute mean peak of 107.824 m³/s and a native HEC-HMS sampled endpoint peak of 108.694 m³/s. The all-draw projected conditional reference interval is 75.366–131.304 m³/s; upper-parameter 97.5th percentile is 146.911 m³/s. These are conditional exploratory estimates, not adopted flood discharges. No duration winner reaches the seven-day boundary within the tested point-estimate grid. All 18 distinct current-versus-prior native duration comparisons retain their rankings. Physical validation, moisture recovery assessment, gauge bias and engineering review remain outstanding. The next computational phase is hydraulic model readiness and geometry verification, not design adoption.
 
 ## 8. Engineering atlas and technical documentation
 
@@ -339,7 +325,7 @@ The atlas comprises 36 numbered figures, including the three preliminary rainfal
 
 ## 9. Development roadmap
 
-**Status update:** Phase 11F supersedes earlier computational roadmap milestones below. See Section 7 and the checkpoint report for the current status and next phase.
+**Status update:** Phase 11I.2 supersedes earlier computational roadmap milestones below. See Section 7 and the integrated checkpoint for the current status and next phase.
 
 | Workstream | Status |
 |---|---|
