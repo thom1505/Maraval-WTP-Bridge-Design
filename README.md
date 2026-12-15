@@ -39,11 +39,15 @@ Earlier historical rainfall-runoff investigations also included nine Python and 
 
 [View the complete long-term rainfall assessment](04_Hydrological_Analysis/Long_Term_Rainfall_Assessment_2026-12-14.md) (through annual maxima).
 
+The preliminary IDF and DDF investigation is now computationally complete. All 49 Gumbel reference estimates satisfy the implemented point consistency checks. The alternative GEV curves retain one duration-consistency violation and greater bootstrap instability. Three new statistical rainfall figures document the results.
+
+[View the rainfall frequency and uncertainty assessment](04_Hydrological_Analysis/Rainfall_Frequency_Assessment_2026-12-14.md)
+
 ### Proposed engineering deliverables
 
 The remaining investigation will build upon the completed computational work to develop:
 
-- Preliminary intensity-duration-frequency and depth-duration-frequency relationships.
+- Refinement and independent validation of the preliminary intensity-duration-frequency and depth-duration-frequency relationships.
 - Design rainfall events and return-period flood hydrographs.
 - Hydraulic modelling of the river and proposed bridge crossing.
 - Assessment of bridge opening requirements, flood levels, afflux and freeboard.
@@ -233,7 +237,7 @@ flowchart TD
 
 ## 8. Engineering atlas and technical documentation
 
-The atlas comprises 33 numbered figures. Figures 01–09 cover spatial and hydrological characterization; Figures 10–33 cover rainfall and flood modelling. The earlier figures remain available as historical checkpoints.
+The atlas comprises 36 numbered figures, including the three preliminary rainfall frequency figures. Figures 01–09 cover spatial and hydrological characterization; Figures 10–33 cover rainfall and flood modelling. The earlier figures remain available as historical checkpoints.
 
 ### Figure 01 — Project location and regional terrain
 
@@ -299,6 +303,12 @@ The atlas comprises 33 numbered figures. Figures 01–09 cover spatial and hydro
 | [Preliminary Hydrological Assessment](03_GIS_Mapping/Hydrological_Atlas/README.md) | Outlet screening, land cover, soil and CN lookup assumptions, hypothetical runoff and response-time calculations |
 | [Historical Rainfall and HEC-HMS Assessment](04_Hydrological_Analysis/Historical_Rainfall_HEC_HMS_Assessment.md) | Rainfall processing, Python runs, HEC-HMS configuration, DSS verification, nine-scenario results, residual analysis and factorial parameter sensitivity |
 
+### Rainfall frequency - Figures 34-36
+
+![Preliminary Gumbel IDF curves](04_Hydrological_Analysis/Rainfall_Frequency_Figures/35_Maraval_Preliminary_IDF.png)
+
+[View all three rainfall frequency figures and statistical results](04_Hydrological_Analysis/Rainfall_Frequency_Assessment_2026-12-14.md)
+
 ## 9. Development roadmap
 
 | Workstream | Status |
@@ -309,7 +319,7 @@ The atlas comprises 33 numbered figures. Figures 01–09 cover spatial and hydro
 | HEC-HMS historical modelling | 9 of 9 planned simulations computed; three additional recession reruns passed |
 | Matched hydrograph verification | All nine scenarios checked; 1,386 scenario-interval pairs |
 | Individual CN, abstraction and lag sensitivity | Seven paired runs verified; 81 Python factorial combinations across three windows |
-| Long-term rainfall / frequency analysis | 2001–2024 processed; Gumbel and GEV fitted; bootstrap and influence screening complete; preliminary IDF/DDF verification pending |
+| Long-term rainfall / frequency analysis | Preliminary IDF/DDF curves and uncertainty screening complete; gauge validation pending |
 | Survey, measured flow calibration, design criteria and adopted discharge | Pending |
 | HEC-RAS, opening, afflux, freeboard, scour and geotechnical analysis | Pending |
 | Structural design, drawings, quantities and independent review | Pending |
