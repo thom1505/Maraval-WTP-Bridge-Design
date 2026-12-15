@@ -218,6 +218,9 @@ CN has the largest arithmetic peak-variation share in each window; short-window 
 
 ## 7. Integrated engineering workflow
 
+**Hydraulic readiness update (15 December 2026): Phase 12A inventory and site-map export completed; geometry and field verification outstanding.** [Hydraulic readiness checkpoint](04_Hydrological_Analysis/Hydraulic_Readiness_Checkpoint_2026-12-15.md). No native HEC-RAS simulations or design adoption.
+
+
 **Current checkpoint (15 December 2026): Phase 11I.2 completed — exploratory computational hydrology, not approved for design.** See the [integrated preliminary hydrology checkpoint](04_Hydrological_Analysis/Integrated_Preliminary_Hydrology_Checkpoint_2026-12-15.md) and Figures 44–47. The [Phase 11F checkpoint](04_Hydrological_Analysis/Synthetic_Storm_Runoff_Checkpoint_2026-12-14.md) remains a historical record.
 
 ```mermaid
