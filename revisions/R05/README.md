@@ -1,0 +1,2 @@
+# R05 exploratory hydrographs
+Not for construction. Composite CN values from the supplied Phase 6C source; uniform hypothetical storms, one-minute increments, triangular unit hydrograph with lag 0.6 Tc and base 2.67 time to peak. Discrete kernel normalized to conserve runoff volume. No baseflow, channel routing, calibrated lag, IDF or return periods. Kirpich inputs are preliminary. Composite CN differs slightly from distributed runoff. Run `python hydrographs.py` to reproduce 36 scenarios. No raw survey or GIS data included. Publication subject to owner clearance.
