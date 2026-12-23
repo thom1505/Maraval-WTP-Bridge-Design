@@ -33,3 +33,8 @@ Thumbs.db
 # Software output
 *.out
 *.dss
+
+/Private_Data/
+*.qgz
+*.qgs
+__pycache__/
