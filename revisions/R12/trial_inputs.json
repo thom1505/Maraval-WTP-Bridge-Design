@@ -1,0 +1,16 @@
+{
+  "assumed_phi": 0.9,
+  "assumed_fy_MPa": 420,
+  "assumed_dv_mm": 900,
+  "trial_bar_diameter_mm": 12,
+  "trial_vertical_legs": 2,
+  "trial_theta_deg": [
+    30,
+    40,
+    45
+  ],
+  "trial_concrete_fractions": [
+    0,
+    0.4
+  ]
+}
