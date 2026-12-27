@@ -1,3 +1,106 @@
+# Maraval WTP Access Bridge
+
+**Preliminary engineering study · Maraval, Trinidad and Tobago**
+
+The study examines a proposed access bridge to the Maraval Water Treatment
+Plant. It brings together catchment and rainfall analysis, exploratory flood
+modelling, hydraulic screening and structural load assessment. The aim is to
+identify the evidence needed to select and verify a crossing that can support
+reliable plant access during flooding.
+
+**Current checkpoint** — [R10 trial prestressed girder screening](revisions/R10/README.md).
+The latest work is conceptual. No final span, flood level, girder design,
+foundation or construction approval has been established.
+
+## Progress to date
+
+| Revision | Work completed | Current limit |
+| --- | --- | --- |
+| [R04](revisions/R04/README.md) | Established trial crossing geometry and initial hydraulic and structural assumptions. | Geometry and freeboard are unverified. |
+| [R05](revisions/R05/README.md) | Produced 36 exploratory rainfall-runoff hydrographs. | Hypothetical storms and uncalibrated response; no return periods assigned. |
+| [R06](revisions/R06/README.md) | Ran 144 idealised rectangular-channel sensitivity cases. | Uniform-flow estimates do not establish bridge water levels. |
+| [R07](revisions/R07/README.md) | Ran 432 idealised contraction-energy cases and prepared survey and bridge-geometry templates. | Surveyed HEC-RAS modelling remains outstanding. |
+| [R08](revisions/R08/README.md) | Calculated whole-bridge dead-load effects and unit-load influence lines. | No girder capacity or traffic checks at this stage. |
+| [R09](revisions/R09/README.md) | Screened one-lane HL-93 truck, tandem and lane loading for four assumed spans. | Whole-bridge effects; transverse distribution and full combinations unverified. |
+| [R10](revisions/R10/README.md) | Screened trial girder stresses, factored demands and conditional flexural resistance across 12 cases. | Shear resistance, strand design, losses and full code compliance remain unverified. |
+
+The desktop catchment delineation reports **13.1076 km²** and a **7.33 km**
+longest flow path. These values depend on terrain data and outlet selection.
+Earlier rainfall and GIS research is retained in the detailed record below.
+
+## Trial dimensions
+
+These are modelling inputs, not surveyed or approved dimensions. Clear
+hydraulic opening and bearing-to-bearing span must be established separately.
+
+| Element | Trial value | Status |
+| --- | --- | --- |
+| Hydraulic opening | 20 m; alternatives 15, 25 and 30 m | R04–R07 sensitivity values |
+| Structural support span | 15, 20, 25 and 30 m | R08–R10 assumed spans |
+| Overall deck width | 7.50 m | Trial layout |
+| Prestressed girders | 5; 1.20 m deep | Trial layout |
+| Structural deck slab | 0.20 m thick | Trial input |
+| Additional surfacing | 0.075 m thick | Trial input |
+| Freeboard | 1.0 m target | Water level and soffit not verified |
+| Trial girder flanges | 0.75 m wide; top 0.20 m and bottom 0.25 m thick | Idealised R10 section |
+| Trial girder web | 0.15 m thick | Idealised R10 section |
+| Trial composite slab width | 1.50 m per girder | Assumed effective width, pending verification |
+
+## Design references and methods
+
+| Reference or method | How it is used |
+| --- | --- |
+| [AASHTO LRFD Bridge Design Specifications, 10th edition (2024)](https://store.transportation.org/Item/PublicationDetail?ID=5377) | Proposed reference for Sections 3 (loads) and 5 (concrete). R09 uses HL-93; R10 uses simplified trial stress and flexural calculations. Governing local adoption and full compliance remain unconfirmed. |
+| [FHWA refined analysis manual](https://www.fhwa.dot.gov/bridge/pubs/hif18046.pdf) | Supporting explanation of HL-93 and dynamic allowance. |
+| [FHWA prestressed girder example](https://www.fhwa.dot.gov/bridge/lrfd/pscus056.cfm) | Illustrates stress calculations under an earlier specification edition. |
+| NRCS Curve Number, Manning equation and specific energy | Exploratory runoff and hydraulic screening. Site calibration and surveyed sections are pending. |
+| [USACE HEC-RAS](https://www.hec.usace.army.mil/software/hec-ras/) | Planned detailed hydraulic modelling after survey and boundary conditions are established. |
+
+## What the 20 m trial shows
+
+| Quantity | Screening result | Interpretation |
+| --- | ---: | --- |
+| Whole-bridge permanent line load | 116.6875 kN/m | R08 assumed total |
+| Whole-bridge dead-load midspan moment | 5,834 kN·m | Simply supported 20 m trial span |
+| Whole-bridge peak HL-93 moment with impact | 2,101 kN·m | R09 one lane, before the separate presence multiplier |
+| Trial girder transfer / effective prestress | 3,200 / 2,560 kN | Assumed, with 20% reduction |
+| Trial girder Strength I midspan demand | 3,028 kN·m | R10 assumes 35% live-load share |
+| Conditional flexural resistance | 4,102 kN·m | Assumed strand stress and resistance factor |
+| Demand / conditional resistance | 0.738 | Illustrative ratio only; no code acceptance established |
+| Factored support reaction | 635 kN | Separate demand envelope; shear resistance not checked |
+
+R10 also varies the assumed live-load share from 25% to 45%. These shares
+are sensitivity inputs, not code-based distribution factors. The 20 m
+hydraulic opening and 20 m structural span are separate trial assumptions.
+No approved design flood, freeboard, scour depth or foundation capacity
+has been established.
+
+## Next engineering steps
+
+1. Confirm the governing standards and design vehicles with the owner and
+   responsible bridge engineer.
+2. Obtain surveyed cross-sections, alignment, vertical datum, deck and
+   soffit levels, and geotechnical information. Calibrate hydrology with
+   available local rainfall and flood records.
+3. Build and review the HEC-RAS model, including tailwater, blockage,
+   overtopping and scour assessment.
+4. Select an actual girder and tendon layout. Verify load distribution,
+   prestress losses, service stresses, flexure, shear, fatigue, deflection,
+   bearings and foundations under applicable combinations.
+5. Obtain independent professional review before design issue or construction.
+
+Each revision folder contains its methods, inputs, outputs and limitations.
+See [R10 results](revisions/R10/girder_screen_results.csv) and
+[trial inputs](revisions/R10/trial_inputs.json) for the latest calculations.
+
+---
+
+## Detailed earlier project record
+
+The material below retains the earlier research checkpoint and its original
+dates and limitations. The revision tables above describe the current
+checkpoint where earlier statements refer to work as planned.
+
 # Maraval Water Treatment Plant — Bridge Engineering Design
 
 ### Integrated geospatial, hydrological, hydraulic and structural engineering assessment
