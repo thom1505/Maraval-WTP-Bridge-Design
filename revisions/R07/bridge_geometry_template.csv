@@ -1,0 +1,9 @@
+parameter,value,unit,source,status
+bridge_centerline_chainage,,m,,unverified
+left_abutment_station,,m,,unverified
+right_abutment_station,,m,,unverified
+upstream_low_chord_elevation,,m,,unverified
+downstream_low_chord_elevation,,m,,unverified
+road_profile_elevation,,m,,unverified
+bridge_skew_angle,,degrees,,unverified
+vertical_datum,,,,unverified

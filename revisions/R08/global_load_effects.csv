@@ -1,0 +1,5 @@
+assumed_support_span_m,global_dead_load_kN_per_m,dead_reaction_each_kN,dead_midspan_moment_kNm,dead_EI_times_deflection_kNm3,unit_UDL_reaction_each_kN,unit_UDL_midspan_moment_kNm,unit_point_max_midspan_moment_kNm
+15.0,116.6875,875.15625,3281.8359375,76918.02978515625,7.5,28.125,3.75
+20.0,116.6875,1166.875,5834.375,243098.95833333334,10.0,50.0,5.0
+25.0,116.6875,1458.59375,9116.2109375,593503.3162434896,12.5,78.125,6.25
+30.0,116.6875,1750.3125,13127.34375,1230688.4765625,15.0,112.5,7.5

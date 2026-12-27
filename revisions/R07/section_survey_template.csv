@@ -1,0 +1,5 @@
+section_id,point_order,station_m,elevation_m,horizontal_crs,vertical_datum,source,notes
+DS_FAR,,,,,,,Downstream reference section - location to be surveyed
+DS_NEAR,,,,,,,Downstream face section - location to be surveyed
+US_NEAR,,,,,,,Upstream face section - location to be surveyed
+US_FAR,,,,,,,Upstream approach section - location to be surveyed
