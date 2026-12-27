@@ -8,7 +8,7 @@ modelling, hydraulic screening and structural load assessment. The aim is to
 identify the evidence needed to select and verify a crossing that can support
 reliable plant access during flooding.
 
-**Current checkpoint** — [R10 trial prestressed girder screening](revisions/R10/README.md).
+**Current checkpoint** — [R11 trial shear demand screening](revisions/R11/README.md).
 The latest work is conceptual. No final span, flood level, girder design,
 foundation or construction approval has been established.
 
@@ -23,6 +23,7 @@ foundation or construction approval has been established.
 | [R08](revisions/R08/README.md) | Calculated whole-bridge dead-load effects and unit-load influence lines. | No girder capacity or traffic checks at this stage. |
 | [R09](revisions/R09/README.md) | Screened one-lane HL-93 truck, tandem and lane loading for four assumed spans. | Whole-bridge effects; transverse distribution and full combinations unverified. |
 | [R10](revisions/R10/README.md) | Screened trial girder stresses, factored demands and conditional flexural resistance across 12 cases. | Shear resistance, strand design, losses and full code compliance remain unverified. |
+| [R11](revisions/R11/README.md) | Screened signed shear demand at three trial offsets across 36 cases. | Critical sections, patterned loading, distribution and shear resistance remain unverified. |
 
 The desktop catchment delineation reports **13.1076 km²** and a **7.33 km**
 longest flow path. These values depend on terrain data and outlet selection.
@@ -36,7 +37,7 @@ hydraulic opening and bearing-to-bearing span must be established separately.
 | Element | Trial value | Status |
 | --- | --- | --- |
 | Hydraulic opening | 20 m; alternatives 15, 25 and 30 m | R04–R07 sensitivity values |
-| Structural support span | 15, 20, 25 and 30 m | R08–R10 assumed spans |
+| Structural support span | 15, 20, 25 and 30 m | R08–R11 assumed spans |
 | Overall deck width | 7.50 m | Trial layout |
 | Prestressed girders | 5; 1.20 m deep | Trial layout |
 | Structural deck slab | 0.20 m thick | Trial input |
@@ -50,7 +51,7 @@ hydraulic opening and bearing-to-bearing span must be established separately.
 
 | Reference or method | How it is used |
 | --- | --- |
-| [AASHTO LRFD Bridge Design Specifications, 10th edition (2024)](https://store.transportation.org/Item/PublicationDetail?ID=5377) | Proposed reference for Sections 3 (loads) and 5 (concrete). R09 uses HL-93; R10 uses simplified trial stress and flexural calculations. Governing local adoption and full compliance remain unconfirmed. |
+| [AASHTO LRFD Bridge Design Specifications, 10th edition (2024)](https://store.transportation.org/Item/PublicationDetail?ID=5377) | Proposed reference for Sections 3 (loads) and 5 (concrete). R09 uses HL-93; R10 uses simplified trial stress and flexural calculations; R11 screens shear demand. Governing local adoption and full compliance remain unconfirmed. |
 | [FHWA refined analysis manual](https://www.fhwa.dot.gov/bridge/pubs/hif18046.pdf) | Supporting explanation of HL-93 and dynamic allowance. |
 | [FHWA prestressed girder example](https://www.fhwa.dot.gov/bridge/lrfd/pscus056.cfm) | Illustrates stress calculations under an earlier specification edition. |
 | NRCS Curve Number, Manning equation and specific energy | Exploratory runoff and hydraulic screening. Site calibration and surveyed sections are pending. |
@@ -67,7 +68,8 @@ hydraulic opening and bearing-to-bearing span must be established separately.
 | Trial girder Strength I midspan demand | 3,028 kN·m | R10 assumes 35% live-load share |
 | Conditional flexural resistance | 4,102 kN·m | Assumed strand stress and resistance factor |
 | Demand / conditional resistance | 0.738 | Illustrative ratio only; no code acceptance established |
-| Factored support reaction | 635 kN | Separate demand envelope; shear resistance not checked |
+| Factored support reaction | 635 kN | R10 support envelope; shear resistance not checked |
+| Maximum factored shear at 1 m from bearing centreline | 583 kN | R11 trial section, 35% assumed live share; full-span lane loading |
 
 R10 also varies the assumed live-load share from 25% to 45%. These shares
 are sensitivity inputs, not code-based distribution factors. The 20 m
@@ -90,8 +92,9 @@ has been established.
 5. Obtain independent professional review before design issue or construction.
 
 Each revision folder contains its methods, inputs, outputs and limitations.
-See [R10 results](revisions/R10/girder_screen_results.csv) and
-[trial inputs](revisions/R10/trial_inputs.json) for the latest calculations.
+See [R11 shear results](revisions/R11/shear_screen_results.csv),
+[R10 results](revisions/R10/girder_screen_results.csv) and
+[trial inputs](revisions/R10/trial_inputs.json) for the calculations.
 
 ---
 
