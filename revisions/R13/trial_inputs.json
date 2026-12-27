@@ -1,0 +1,14 @@
+{
+  "transfer_E_GPa": 28,
+  "service_E_GPa": [
+    28,
+    32,
+    36
+  ],
+  "girder_count": 5,
+  "trial_lanes": [
+    1,
+    2
+  ],
+  "trial_L_over_delta": 800
+}
