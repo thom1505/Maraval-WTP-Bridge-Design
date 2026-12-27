@@ -8,7 +8,7 @@ modelling, hydraulic screening and structural load assessment. The aim is to
 identify the evidence needed to select and verify a crossing that can support
 reliable plant access during flooding.
 
-**Current checkpoint** — [R13 elastic deflection and camber](revisions/R13/README.md).
+**Current checkpoint** — [R15 concrete-strength screening and code register](revisions/R15/README.md).
 The latest work is conceptual. No final span, flood level, girder design,
 foundation or construction approval has been established.
 
@@ -26,6 +26,8 @@ foundation or construction approval has been established.
 | [R11](revisions/R11/README.md) | Screened signed shear demand at three trial offsets across 36 cases. | Critical sections, patterned loading, distribution and shear resistance remain unverified. |
 | [R12](revisions/R12/README.md) | Tested 216 conditional vertical-stirrup demand scenarios. | Effective shear depth, angle, concrete contribution and detailing are unverified. |
 | [R13](revisions/R13/README.md) | Calculated 24 immediate elastic deflection and camber cases. | Long-term movement, actual stiffness, lane distribution and serviceability criteria remain unverified. |
+| [R14](revisions/R14/README.md) | Screened 36 assumed creep and prestress-loss scenarios. | No calibrated time-dependent model or measured loss data. |
+| [R15](revisions/R15/README.md) | Derived strength-based concrete moduli and ran 12 compression-only screens and 36 revised response cases. | Strength selection, tension, durability and full code compliance remain unverified. |
 
 The desktop catchment delineation reports **13.1076 km²** and a **7.33 km**
 longest flow path. These values depend on terrain data and outlet selection.
@@ -39,7 +41,7 @@ hydraulic opening and bearing-to-bearing span must be established separately.
 | Element | Trial value | Status |
 | --- | --- | --- |
 | Hydraulic opening | 20 m; alternatives 15, 25 and 30 m | R04–R07 sensitivity values |
-| Structural support span | 15, 20, 25 and 30 m | R08–R13 assumed spans |
+| Structural support span | 15, 20, 25 and 30 m | R08–R15 assumed spans |
 | Overall deck width | 7.50 m | Trial layout |
 | Prestressed girders | 5; 1.20 m deep | Trial layout |
 | Structural deck slab | 0.20 m thick | Trial input |
@@ -49,15 +51,24 @@ hydraulic opening and bearing-to-bearing span must be established separately.
 | Trial girder web | 0.15 m thick | Idealised R10 section |
 | Trial composite slab width | 1.50 m per girder | Assumed effective width, pending verification |
 
-## Design references and methods
+## Design codes and methods
 
-| Reference or method | How it is used |
+| Code or reference | Use and status |
 | --- | --- |
-| [AASHTO LRFD Bridge Design Specifications, 10th edition (2024)](https://store.transportation.org/Item/PublicationDetail?ID=5377) | Proposed reference for Sections 3 (loads) and 5 (concrete). R09 uses HL-93; R10 uses simplified trial stress and flexural calculations; R11 screens shear demand; R12 explores conditional stirrup demand; R13 screens elastic deflection. Governing local adoption and full compliance remain unconfirmed. |
+| [AASHTO LRFD Bridge Design Specifications, 10th edition (2024)](https://store.transportation.org/Item/PublicationDetail?ID=5377) | Proposed governing code. Section 2 covers design criteria, Section 3 loads and load factors, and Section 5 concrete structures. Local adoption, amendments and complete compliance remain unconfirmed. |
+| AASHTO LRFD historical Article 5.4.2.4 | R15 uses the strength and unit-weight modulus equation documented in the [FHWA concrete primer](https://www.fhwa.dot.gov/bridge/concrete/hif19067_Nov2021.pdf#page=88). Verify the current edition before design. |
+| AASHTO LRFD historical Article 5.9.4 | R15 uses compression limits from the [FHWA prestressed girder example](https://www.fhwa.dot.gov/bridge/lrfd/pscus056.cfm) for a limited midspan screen. Tension and all other code checks remain open. |
+| AASHTO LRFD Sections 3 and 5 | R09 screens HL-93; R10–R12 use simplified load, flexure and shear calculations. [FHWA shear example](https://highways.dot.gov/media/62171#page=55) illustrates the stirrup relation. No full code implementation. |
+| AASHTO LRFD historical Articles 2.5.2.6.2 and 3.6.1.3.2 | R13 uses the optional live-deflection comparison described in the [FHWA workshop manual](https://www.fhwa.dot.gov/resourcecenter/teams/structures-geotechnical-hydraulics/Structural_Design_UHPC_Workshop_Manual.pdf#page=138). Owner adoption and actual lanes remain unconfirmed. |
 | [FHWA refined analysis manual](https://www.fhwa.dot.gov/bridge/pubs/hif18046.pdf) | Supporting explanation of HL-93 and dynamic allowance. |
-| [FHWA prestressed girder example](https://www.fhwa.dot.gov/bridge/lrfd/pscus056.cfm) | Illustrates stress calculations under an earlier specification edition. |
-| NRCS Curve Number, Manning equation and specific energy | Exploratory runoff and hydraulic screening. Site calibration and surveyed sections are pending. |
+| [FHWA Federal Lands structural guidance](https://flh.fhwa.dot.gov/resources/design/pddm/Chapter_10.pdf#page=60) | Background for R14 camber sensitivity. R14 does not implement the PCI multipliers or a time-step loss method. |
+| NRCS Curve Number, Manning equation and specific energy | Exploratory runoff and hydraulic methods. Site calibration and surveyed sections are pending. |
 | [USACE HEC-RAS](https://www.hec.usace.army.mil/software/hec-ras/) | Planned detailed hydraulic modelling after survey and boundary conditions are established. |
+
+The Python calculations and editable inputs are in each revision folder.
+See [R15 code](revisions/R15/concrete_strength_screen.py) and
+[R15 assumptions](revisions/R15/README.md). Code-informed screening does
+not constitute design approval.
 
 ## What the 20 m trial shows
 
@@ -73,8 +84,12 @@ hydraulic opening and bearing-to-bearing span must be established separately.
 | Factored support reaction | 635 kN | R10 support envelope; shear resistance not checked |
 | Maximum factored shear at 1 m from bearing centreline | 583 kN | R11 trial section, 35% assumed live share; full-span lane loading |
 | Conditional Av/s at 45° with no concrete or prestress contribution | 1,714 mm²/m | R12 assumes phi 0.90, fy 420 MPa and dv 900 mm; no detailing check |
-| Immediate permanent net midspan movement | -5.19 mm | R13, 32 GPa service modulus; negative is upward |
+| Immediate permanent net midspan movement | -5.18 mm | R13, 32 GPa service modulus; negative is upward |
 | Live-load midspan deflection proxy | 4.36 mm | R13, 32 GPa and two trial lanes; illustrative L/800 is 25 mm |
+| Strength-based girder modulus | 35.87 GPa | R15, 45 MPa and 24 kN/m³ trial concrete |
+| Compression-only strength indicators | 20.24 MPa transfer / 12.22 MPa service | R15, 35% live share; historical limits only |
+| Revised live midspan proxy | 4.00 mm | R15, two trial lanes and strength-based moduli |
+| Revised long-term permanent movement proxy | -16.05 mm | R15, 20% assumed loss and middle creep scenario |
 
 R10 also varies the assumed live-load share from 25% to 45%. These shares
 are sensitivity inputs, not code-based distribution factors. The 20 m
@@ -97,7 +112,10 @@ has been established.
 5. Obtain independent professional review before design issue or construction.
 
 Each revision folder contains its methods, inputs, outputs and limitations.
-See [R13 deflection results](revisions/R13/deflection_screen_results.csv),
+See [R15 strength-based results](revisions/R15/strength_based_sensitivity.csv),
+[R15 compression checks](revisions/R15/compression_screen.csv),
+[R14 loss and creep results](revisions/R14/long_term_sensitivity.csv),
+[R13 deflection results](revisions/R13/deflection_screen_results.csv),
 [R12 stirrup sensitivity](revisions/R12/stirrup_sensitivity.csv),
 [R11 shear results](revisions/R11/shear_screen_results.csv),
 [R10 results](revisions/R10/girder_screen_results.csv) and

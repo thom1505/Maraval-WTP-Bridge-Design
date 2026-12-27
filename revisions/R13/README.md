@@ -44,7 +44,7 @@ At 32 GPa and two trial lanes
 | Span | Permanent net midspan movement | Live midspan proxy | Illustrative L/800 |
 | --- | ---: | ---: | ---: |
 | 15 m | -7.30 mm | 1.69 mm | 18.75 mm |
-| 20 m | -5.19 mm | 4.36 mm | 25.00 mm |
+| 20 m | -5.18 mm | 4.36 mm | 25.00 mm |
 | 25 m | 7.54 mm | 8.86 mm | 31.25 mm |
 | 30 m | 38.39 mm | 15.65 mm | 37.50 mm |
 

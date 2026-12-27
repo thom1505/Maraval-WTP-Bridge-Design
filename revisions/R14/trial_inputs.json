@@ -1,0 +1,29 @@
+{
+  "spans_m": [
+    15,
+    20,
+    25,
+    30
+  ],
+  "service_E_GPa": 32,
+  "assumed_strand_E_GPa": 195,
+  "loss_fractions": [
+    0.1,
+    0.2,
+    0.3
+  ],
+  "creep_scenarios": [
+    {
+      "pre": 0.8,
+      "post": 0.3
+    },
+    {
+      "pre": 1.5,
+      "post": 0.6
+    },
+    {
+      "pre": 2.2,
+      "post": 0.9
+    }
+  ]
+}
