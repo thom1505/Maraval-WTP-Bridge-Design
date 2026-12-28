@@ -483,3 +483,13 @@ The 30 m surface model is not a surveyed channel or bare-earth model. Vertical d
 This public repository contains selected maps, figures and aggregate findings. Private model databases, raw rainfall, restricted GIS and survey data, proprietary drawings and new computational scripts are excluded from this update. Evidence is the reported local computational output from 9–14 December 2026; the underlying datasets have not been independently rerun for this documentation.
 
 **Attribution:** Copernicus GLO-30; GRASS GIS; [ESA WorldCover](https://esa-worldcover.org/en/data-access); [HYSOGs250m](https://doi.org/10.3334/ORNLDAAC/1566); NASA GPM IMERG V07; USACE HEC-HMS and HEC-DSS; NRCS SCS methodology; [OpenStreetMap contributors](https://www.openstreetmap.org/copyright).
+
+<!-- MARAVAL-R22-STATUS -->
+## R22 - Strain compatibility and sectional shear
+
+The 25 m trial reaches the assumed strand rupture strain in the baseline
+material model. The conditional results do not establish a design resistance.
+
+[Code and assumptions](research/R22/README.md) |
+[Flexure sensitivity](research/R22/revisions/R22/flexure_sensitivity.csv) |
+[Shear sensitivity](research/R22/revisions/R22/shear_sensitivity.csv)

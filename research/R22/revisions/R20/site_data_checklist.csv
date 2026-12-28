@@ -1,0 +1,11 @@
+Item,Status,Required evidence
+Girder geometry,Not provided,Surveyed spans bearing offsets end geometry and section drawings
+Prestress layout,Not provided,Strand count diameter grade coordinates and profile
+Transfer,Not provided,Release force concrete strength bond characteristics and transfer length evidence
+Debonding,Not provided,Actual debonded strand groups lengths and detailing
+Deviators,Not provided,Hold-down locations forces and fabrication constraints
+Materials,Not provided,Concrete strength modulus unit weight and strand properties
+Losses,Not provided,Release and long-term prestress loss calculations
+Deck and supports,Not provided,Slab diaphragms bearings and restraint details
+Traffic,Not provided,Clear carriageway lane limits and approved loading basis
+Design checks,Not provided,Applicable standards strength shear fatigue deflection hydraulic scour and foundation checks

@@ -1,0 +1,38 @@
+{
+  "girder_depth_m": 1.2,
+  "top_flange_width_m": 0.75,
+  "top_flange_thickness_m": 0.2,
+  "web_width_m": 0.15,
+  "bottom_flange_width_m": 0.75,
+  "bottom_flange_thickness_m": 0.25,
+  "slab_trial_effective_width_m": 1.5,
+  "slab_thickness_m": 0.2,
+  "girder_to_slab_modulus_ratio_note": "Equal elastic moduli assumed; transformed width ratio E_slab/E_girder below",
+  "slab_to_girder_modulus_ratio": 1.0,
+  "strand_centroid_from_girder_top_m": 1.03,
+  "trial_transfer_prestress_kN": 3200.0,
+  "trial_effective_prestress_kN": 2560.0,
+  "girder_concrete_strength_MPa": 45.0,
+  "girder_transfer_strength_MPa": 35.0,
+  "girder_self_weight_kN_per_m": 11.25,
+  "wet_slab_kN_per_m": 7.5,
+  "barriers_kN_per_m": 2.0,
+  "surfacing_kN_per_m": 2.5875,
+  "assumed_global_live_shares": [
+    0.25,
+    0.35,
+    0.45
+  ],
+  "strength_I_factors": {
+    "DC": 1.25,
+    "DW": 1.5,
+    "LL_IM": 1.75
+  },
+  "slab_concrete_strength_MPa": 35.0,
+  "trial_strand_area_mm2": 2400.0,
+  "assumed_strand_stress_at_nominal_MPa": 1600.0,
+  "assumed_compression_block_factor": 0.85,
+  "assumed_flexural_resistance_factor": 0.9,
+  "single_lane_presence_factor": 1.2
+}
+
