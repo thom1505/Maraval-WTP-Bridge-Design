@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 390" role="img" aria-labelledby="t d">
+<title id="t">Illustrative flange-web interface flow</title>
+<desc id="d">Signed elastic force-balance flow for two trial schedules under wet-deck loading.</desc>
+<rect width="800" height="390" fill="white"/>
+<g font-family="Arial,sans-serif" font-size="13" fill="#24364a">
+<text x="80" y="25" font-weight="bold" font-size="17">Trial interface flow at wet stage</text>
+<path d="M 80 69.44 H 760" stroke="#dce4ec"/>
+<text x="68" y="73.44" text-anchor="end">0</text>
+<path d="M 80 141.67 H 760" stroke="#dce4ec"/>
+<text x="68" y="145.67" text-anchor="end">-500</text>
+<path d="M 80 213.89 H 760" stroke="#dce4ec"/>
+<text x="68" y="217.89" text-anchor="end">-1000</text>
+<path d="M 80 286.11 H 760" stroke="#dce4ec"/>
+<text x="68" y="290.11" text-anchor="end">-1500</text>
+<text x="80.00" y="330" text-anchor="middle">0</text>
+<text x="193.33" y="330" text-anchor="middle">0.5</text>
+<text x="306.67" y="330" text-anchor="middle">1</text>
+<text x="420.00" y="330" text-anchor="middle">1.5</text>
+<text x="533.33" y="330" text-anchor="middle">2</text>
+<text x="646.67" y="330" text-anchor="middle">2.5</text>
+<text x="760.00" y="330" text-anchor="middle">3</text>
+<text x="420" y="351" text-anchor="middle">Distance from end (m)</text>
+<text transform="translate(19 180) rotate(-90)" text-anchor="middle">Signed flow (kN/m)</text>
+<polyline points="80.00,294.40 216.00,293.25 216.00,92.24 760.00,87.64" fill="none" stroke="#176a9a" stroke-width="2.5"/>
+<path d="M 90 374 h 24" stroke="#176a9a" stroke-width="3"/>
+<text x="120" y="378">Fully bonded</text>
+<polyline points="80.00,209.66 216.00,208.51 216.00,92.24 420.00,90.52 420.00,175.25 556.00,174.10 556.00,89.37 760.00,87.64" fill="none" stroke="#b25426" stroke-width="2.5"/>
+<path d="M 425 374 h 24" stroke="#b25426" stroke-width="3"/>
+<text x="455" y="378">8 delayed, 1.5 m</text>
+</g></svg>

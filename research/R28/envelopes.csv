@@ -1,0 +1,9 @@
+schedule,stage,cases,end_peak_abs_q_kN_m,end_peak_avg_shear_MPa,governing_x_m,force_kN,transfer_length_m,self_weight_kN_m,max_end_abs_transfer_kN
+fully_bonded,transfer,12,1494.405008,9.9627,0.0,3600.0,0.6,12.24,1106.33858
+fully_bonded,wet,12,1557.390271,10.382602,0.0,3600.0,0.6,12.24,1272.619673
+top0_bottom4_delay1.5,transfer,12,1201.082824,8.007219,0.0,3600.0,0.6,12.24,1106.33858
+top0_bottom4_delay1.5,wet,12,1264.068087,8.427121,0.0,3600.0,0.6,12.24,1272.619673
+top0_bottom8_delay1.5,transfer,12,907.76064,6.051738,0.0,3600.0,0.6,12.24,1106.33858
+top0_bottom8_delay1.5,wet,12,970.745903,6.471639,0.0,3600.0,0.6,12.24,1272.619673
+top0_bottom8_delay0.5,transfer,12,1490.29333,9.935289,0.5,3600.0,0.6,12.24,1106.33858
+top0_bottom8_delay0.5,wet,12,1550.759182,10.338395,0.5,3600.0,0.6,12.24,1272.619673
