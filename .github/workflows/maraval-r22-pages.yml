@@ -15,6 +15,10 @@ on:
       - "research/R27/**"
       - "research/R28/**"
       - "research/R29/**"
+      - "research/R30/**"
+      - "research/R31/**"
+      - "research/R32/**"
+      - "research/R33/**"
       - ".github/workflows/maraval-r22-pages.yml"
       - ".github/workflows/maraval-r20-pages.yml"
       - ".github/workflows/maraval-r21-pages.yml"
@@ -49,6 +53,10 @@ jobs:
           cp -R research/R27 _site/research/
           cp -R research/R28 _site/research/
           cp -R research/R29 _site/research/
+          cp -R research/R30 _site/research/
+          cp -R research/R31 _site/research/
+          cp -R research/R32 _site/research/
+          cp -R research/R33 _site/research/
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
