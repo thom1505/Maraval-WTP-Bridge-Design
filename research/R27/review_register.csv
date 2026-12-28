@@ -1,0 +1,11 @@
+item,status,evidence_needed,review_action
+Governing requirements,Unverified,Owner-approved standard and edition,Confirm applicable design and detailing provisions
+As-built section,Trial only,Surveyed section and end-block drawings,Verify dimensions and cover
+Prestress history,Trial only,Certified strand data and release records,Confirm force losses and release sequence
+Strand development,Unverified,Material certificates and critical-section demands,Check development and available resistance at each critical section
+End-zone force path,Unverified,End-block geometry and support details,Assess local splitting bursting and force transfer
+Reinforcement anchorage,Unverified,Bar shapes hooks embedment and confinement,Verify effective legs and anchorage
+Congestion,Conceptual only,Coordinated reinforcement and strand drawings,Check bends clearances tolerances and placing sequence
+Shear and interface,Unverified,Factored loads and reinforcement details,Check shear interface and anchorage interaction
+Fabrication,Unverified,Precaster method and debond details,Confirm permissible debonding and release procedure
+Independent review,Outstanding,Reviewed calculations and signed drawings,Obtain qualified bridge engineer review

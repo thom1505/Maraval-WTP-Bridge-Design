@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 460" role="img" aria-labelledby="t d">
+<title id="t">Conceptual straight-leg projections</title>
+<desc id="d">Cropped lower girder section showing a trial web-leg projection and a short bottom-flange projection. Hooks and anchorage are not shown.</desc>
+<rect width="920" height="460" fill="white"/>
+<defs><clipPath id="crop"><rect x="0" y="80" width="920" height="290"/></clipPath></defs>
+<g font-family="Arial,sans-serif" font-size="14" fill="#24364a">
+<text x="240" y="33" text-anchor="middle" font-size="19" font-weight="bold">Web-leg projection</text>
+<g clip-path="url(#crop)">
+<polygon points="71.25,-350.00 408.75,-350.00 408.75,-260.00 273.75,-260.00 273.75,257.50 408.75,257.50 408.75,370.00 71.25,370.00 71.25,257.50 206.25,257.50 206.25,-260.00 71.25,-260.00" fill="#e2e9ed" stroke="#52687a" stroke-width="1.5"/>
+<path d="M 231.45 -324.80 L 231.45 344.80" stroke="#b25426" stroke-width="5.4" stroke-linecap="round"/>
+<path d="M 248.55 -324.80 L 248.55 344.80" stroke="#b25426" stroke-width="5.4" stroke-linecap="round"/>
+<circle cx="177.00" cy="283.42" r="3.42" fill="#176a9a" stroke="white" stroke-width=".6"/>
+<circle cx="195.00" cy="283.42" r="3.42" fill="#176a9a" stroke="white" stroke-width=".6"/>
+<circle cx="213.00" cy="283.42" r="3.42" fill="#176a9a" stroke="white" stroke-width=".6"/>
+<circle cx="231.00" cy="283.42" r="3.42" fill="#176a9a" stroke="white" stroke-width=".6"/>
+<circle cx="249.00" cy="283.42" r="3.42" fill="#176a9a" stroke="white" stroke-width=".6"/>
+<circle cx="267.00" cy="283.42" r="3.42" fill="#176a9a" stroke="white" stroke-width=".6"/>
+<circle cx="285.00" cy="283.42" r="3.42" fill="#176a9a" stroke="white" stroke-width=".6"/>
+<circle cx="303.00" cy="283.42" r="3.42" fill="#176a9a" stroke="white" stroke-width=".6"/>
+<circle cx="159.00" cy="301.42" r="3.42" fill="#176a9a" stroke="white" stroke-width=".6"/>
+<circle cx="177.00" cy="301.42" r="3.42" fill="#176a9a" stroke="white" stroke-width=".6"/>
+<circle cx="195.00" cy="301.42" r="3.42" fill="#176a9a" stroke="white" stroke-width=".6"/>
+<circle cx="213.00" cy="301.42" r="3.42" fill="#176a9a" stroke="white" stroke-width=".6"/>
+<circle cx="231.00" cy="301.42" r="3.42" fill="#176a9a" stroke="white" stroke-width=".6"/>
+<circle cx="249.00" cy="301.42" r="3.42" fill="#176a9a" stroke="white" stroke-width=".6"/>
+<circle cx="267.00" cy="301.42" r="3.42" fill="#176a9a" stroke="white" stroke-width=".6"/>
+<circle cx="285.00" cy="301.42" r="3.42" fill="#176a9a" stroke="white" stroke-width=".6"/>
+<circle cx="303.00" cy="301.42" r="3.42" fill="#176a9a" stroke="white" stroke-width=".6"/>
+<circle cx="321.00" cy="301.42" r="3.42" fill="#176a9a" stroke="white" stroke-width=".6"/>
+</g>
+<text x="680" y="33" text-anchor="middle" font-size="19" font-weight="bold">Flange-leg projection</text>
+<g clip-path="url(#crop)">
+<polygon points="511.25,-350.00 848.75,-350.00 848.75,-260.00 713.75,-260.00 713.75,257.50 848.75,257.50 848.75,370.00 511.25,370.00 511.25,257.50 646.25,257.50 646.25,-260.00 511.25,-260.00" fill="#e2e9ed" stroke="#52687a" stroke-width="1.5"/>
+<path d="M 581.00 282.70 L 581.00 344.80" stroke="#b25426" stroke-width="5.4" stroke-linecap="round"/>
+<path d="M 779.00 282.70 L 779.00 344.80" stroke="#b25426" stroke-width="5.4" stroke-linecap="round"/>
+<circle cx="617.00" cy="283.42" r="3.42" fill="#176a9a" stroke="white" stroke-width=".6"/>
+<circle cx="635.00" cy="283.42" r="3.42" fill="#176a9a" stroke="white" stroke-width=".6"/>
+<circle cx="653.00" cy="283.42" r="3.42" fill="#176a9a" stroke="white" stroke-width=".6"/>
+<circle cx="671.00" cy="283.42" r="3.42" fill="#176a9a" stroke="white" stroke-width=".6"/>
+<circle cx="689.00" cy="283.42" r="3.42" fill="#176a9a" stroke="white" stroke-width=".6"/>
+<circle cx="707.00" cy="283.42" r="3.42" fill="#176a9a" stroke="white" stroke-width=".6"/>
+<circle cx="725.00" cy="283.42" r="3.42" fill="#176a9a" stroke="white" stroke-width=".6"/>
+<circle cx="743.00" cy="283.42" r="3.42" fill="#176a9a" stroke="white" stroke-width=".6"/>
+<circle cx="599.00" cy="301.42" r="3.42" fill="#176a9a" stroke="white" stroke-width=".6"/>
+<circle cx="617.00" cy="301.42" r="3.42" fill="#176a9a" stroke="white" stroke-width=".6"/>
+<circle cx="635.00" cy="301.42" r="3.42" fill="#176a9a" stroke="white" stroke-width=".6"/>
+<circle cx="653.00" cy="301.42" r="3.42" fill="#176a9a" stroke="white" stroke-width=".6"/>
+<circle cx="671.00" cy="301.42" r="3.42" fill="#176a9a" stroke="white" stroke-width=".6"/>
+<circle cx="689.00" cy="301.42" r="3.42" fill="#176a9a" stroke="white" stroke-width=".6"/>
+<circle cx="707.00" cy="301.42" r="3.42" fill="#176a9a" stroke="white" stroke-width=".6"/>
+<circle cx="725.00" cy="301.42" r="3.42" fill="#176a9a" stroke="white" stroke-width=".6"/>
+<circle cx="743.00" cy="301.42" r="3.42" fill="#176a9a" stroke="white" stroke-width=".6"/>
+<circle cx="761.00" cy="301.42" r="3.42" fill="#176a9a" stroke="white" stroke-width=".6"/>
+</g>
+<circle cx="105" cy="402" r="5" fill="#176a9a"/><text x="119" y="407">Trial strands</text>
+<path d="M 295 402 h 25" stroke="#b25426" stroke-width="5"/><text x="330" y="407">Straight leg segments</text>
+<text x="460" y="442" text-anchor="middle">Lower 600 mm crop · conceptual only · hooks and anchorage omitted</text>
+</g></svg>
