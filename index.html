@@ -61,6 +61,11 @@ footer{background:var(--deep);color:#c6d9dc;padding:1.8rem 0}footer a{color:#bce
 
 
 /* Drawing sheet and responsive navigation */
+/* Allow grid children and code blocks to shrink inside narrow viewports. */
+.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.two>*,.grid>*,.map-grid>*{min-width:0}
+.two pre{max-width:100%;overflow:auto}
+
 .mobile-nav,.compact-chart,.research-figure .deck-compact{display:none}
 .sheet-heading,.view-title{display:flex;align-items:center;gap:.7rem}
 .sheet-heading{justify-content:space-between;flex-wrap:wrap}
@@ -90,7 +95,7 @@ footer{background:var(--deep);color:#c6d9dc;padding:1.8rem 0}footer a{color:#bce
  .deck-wide,.chart-scroll{display:none!important}.research-figure .deck-compact,.compact-chart{display:block!important}
  .compact-chart{max-width:440px;margin:auto}.drawing-grid{grid-template-columns:1fr;gap:0}
  .drawing-view{padding:.7rem}.drawing-sheet .source{display:block}
- .visual-pair{grid-template-columns:1fr}.hero-grid{padding:2rem 0;gap:1.2rem}
+ .two,.visual-pair{grid-template-columns:minmax(0,1fr)}.hero-grid{padding:2rem 0;gap:1.2rem}
  .hero-art{max-width:100%}.hero-art svg{max-height:220px}.brand{white-space:nowrap}
  .table-wrap{max-width:100%;overflow-x:auto}.table-wrap table{min-width:480px}
  .research-timeline{grid-template-columns:1fr}.research-figure{padding:.85rem}
