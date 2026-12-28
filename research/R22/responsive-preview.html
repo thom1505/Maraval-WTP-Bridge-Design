@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Maraval responsive layout preview</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#eaf0ed;color:#173447;font:16px/1.5 system-ui,sans-serif}
+main{max-width:1200px;margin:auto;padding:1.25rem}h1{font-size:1.7rem;margin:0}p{margin:.4rem 0 1rem}
+.controls{display:flex;gap:.75rem;align-items:center;flex-wrap:wrap;margin:1rem 0}
+select,a{font:inherit}select{padding:.5rem;border:1px solid #78988c;border-radius:8px;background:white;color:#173447}
+a{color:#006b65}.viewport{overflow:auto;padding:4px 4px 16px}.frame{display:block;border:0;outline:2px solid #719286;border-radius:5px;background:white;width:390px;height:760px}
+:focus-visible{outline:3px solid #a36b25;outline-offset:3px}
+</style>
+</head>
+<body>
+<main>
+<h1>Maraval responsive layout preview</h1>
+<p>Inspect the published landing page at a fixed CSS viewport width. Scroll inside the frame to review each section.</p>
+<div class="controls"><label for="width">Viewport width</label>
+<select id="width"><option value="320">320 px</option><option value="390" selected>390 px</option><option value="768">768 px</option><option value="1024">1024 px</option></select>
+<a href="../../index.html">Open landing page</a></div>
+<div class="viewport"><iframe class="frame" id="preview" title="Maraval landing page responsive preview" src="../../index.html"></iframe></div>
+</main>
+<script>
+document.getElementById('width').addEventListener('change',event=>{
+ document.getElementById('preview').style.width=event.target.value+'px';
+});
+</script>
+</body>
+</html>
