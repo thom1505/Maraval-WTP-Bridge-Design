@@ -4,6 +4,9 @@ on:
     branches: ["main"]
     paths:
       - "index.html"
+      - "03_GIS_Mapping/**"
+      - "revisions/**"
+      - "01_Project_Information/*.csv"
       - "research/R22/**"
       - ".github/workflows/maraval-r22-pages.yml"
       - ".github/workflows/maraval-r20-pages.yml"
@@ -28,6 +31,9 @@ jobs:
         run: |
           mkdir -p _site/research
           cp index.html _site/
+          cp -R 03_GIS_Mapping _site/
+          find revisions -type f -name '*.csv' -exec cp --parents -t _site {} +
+          cp --parents 01_Project_Information/Design_Parameters.csv _site/
           cp -R research/R22 _site/research/
       - uses: actions/upload-pages-artifact@v3
         with:
