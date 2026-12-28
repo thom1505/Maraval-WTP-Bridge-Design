@@ -549,7 +549,7 @@ python -B verify_all.py</code></pre>
 </style>
 <p style="letter-spacing:.12em;font-weight:700;color:#007e83">R31 · DRAWINGS AND PRELIMINARY DESIGN</p>
 <h2>From the supplied plans to the bridge study</h2>
-<p>The surveying team produced and verified Layout2, as confirmed by the project owner. Review its plan linework, the approximate reference axes and the profiles derived from printed level labels. The trial structural section and span comparison extend the earlier screening work.</p>
+<p>Layout2 was produced and verified by the surveying team. Review its plan linework, the approximate reference axes and the profiles derived from printed level labels. The trial structural section and span comparison extend the earlier screening work.</p>
 <p class="r31-note"><strong>Preliminary only.</strong> The supplied PDF does not specify the elevation datum, bearing locations, river-bed cross-sections or flood levels. The profiles project text-label centres and require survey point coordinates to establish a ground surface.</p>
 <figure>
   <a href="research/R31/drawing_overlay.png"><img src="research/R31/drawing_overlay.png" alt="Layout2 drawing crop with approximate road and river reference axes"></a>
@@ -618,9 +618,7 @@ render();
    if(quoted){if(c==='"'){if(text[i+1]==='"'){field+='"';i++;}else quoted=false;}else field+=c;}
    else if(c==='"'&&field==='')quoted=true;
    else if(c===','){row.push(field);field='';}
-   else if(c==='
-'||c==='\r'){row.push(field);rows.push(row);row=[];field='';if(c==='\r'&&text[i+1]==='
-')i++;}
+   else if(c==='\n'||c==='\r'){row.push(field);rows.push(row);row=[];field='';if(c==='\r'&&text[i+1]==='\n')i++;}
    else field+=c;
   }
   if(field!==''||row.length){row.push(field);rows.push(row);}return rows;
