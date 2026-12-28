@@ -535,6 +535,34 @@ python -B verify_all.py</code></pre>
 </ul></div>
 </div>
 </section>
+<!-- MARAVAL-R39-START -->
+<section id="r39-design-review" style="max-width:1120px;margin:3rem auto;padding:clamp(1rem,3vw,2rem);line-height:1.6">
+<style>
+#r39-design-review figure{margin:1.4rem 0;padding:1rem;background:white;border:1px solid #cbd5df;border-radius:12px;color:#17304b}
+#r39-design-review img{display:block;width:100%;height:auto}
+#r39-design-review .r39-note{border-left:4px solid #b75e28;padding:.7rem 1rem;background:#fff5e9;color:#553317}
+#r39-design-review table{border-collapse:collapse;width:100%;background:white;color:#17304b}
+#r39-design-review th,#r39-design-review td{padding:.7rem;text-align:left;border-bottom:1px solid #cbd5df}
+</style>
+<p style="letter-spacing:.12em;font-weight:700;color:#007e83">R39 · INTEGRATED DESIGN REVIEW</p>
+<h2>Bridge design decision screen</h2>
+<p class="r39-note"><strong>Preliminary only.</strong> This review combines trial flexure and straight-grade clearance checks. No design flood, foundation or complete structural design has been verified. Do not use for construction.</p>
+<figure><img src="research/R39/conditional_screens.svg" alt="Trial midspan flexure ratios and hypothetical clearance and grade bounds"><figcaption>Trial model results and hypothetical grade bounds. The shaded region shows where the grade and clearance intervals overlap for the illustrated assumptions.</figcaption></figure>
+<h3>What the screen shows</h3>
+<p>Of 108 hypothetical combinations, 28 meet both arithmetic comparisons. This count has no probabilistic meaning. The calculation holds the trial structural depth fixed and uses unverified tie levels and water elevations.</p>
+<div style="overflow-x:auto"><table>
+<thead><tr><th>Check</th><th>Illustrative result</th><th>Decision status</th></tr></thead>
+<tbody>
+<tr><td>Clearance and grade</td><td>At assumed water 18 m, a 20 m run each side leaves a 1.268 m gap. A 40 m run gives a top interval of 20.400–20.732 m.</td><td>Survey and hydraulic levels required</td></tr>
+<tr><td>Flexure</td><td>Trial midspan demand is compared with model resistance for 15, 20 and 25 m spans.</td><td>Full load and resistance checks required</td></tr>
+<tr><td>Foundations and scour</td><td>No site-specific design resistance or scour elevation established.</td><td>Ground investigation and scour study required</td></tr>
+</tbody></table></div>
+<h3>Evidence needed to finish</h3>
+<p>Confirm survey control, channel sections, design and check floods, scour, ground conditions, traffic and utility loads, governing criteria and approach geometry. Coordinate structural and hydraulic design, then obtain independent engineering review.</p>
+<p><a href="research/R39/README.md">Review method</a> · <a href="research/R39/integrated_cases.csv">All 108 cases</a> · <a href="research/R39/design_decisions.csv">Decision register</a> · <a href="research/R39/integrated_screen.py">Calculation code</a></p>
+</section>
+<!-- MARAVAL-R39-END -->
+
 <!-- MARAVAL-R38-START -->
 <section id="r38-moving-flood" style="max-width:1120px;margin:3rem auto;padding:clamp(1rem,3vw,2rem);line-height:1.6">
 <style>

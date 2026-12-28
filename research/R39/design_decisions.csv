@@ -1,0 +1,11 @@
+Discipline,Required evidence,Decision enabled,Suggested reviewer,Status
+Survey,"Signed survey control, benchmark and vertical datum definition, XYZ point file and breaklines, tie levels and channel sections",Establish geometry and common elevation reference,Survey lead,Open
+Hydrology,"Catchment verification, rainfall and flow records, design and check event criteria and hydrographs",Select design discharges and uncertainty,Hydrologist and asset owner,Open
+Hydraulics,"Surveyed channel and floodplain, roughness evidence, downstream boundary, calibrated or sensitivity-tested model including debris and blockage",Determine water levels velocities afflux and clearance,Hydraulic engineer,Open
+Scour,"Bed material and channel stability investigation, contraction and local scour assessment",Set design scour elevations and protection,Hydraulic and geotechnical engineers,Open
+Geotechnical,"Boreholes or appropriate investigation, groundwater, bearing and settlement parameters and scour conditions",Select and verify foundation system,Geotechnical engineer,Open
+Design basis,"Owner-approved codes editions load combinations design life traffic and utility loads and road criteria",Set governing acceptance criteria,Asset owner and bridge engineer,Open
+Structural,"Verified geometry and materials, load distribution, full force envelopes and checks for deck girders shear flexure fatigue service transfer and detailing",Size and independently check structural elements,Bridge engineer,Open
+Substructure,"Reactions and movements, soil parameters, flood and lateral actions, bearing and joint requirements",Design abutments foundations bearings and restraints,Bridge and geotechnical engineers,Open
+Road and access,"Surveyed tie-ins and available land, vertical curves sight distance drainage barriers and utility clearances",Confirm approach geometry and safety,Road and bridge engineers,Open
+Delivery,"Construction staging temporary works utilities environmental permissions independent check and signed drawings",Prepare reviewed issue package,Project owner and responsible engineers,Open
