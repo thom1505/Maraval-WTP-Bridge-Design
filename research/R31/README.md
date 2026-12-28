@@ -1,0 +1,19 @@
+# R31 — Drawing overlay and preliminary design screening
+
+The drawing overlay reproduces a crop of the supplied Layout2 plan and adds the approximate R30 reference axes. The location map is from the second supplied PDF. Neither is a new survey. R30's plotted points are projections of printed label centres, not measured ground points. The vertical datum, bed levels, bearing positions and hydraulic design levels remain unconfirmed.
+
+## Design screening
+
+The code reuses the archived R09 moving-load and R10 staged elastic screening methods in `research/R22/revisions`. It compares hypothetical simply supported spans of 15, 20 and 25 m and live-load shares of 25%, 35% and 45%. The 15 m trial is numerically close to the approximate drawn edge length, which does not establish bearing-centre span. The previous 20 m and 25 m cases remain alternatives.
+
+The trial section and loads are unchanged from R10. The R10 factors, prestress, material strengths, lane assumptions, effective width and load shares are assumptions. The legacy rectangular-block resistance estimate uses assumed strand stress and a trial resistance factor. It is not the R22 strain-compatible calculation and is not a code check. No reinforcement or bearing design has been established. The CSV includes stresses with compression positive and the legacy conditional resistance ratio for review.
+
+## Reproduce
+
+From `research/R31` run `python design_screen.py` and `python -m unittest test_design_screen.py`. The script requires the existing R22 archive. To recreate the figures, install pymupdf, pillow and matplotlib, then run `python build_figures.py --layout "path/to/Layout2.pdf" --context "path/to/context.pdf"` using the original supplied PDFs. These source PDFs are not included here. R30's reference axes and label tables are also required.
+
+## Design work remaining
+
+Obtain a controlled survey with road edges, river cross-sections, bed elevations and datum; establish bearing locations and available hydraulic opening. Determine design flood, water levels, freeboard, scour and foundation conditions. Confirm governing criteria, vehicle access, actual deck geometry, material properties and load distribution. Complete independently checked structural, detailing, construction-stage, bearing and foundation design before any construction use.
+
+**Preliminary research only. No construction or design approval is implied.**

@@ -1,0 +1,43 @@
+<!-- MARAVAL-R31-START -->
+<section id="r31-drawings" style="max-width:1120px;margin:3rem auto;padding:clamp(1rem,3vw,2rem);line-height:1.6">
+<style>
+#r31-drawings figure{margin:1.4rem 0;padding:1rem;background:#fff;border:1px solid #cbd5df;border-radius:12px;color:#17304b}
+#r31-drawings img{display:block;width:100%;height:auto}
+#r31-drawings figcaption{font-size:.92rem;margin-top:.65rem}
+#r31-drawings .r31-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(310px,100%),1fr));gap:1rem}
+#r31-drawings .r31-note{border-left:4px solid #b75e28;padding:.7rem 1rem;background:#fff5e9;color:#553317}
+#r31-drawings table{border-collapse:collapse;width:100%;color:inherit}
+#r31-drawings th,#r31-drawings td{padding:.55rem;text-align:left;border-bottom:1px solid #aab8c4}
+#r31-drawings .r31-scroll{overflow-x:auto}
+</style>
+<p style="letter-spacing:.12em;font-weight:700;color:#007e83">R31 · DRAWINGS AND PRELIMINARY DESIGN</p>
+<h2>From the supplied plans to the bridge study</h2>
+<p>Review the original plan linework, the approximate reference axes and the profiles derived from printed level labels. The trial structural section and span comparison extend the earlier screening work.</p>
+<p class="r31-note"><strong>Preliminary only.</strong> The elevation datum, bearing locations, river bed and flood levels remain unconfirmed. The profiles show projected text labels and cannot establish a surveyed ground surface.</p>
+<figure>
+  <a href="research/R31/drawing_overlay.png"><img src="research/R31/drawing_overlay.png" alt="Layout2 drawing crop with approximate road and river reference axes"></a>
+  <figcaption>Layout2 plan crop with approximate reference axes. Select the image to enlarge. <a href="research/R30/01_plan_reference.png">R30 label ID reference</a></figcaption>
+</figure>
+<div class="r31-grid">
+ <figure><a href="research/R31/location_context.png"><img loading="lazy" src="research/R31/location_context.png" alt="Supplied location map showing the bridge crossing and Maraval WTP"></a><figcaption>Location context from the second supplied PDF.</figcaption></figure>
+ <figure><a href="research/R31/trial_section.svg"><img loading="lazy" src="research/R31/trial_section.svg" alt="Schematic trial concrete girder cross section"></a><figcaption>R10 trial section, retained for comparison. Dimensions are assumed and reinforcement is unspecified.</figcaption></figure>
+</div>
+<figure>
+ <a href="research/R31/profiles.svg"><img loading="lazy" src="research/R31/profiles.svg" alt="Road and river corridor plots of projected printed level labels"></a>
+ <figcaption>Drawing-derived label profiles. Numbers identify the R30 labels. Distances use approximate reference axes. <a href="research/R30/road_label_profile.csv">Road CSV</a> · <a href="research/R30/river_label_profile.csv">River CSV</a></figcaption>
+</figure>
+<h3>Trial span comparison</h3>
+<p>The table uses a 35% assumed live-load share. The 15 m, 20 m and 25 m spans are scenarios. The approximate 15 m drawn edge does not establish a structural span.</p>
+<div class="r31-scroll"><table>
+ <thead><tr><th>Trial span</th><th>Factored moment</th><th>Factored support shear</th></tr></thead>
+ <tbody>
+  <tr><td>15 m</td><td>1,834.7 kN·m</td><td>528.8 kN</td></tr>
+  <tr><td>20 m</td><td>3,028.5 kN·m</td><td>635.4 kN</td></tr>
+  <tr><td>25 m</td><td>4,451.6 kN·m</td><td>736.0 kN</td></tr>
+ </tbody>
+</table></div>
+<p><a href="research/R31/span_sensitivity.csv">All nine trial cases</a> · <a href="research/R31/design_screen.py">Calculation code</a> · <a href="research/R31/README.md">Methods and limitations</a></p>
+<h3>Next design decisions</h3>
+<p>Confirm survey control and bearing positions, determine design flood and scour conditions, then verify load distribution, materials, reinforcement, bearings and foundations with a qualified independent review.</p>
+</section>
+<!-- MARAVAL-R31-END -->
