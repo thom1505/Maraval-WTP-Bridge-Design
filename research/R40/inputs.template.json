@@ -1,0 +1,11 @@
+{
+  "section_csv": "survey_section.csv",
+  "section_source": "",
+  "vertical_datum": "",
+  "discharge_m3_s": null,
+  "flow_source": "",
+  "manning_n": null,
+  "roughness_source": "",
+  "energy_slope": null,
+  "slope_source": ""
+}
