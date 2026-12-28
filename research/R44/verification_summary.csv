@@ -1,0 +1,4 @@
+span_m,station_count,max_abs_difference_kNm,worst_station_m,count_over_tolerance
+15.0,201,7.257767720147968e-13,15.0,0
+20.0,201,9.094947017729282e-13,8.9,0
+25.0,201,1.4515535440295935e-12,25.0,0

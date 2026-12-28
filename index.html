@@ -535,6 +535,23 @@ python -B verify_all.py</code></pre>
 </ul></div>
 </div>
 </section>
+<!-- MARAVAL-R44-START -->
+<section id="r44-equilibrium" style="max-width:1120px;margin:3rem auto;padding:clamp(1rem,3vw,2rem);line-height:1.6">
+<style>
+#r44-equilibrium table{border-collapse:collapse;width:100%;background:white;color:#17304b}
+#r44-equilibrium th,#r44-equilibrium td{padding:.7rem;text-align:left;border-bottom:1px solid #cbd5df}
+#r44-equilibrium .note{border-left:4px solid #b75e28;padding:.7rem 1rem;background:#fff5e9;color:#553317}
+</style>
+<p style="letter-spacing:.12em;font-weight:700;color:#007e83">R44 · MOVING-LOAD VERIFICATION</p>
+<h2>Cross-checking the trial moment envelope</h2>
+<p>A separate reaction-and-cut calculation checks the R09 results at 201 sections per trial span. The truck is checked in both directions with continuous rear-axle spacing. The uniform lane load is integrated separately.</p>
+<div style="overflow-x:auto"><table><thead><tr><th>Trial span</th><th>Sections checked</th><th>Maximum absolute difference (kN·m)</th></tr></thead>
+<tbody><tr><td>15 m</td><td>201</td><td>7.26 × 10⁻¹³</td></tr><tr><td>20 m</td><td>201</td><td>9.09 × 10⁻¹³</td></tr><tr><td>25 m</td><td>201</td><td>1.45 × 10⁻¹²</td></tr></tbody></table></div>
+<p class="note"><strong>Scope of agreement.</strong> These differences are consistent with floating-point rounding. Both models share trial loading assumptions. The comparison does not verify transverse load distribution, the governing design criteria, flood levels, scour or foundations. The sections are sampled and do not establish a continuous-span maximum.</p>
+<p><a href="research/R44/README.md">Method and limitations</a> · <a href="research/R44/verification_summary.csv">Summary</a> · <a href="research/R44/station_comparison.csv">Section results</a> · <a href="research/R44/equilibrium_check.py">Calculation code</a> · <a href="research/R44/test_equilibrium.py">Tests</a></p>
+</section>
+<!-- MARAVAL-R44-END -->
+
 <!-- MARAVAL-R43-START -->
 <section id="r43-service-stress" style="max-width:1120px;margin:3rem auto;padding:clamp(1rem,3vw,2rem);line-height:1.6">
 <style>
