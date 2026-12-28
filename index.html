@@ -535,6 +535,38 @@ python -B verify_all.py</code></pre>
 </ul></div>
 </div>
 </section>
+<!-- MARAVAL-R33-START -->
+<section id="r33-hydraulics" style="max-width:1120px;margin:3rem auto;padding:clamp(1rem,3vw,2rem);line-height:1.6">
+<style>
+#r33-hydraulics figure{margin:1.4rem 0;padding:1rem;background:white;border:1px solid #cbd5df;border-radius:12px;color:#17304b}
+#r33-hydraulics img{display:block;width:100%;height:auto}
+#r33-hydraulics .r33-note{border-left:4px solid #b75e28;padding:.7rem 1rem;background:#fff5e9;color:#553317}
+#r33-hydraulics .r33-scroll{overflow-x:auto}
+#r33-hydraulics table{border-collapse:collapse;width:100%;color:inherit}
+#r33-hydraulics th,#r33-hydraulics td{padding:.55rem;text-align:left;border-bottom:1px solid #aab8c4}
+</style>
+<p style="letter-spacing:.12em;font-weight:700;color:#007e83">R33 · HYDRAULIC DECISIONS</p>
+<h2>Hydraulic clearance and opening review</h2>
+<p>R33 connects the R32 concept to the hydraulic evidence needed for span selection. The calculations explore hypothetical flows and rectangular openings.</p>
+<p class="r33-note"><strong>Research screen only.</strong> R05 flows are uncalibrated storm scenarios. No design flood, water surface, clear opening or freeboard has been approved.</p>
+<p><a href="research/R33/Maraval_R33_Hydraulic_Review.pdf">Open hydraulic review PDF</a> · <a href="research/R33/README.md">Method and limitations</a></p>
+<figure><a href="research/R33/hydraulic_envelope.svg"><img loading="lazy" src="research/R33/hydraulic_envelope.svg" alt="Velocity and minimum specific energy under assumed rectangular openings"></a><figcaption>Illustrative sensitivity. Energy above bed is not a predicted flood level.</figcaption></figure>
+<h3>Example at a 15 m trial clear width</h3>
+<p>Imposed depth 2.5 m, skew 30° and blockage 20%. Clear width and bearing spacing are separate dimensions.</p>
+<div class="r33-scroll"><table>
+<thead><tr><th>R05 scenario</th><th>Flow</th><th>Continuity velocity</th></tr></thead>
+<tbody>
+<tr><td>Lower, 100 mm / 360 min</td><td>46.4 m³/s</td><td>1.79 m/s</td></tr>
+<tr><td>Lower, 150 mm / 120 min</td><td>219.1 m³/s</td><td>8.43 m/s</td></tr>
+<tr><td>Upper, 250 mm / 60 min</td><td>750.7 m³/s</td><td>28.90 m/s</td></tr>
+</tbody></table></div>
+<p>These velocities follow from the imposed area. They are not predictions of site conditions.</p>
+<figure><a href="research/R33/freeboard_worksheet.svg"><img loading="lazy" src="research/R33/freeboard_worksheet.svg" alt="Symbolic freeboard and structural depth worksheet"></a><figcaption>Freeboard worksheet. Use verified levels on a common datum and the approved clearance criterion.</figcaption></figure>
+<figure><a href="research/R33/decision_register.svg"><img loading="lazy" src="research/R33/decision_register.svg" alt="Evidence required for design decisions"></a><figcaption>Decision register for survey, hydrology, hydraulics, scour, foundations and structural design.</figcaption></figure>
+<p><a href="research/R33/hydraulic_sensitivity.csv">216 sensitivity cases</a> · <a href="research/R33/decision_register.csv">Decision register CSV</a> · <a href="research/R33/clearance_inputs.template.json">Freeboard input template</a> · <a href="research/R33/hydraulic_screen.py">Calculation code</a></p>
+</section>
+<!-- MARAVAL-R33-END -->
+
 <!-- MARAVAL-R32-START -->
 <section id="r32-concept" style="max-width:1120px;margin:3rem auto;padding:clamp(1rem,3vw,2rem);line-height:1.6">
 <style>
@@ -547,7 +579,7 @@ python -B verify_all.py</code></pre>
 #r32-concept td,#r32-concept th{padding:.55rem;text-align:left;border-bottom:1px solid #aab8c4}
 </style>
 <p style="letter-spacing:.12em;font-weight:700;color:#007e83">R32 · CONCEPT REVIEW</p>
-<h2>Bridge general arrangement and preliminary design</h2>
+<h2>Bridge general arrangement and preliminary design</h2><p><a href="#r33-hydraulics">R33 hydraulic clearance review</a></p>
 <p>The Layout2 survey drawing provides the background for this concept. The proposed bridge geometry, girder arrangement and bearing lines are trial assumptions.</p>
 <p class="r32-note"><strong>Concept only.</strong> The deck level, structural span, hydraulic opening and foundation conditions remain unconfirmed. These drawings are not for construction.</p>
 <p><a href="research/R32/Maraval_R32_Concept_Review.pdf">Open the five-page concept review</a> · <a href="research/R32/README.md">Methods and assumptions</a> · <a href="research/R31/Layout2_Survey_Drawing.pdf">Original survey PDF</a></p>

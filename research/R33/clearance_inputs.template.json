@@ -1,0 +1,9 @@
+{
+  "deck_structural_top_m": null,
+  "water_surface_m": null,
+  "structural_depth_m": 1.4,
+  "required_freeboard_m": null,
+  "deck_datum": "",
+  "water_datum": "",
+  "criterion_source": ""
+}

@@ -1,0 +1,9 @@
+decision,evidence,status,proposed_responsible_party
+Survey reference,"Layout2 original supplied; obtain datum, benchmarks and point coordinates",Partial,Survey team
+Hydrology,"Agree design event and catchment method; calibrate with available observations",Open,Hydrologist and asset owner
+Hydraulic model,"Survey bed and bank sections, bridge geometry, roughness and boundary conditions",Open,Hydraulic engineer
+Freeboard,"Design water surface, lowest soffit and owner-approved clearance criterion",Open,Hydraulic and structural engineers
+Scour,"Bed material, channel stability, velocities and scour assessment",Open,Hydraulic and geotechnical engineers
+Foundations,"Ground investigation and foundation design using scour conditions",Open,Geotechnical and structural engineers
+Span and loads,"Bearing locations, vehicle and utility loads, geometry and governing criteria",Trial only,Structural engineer and asset owner
+Independent review,"Coordinated design calculations and drawings",Open,Independent qualified reviewer
