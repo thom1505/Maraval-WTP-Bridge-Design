@@ -535,6 +535,30 @@ python -B verify_all.py</code></pre>
 </ul></div>
 </div>
 </section>
+<!-- MARAVAL-R42-START -->
+<section id="r42-structural-review" style="max-width:1120px;margin:3rem auto;padding:clamp(1rem,3vw,2rem);line-height:1.6">
+<style>
+#r42-structural-review figure{margin:1.4rem 0;padding:1rem;background:white;border:1px solid #cbd5df;border-radius:12px;color:#17304b}
+#r42-structural-review img{display:block;width:100%;height:auto}
+#r42-structural-review .note{border-left:4px solid #b75e28;padding:.7rem 1rem;background:#fff5e9;color:#553317}
+#r42-structural-review table{border-collapse:collapse;width:100%;background:white;color:#17304b}
+#r42-structural-review th,#r42-structural-review td{padding:.7rem;text-align:left;border-bottom:1px solid #cbd5df}
+</style>
+<p style="letter-spacing:.12em;font-weight:700;color:#007e83">R41–R42 · STRUCTURAL REVIEW</p>
+<h2>Moving-load envelope and shear sensitivity</h2>
+<p class="note"><strong>Preliminary research only.</strong> These are trial calculations using historical LRFD worked-example methods and assumed loads. They do not establish code compliance, reinforcement detailing or a construction design.</p>
+<figure><img src="research/R42/structural_screens.svg" alt="Trial flexure ratios by span and shear sensitivity by spacing and assumed crack angle"><figcaption>Left, sampled moment demand divided by trial flexural resistance. Right, conditional shear comparisons for the 15 m and 45% live-share case. Crack angles and spacing are assumptions.</figcaption></figure>
+<h3>Sampled flexure results</h3>
+<div style="overflow-x:auto"><table><thead><tr><th>Trial span</th><th>Assumed live share</th><th>Peak Mu / trial φMn</th></tr></thead>
+<tbody><tr><td>15 m</td><td>45%</td><td>0.451</td></tr><tr><td>20 m</td><td>45%</td><td>0.733</td></tr><tr><td>25 m</td><td>45%</td><td>1.065</td></tr></tbody></table></div>
+<p>The moment screen samples 201 stations per span. The 25 m trial exceeds the model resistance in this scenario. The actual load distribution and governing sections still need verification.</p>
+<h3>Conditional shear comparison</h3>
+<p>For the 15 m trial at 45% assumed live share and 45° assumed crack angle, the 150 mm spacing scenario gives a 631 kN factored screen against a 594 kN support-reaction proxy. At 200 mm the screen is 473 kN. These scenarios omit concrete credit and do not establish a reinforcement schedule.</p>
+<p>Determine the critical shear sections, load-dependent crack angle, minimum steel, spacing and anchorage requirements. Complete the deck, fatigue, transfer, bearings, substructure, hydraulic and foundation checks before design approval.</p>
+<p><a href="research/R41/README.md">R41 method</a> · <a href="research/R41/lrfd_trial_checks.csv">Flexure calculations</a> · <a href="research/R42/README.md">R42 method</a> · <a href="research/R42/moment_envelope.csv">Moment results</a> · <a href="research/R42/shear_sensitivity.csv">Shear results</a> · <a href="research/R42/moment_envelope.py">Moment code</a> · <a href="research/R42/shear_screen.py">Shear code</a></p>
+</section>
+<!-- MARAVAL-R42-END -->
+
 <!-- MARAVAL-R40-START -->
 <section id="r40-hydraulic-readiness" style="max-width:1120px;margin:3rem auto;padding:clamp(1rem,3vw,2rem);line-height:1.6">
 <style>
