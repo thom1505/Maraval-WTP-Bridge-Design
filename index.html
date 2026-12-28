@@ -535,6 +535,39 @@ python -B verify_all.py</code></pre>
 </ul></div>
 </div>
 </section>
+<!-- MARAVAL-R34-START -->
+<section id="r34-vertical" style="max-width:1120px;margin:3rem auto;padding:clamp(1rem,3vw,2rem);line-height:1.6">
+<style>
+#r34-vertical figure{margin:1.4rem 0;padding:1rem;background:white;border:1px solid #cbd5df;border-radius:12px;color:#17304b}
+#r34-vertical img{display:block;width:100%;height:auto}
+#r34-vertical .r34-note{border-left:4px solid #b75e28;padding:.7rem 1rem;background:#fff5e9;color:#553317}
+#r34-vertical .r34-scroll{overflow-x:auto}
+#r34-vertical table{border-collapse:collapse;width:100%;color:inherit}
+#r34-vertical th,#r34-vertical td{padding:.55rem;text-align:left;border-bottom:1px solid #aab8c4}
+</style>
+<p style="letter-spacing:.12em;font-weight:700;color:#007e83">R34 · VERTICAL ALIGNMENT</p>
+<h2>Trial deck levels and approach grades</h2>
+<p>The surveying team reports mean sea level (MSL) as the elevation reference. The specific datum and benchmark still need documentation. R34 tests how assumed water levels and freeboard affect the trial slab top and approach grades.</p>
+<p class="r34-note"><strong>Illustrative only.</strong> Water elevations and freeboards are synthetic inputs. The two printed level labels are hypothetical tie elevations in this exercise. The actual road tie points, design flood level and required freeboard remain unconfirmed.</p>
+<p><a href="research/R34/Maraval_R34_Vertical_Review.pdf">Open vertical review PDF</a> · <a href="research/R34/README.md">Method and limitations</a></p>
+<figure><a href="research/R34/deck_level_envelope.svg"><img loading="lazy" src="research/R34/deck_level_envelope.svg" alt="Trial structural top versus hypothetical water elevations"></a><figcaption>Minimum trial structural top for three assumed freeboards and 1.4 m structural depth.</figcaption></figure>
+<h3>Example sensitivity</h3>
+<div class="r34-scroll"><table>
+<thead><tr><th>Hypothetical water</th><th>Trial freeboard</th><th>Structural top</th><th>Left grade</th><th>Right grade</th></tr></thead>
+<tbody>
+<tr><td>16.5 m</td><td>1.0 m</td><td>18.9 m</td><td>+6.84%</td><td>−6.19%</td></tr>
+<tr><td>18.0 m</td><td>1.0 m</td><td>20.4 m</td><td>+14.34%</td><td>−13.69%</td></tr>
+<tr><td>19.5 m</td><td>1.0 m</td><td>21.9 m</td><td>+21.84%</td><td>−21.19%</td></tr>
+<tr><td>21.0 m</td><td>1.0 m</td><td>23.4 m</td><td>+29.34%</td><td>−28.69%</td></tr>
+</tbody></table></div>
+<p>All rows impose a 20 m horizontal approach on each side and use printed labels 17.532 m and 17.663 m as hypothetical ties. These are not surveyed road grades.</p>
+<figure><a href="research/R34/vertical_profile_concept.svg"><img loading="lazy" src="research/R34/vertical_profile_concept.svg" alt="Schematic trial deck and approach profile"></a><figcaption>One schematic trial with a level 15 m span. Vertical curves and actual survey stations are excluded.</figcaption></figure>
+<figure><a href="research/R34/approach_grade.svg"><img loading="lazy" src="research/R34/approach_grade.svg" alt="Grade sensitivity to imposed approach length"></a><figcaption>Longer imposed approaches reduce straight-grade magnitude in this trial.</figcaption></figure>
+<p>Obtain survey control and road tie points, establish design water levels and clearance criteria, and coordinate the resulting levels with the structural and drainage design.</p>
+<p><a href="research/R34/vertical_sensitivity.csv">36 sensitivity cases</a> · <a href="research/R34/vertical_alignment.py">Calculation code</a> · <a href="research/R34/test_vertical_alignment.py">Tests</a></p>
+</section>
+<!-- MARAVAL-R34-END -->
+
 <!-- MARAVAL-R33-START -->
 <section id="r33-hydraulics" style="max-width:1120px;margin:3rem auto;padding:clamp(1rem,3vw,2rem);line-height:1.6">
 <style>
@@ -620,7 +653,7 @@ python -B verify_all.py</code></pre>
 <p style="letter-spacing:.12em;font-weight:700;color:#007e83">R31 · DRAWINGS AND PRELIMINARY DESIGN</p>
 <h2>Survey drawing and bridge study</h2>
 <p>Layout2 was produced and verified by the surveying team. Review its plan linework, the approximate reference axes and the profiles derived from printed level labels. The trial structural section and span comparison extend the earlier screening work.</p>
-<p class="r31-note"><strong>Preliminary only.</strong> The supplied PDF does not specify the elevation datum, bearing locations, river-bed cross-sections or flood levels. The profiles project text-label centres and require survey point coordinates to establish a ground surface.</p>
+<p class="r31-note"><strong>Survey reference.</strong> The surveying team reports mean sea level (MSL) for the elevations. The PDF’s elevation-datum field is blank. The specific datum and benchmark remain to be confirmed. The profiles project text-label centres. Bearing locations, river-bed sections and flood levels remain open.</p>
 <h3>Original survey drawing</h3>
 <p>The complete Layout2 sheet below is the surveying team's verified drawing. Open the PDF for the original linework, spot labels and title block.</p>
 <figure>

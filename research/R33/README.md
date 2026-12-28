@@ -1,6 +1,6 @@
 # R33 — Hydraulic clearance and decision register
 
-Layout2 is the survey drawing produced and verified by the surveying team, as reported by the project user. The supplied sheet does not provide a documented datum, surveyed bed sections or design water surface. R32's 15 m trial bearing spacing does not establish a 15 m clear hydraulic opening.
+Layout2 is the survey drawing produced and verified by the surveying team, as reported by the project user. The surveying team reports mean sea level (MSL) for elevations, but the sheet does not name a vertical datum or benchmark or provide surveyed bed sections or a design water surface. R32's 15 m trial bearing spacing does not establish a 15 m clear hydraulic opening.
 
 ## Scope
 

@@ -1,8 +1,8 @@
 # R31 — Drawing overlay and preliminary design screening
 
-The user identifies Layout2 as the drawing produced and verified by the surveying team. The verification scope, control coordinates and datum are not documented in the supplied PDF.
+The user identifies Layout2 as the drawing produced and verified by the surveying team. The surveying team reports mean sea level (MSL) as the elevation reference. The verification scope, control coordinates, specific vertical datum and benchmark are not documented in the supplied PDF.
 
-The drawing overlay reproduces a crop of the supplied Layout2 plan and adds the approximate R30 reference axes. The full original Layout2 PDF and a rendered sheet are included as Layout2_Survey_Drawing.pdf and survey_layout2_full.png. The location map is from the second supplied PDF. Neither is a new survey. R30's plotted points are projections of printed label centres, not measured ground points. The vertical datum, bed levels, bearing positions and hydraulic design levels remain unconfirmed.
+The drawing overlay reproduces a crop of the supplied Layout2 plan and adds the approximate R30 reference axes. The full original Layout2 PDF and a rendered sheet are included as Layout2_Survey_Drawing.pdf and survey_layout2_full.png. The location map is from the second supplied PDF. Neither is a new survey. R30's plotted points are projections of printed label centres, not measured ground points. The precise vertical datum and benchmark, bed levels, bearing positions and hydraulic design levels remain unconfirmed.
 
 ## Design screening
 
