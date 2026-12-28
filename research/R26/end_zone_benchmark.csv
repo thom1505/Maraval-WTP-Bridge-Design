@@ -1,0 +1,7 @@
+assumed_transfer_force_kN,benchmark_force_kN,assumed_steel_stress_MPa,benchmark_vertical_area_mm2,historical_zone_from_end_m
+3200.0,128.0,100.0,1280.0,0.4
+3200.0,128.0,120.0,1066.667,0.4
+3200.0,128.0,137.895146,928.242,0.4
+3600.0,144.0,100.0,1440.0,0.4
+3600.0,144.0,120.0,1200.0,0.4
+3600.0,144.0,137.895146,1044.272,0.4

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 390" role="img" aria-labelledby="t d">
+<title id="t">Conditional full development length counts</title>
+<desc id="d">Step curves compare fully bonded and eight delayed strands using the historical example equation.</desc>
+<rect width="800" height="390" fill="white"/>
+<g font-family="Arial,sans-serif" font-size="13" fill="#24364a">
+<text x="76" y="25" font-size="17" font-weight="bold">Strands meeting trial development length</text>
+<path d="M 76 300.00 H 766" stroke="#dce4ec"/>
+<text x="63" y="304.00" text-anchor="end">0</text>
+<path d="M 76 260.00 H 766" stroke="#dce4ec"/>
+<text x="63" y="264.00" text-anchor="end">3</text>
+<path d="M 76 220.00 H 766" stroke="#dce4ec"/>
+<text x="63" y="224.00" text-anchor="end">6</text>
+<path d="M 76 180.00 H 766" stroke="#dce4ec"/>
+<text x="63" y="184.00" text-anchor="end">9</text>
+<path d="M 76 140.00 H 766" stroke="#dce4ec"/>
+<text x="63" y="144.00" text-anchor="end">12</text>
+<path d="M 76 100.00 H 766" stroke="#dce4ec"/>
+<text x="63" y="104.00" text-anchor="end">15</text>
+<path d="M 76 60.00 H 766" stroke="#dce4ec"/>
+<text x="63" y="64.00" text-anchor="end">18</text>
+<text x="76.00" y="322" text-anchor="middle">0</text>
+<text x="174.57" y="322" text-anchor="middle">1</text>
+<text x="273.14" y="322" text-anchor="middle">2</text>
+<text x="371.71" y="322" text-anchor="middle">3</text>
+<text x="470.29" y="322" text-anchor="middle">4</text>
+<text x="568.86" y="322" text-anchor="middle">5</text>
+<text x="667.43" y="322" text-anchor="middle">6</text>
+<text x="766.00" y="322" text-anchor="middle">7</text>
+<text x="420" y="347" text-anchor="middle">Distance from girder end (m)</text>
+<text transform="translate(19 180) rotate(-90)" text-anchor="middle">Strands</text>
+<polyline points="76.00,300.00 419.55,300.00 419.55,60.00 766.00,60.00" fill="none" stroke="#176a9a" stroke-width="3"/>
+<path d="M 90 374 h 24" stroke="#176a9a" stroke-width="3"/>
+<text x="120" y="378">Fully bonded</text>
+<polyline points="76.00,300.00 419.55,300.00 419.55,166.67 653.30,166.67 653.30,60.00 766.00,60.00" fill="none" stroke="#b25426" stroke-width="3"/>
+<path d="M 425 374 h 24" stroke="#b25426" stroke-width="3"/>
+<text x="455" y="378">8 delayed 1.5 m</text>
+</g></svg>
