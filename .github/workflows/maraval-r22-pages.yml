@@ -8,6 +8,7 @@ on:
       - "revisions/**"
       - "01_Project_Information/*.csv"
       - "research/R22/**"
+      - "research/R23/**"
       - ".github/workflows/maraval-r22-pages.yml"
       - ".github/workflows/maraval-r20-pages.yml"
       - ".github/workflows/maraval-r21-pages.yml"
@@ -35,6 +36,7 @@ jobs:
           find revisions -type f -name '*.csv' -exec cp --parents -t _site {} +
           cp --parents 01_Project_Information/Design_Parameters.csv _site/
           cp -R research/R22 _site/research/
+          cp -R research/R23 _site/research/
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site

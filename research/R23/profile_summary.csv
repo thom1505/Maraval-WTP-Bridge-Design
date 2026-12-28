@@ -1,0 +1,11 @@
+case,shape,end_rise_m,min_signed_section_cover_mm,worst_station_m,max_centers_outside,max_cover_failures,failing_half_span_samples,first_passing_station_m,min_clear_spacing_mm
+straight_0.0m,straight,0.0,50.0,0.0,0,0,0,0.0,24.8
+linear_0.1m,linear,0.1,-50.0,0.0,10,18,500,12.5,24.8
+linear_0.2m,linear,0.2,-110.0,0.0,10,18,500,12.5,24.8
+linear_0.3m,linear,0.3,-112.6,0.0,10,18,500,12.5,24.8
+parabolic_0.1m,parabolic,0.1,-50.0,0.0,10,18,500,12.5,24.8
+parabolic_0.2m,parabolic,0.2,-110.0,0.0,10,18,500,12.5,24.8
+parabolic_0.3m,parabolic,0.3,-112.6,0.0,10,18,500,12.5,24.8
+harped_0.1m,harped,0.1,-50.0,0.0,10,18,250,6.25,24.8
+harped_0.2m,harped,0.2,-110.0,0.0,10,18,250,6.25,24.8
+harped_0.3m,harped,0.3,-112.6,0.0,10,18,250,6.25,24.8
