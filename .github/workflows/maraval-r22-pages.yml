@@ -20,6 +20,7 @@ on:
       - "research/R32/**"
       - "research/R33/**"
       - "research/R34/**"
+      - "research/R35/**"
       - ".github/workflows/maraval-r22-pages.yml"
       - ".github/workflows/maraval-r20-pages.yml"
       - ".github/workflows/maraval-r21-pages.yml"
@@ -59,6 +60,7 @@ jobs:
           cp -R research/R32 _site/research/
           cp -R research/R33 _site/research/
           cp -R research/R34 _site/research/
+          cp -R research/R35 _site/research/
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site

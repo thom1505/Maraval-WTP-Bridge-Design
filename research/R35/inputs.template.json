@@ -1,0 +1,25 @@
+{
+  "survey": {
+    "reviewed": false,
+    "source": "",
+    "datum_id": "",
+    "benchmark_id": "",
+    "left_tie_m": null,
+    "right_tie_m": null,
+    "left_run_m": null,
+    "right_run_m": null
+  },
+  "hydraulics": {
+    "reviewed": false,
+    "source": "",
+    "datum_id": "",
+    "design_water_m": null
+  },
+  "criteria": {
+    "reviewed": false,
+    "source": "",
+    "freeboard_m": null,
+    "structural_depth_m": null,
+    "grade_limit_pct": null
+  }
+}

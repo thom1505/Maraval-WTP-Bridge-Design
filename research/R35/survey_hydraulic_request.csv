@@ -1,0 +1,9 @@
+item,requested_evidence,proposed_provider,status
+Vertical control,Named vertical datum and benchmark ID elevation and control record,Survey team,Outstanding
+Road ties,Chainage coordinates and finished road levels at feasible tie locations,Survey team,Outstanding
+River geometry,Referenced upstream and downstream cross sections and bed levels,Survey team,Outstanding
+Design flood,Selected event discharge hydrograph and hydrologic basis,Hydrologist and asset owner,Outstanding
+Water levels,Modelled upstream and downstream water elevations with datum boundary conditions and checks,Hydraulic engineer,Outstanding
+Clearance,Required freeboard and governing criteria including debris allowance,Asset owner and hydraulic engineer,Outstanding
+Road criteria,Applicable grade and vertical curve sight distance criteria and available corridor,Road designer,Outstanding
+Structure,Lowest obstruction level and structural depth including pavement and bearing details,Bridge designer,Outstanding

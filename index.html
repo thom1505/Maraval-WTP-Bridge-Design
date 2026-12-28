@@ -535,6 +535,37 @@ python -B verify_all.py</code></pre>
 </ul></div>
 </div>
 </section>
+<!-- MARAVAL-R35-START -->
+<section id="r35-alignment" style="max-width:1120px;margin:3rem auto;padding:clamp(1rem,3vw,2rem);line-height:1.6">
+<style>
+#r35-alignment figure{margin:1.4rem 0;padding:1rem;background:white;border:1px solid #cbd5df;border-radius:12px;color:#17304b}
+#r35-alignment img{display:block;width:100%;height:auto}
+#r35-alignment .r35-note{border-left:4px solid #b75e28;padding:.7rem 1rem;background:#fff5e9;color:#553317}
+#r35-alignment .r35-scroll{overflow-x:auto}
+#r35-alignment table{border-collapse:collapse;width:100%;color:inherit}
+#r35-alignment th,#r35-alignment td{padding:.55rem;text-align:left;border-bottom:1px solid #aab8c4}
+</style>
+<p style="letter-spacing:.12em;font-weight:700;color:#007e83">R35 · ALIGNMENT DECISIONS</p>
+<h2>Can the trial deck connect to the approaches?</h2>
+<p>R35 combines the clearance requirement with the grade limits on each approach. The overlap of the two grade intervals and the clearance condition gives a conditional range of structural top elevations.</p>
+<p class="r35-note"><strong>Illustrative screen.</strong> The water level, grade bound and approach lengths are assumptions. The printed elevation labels are hypothetical ties. Surveyed ties and the design water level remain outstanding.</p>
+<p><a href="research/R35/Maraval_R35_Alignment_Review.pdf">Open alignment review PDF</a> · <a href="research/R35/README.md">Method and limitations</a></p>
+<figure><a href="research/R35/grade_intervals.svg"><img loading="lazy" src="research/R35/grade_intervals.svg" alt="Trial grade intervals and clearance elevation"></a><figcaption>At 20 m runs and an 8% trial grade bound, the common upper top elevation is 19.132 m. The assumed clearance requires 20.4 m.</figcaption></figure>
+<h3>Runs needed at the 20.4 m trial top</h3>
+<div class="r35-scroll"><table>
+<thead><tr><th>Trial grade bound</th><th>Left run</th><th>Right run</th></tr></thead>
+<tbody>
+<tr><td>5%</td><td>57.36 m</td><td>54.74 m</td></tr>
+<tr><td>8%</td><td>35.85 m</td><td>34.21 m</td></tr>
+<tr><td>10%</td><td>28.68 m</td><td>27.37 m</td></tr>
+</tbody></table></div>
+<p>These straight runs use the printed label elevations as hypothetical ties. They exclude vertical curves and do not establish available land or acceptable grades.</p>
+<figure><a href="research/R35/required_runs.svg"><img loading="lazy" src="research/R35/required_runs.svg" alt="Required approach runs against hypothetical water level"></a><figcaption>Required run sensitivity with 1 m trial freeboard and 1.4 m trial structural depth.</figcaption></figure>
+<p>Next, obtain the survey control and road ties, design flood levels on the same datum, and the applicable clearance and road criteria.</p>
+<p><a href="research/R35/survey_hydraulic_request.csv">Data request register</a> · <a href="research/R35/inputs.template.json">Input template</a> · <a href="research/R35/alignment_envelope.csv">36 cases</a> · <a href="research/R35/alignment_envelope.py">Calculation code</a></p>
+</section>
+<!-- MARAVAL-R35-END -->
+
 <!-- MARAVAL-R34-START -->
 <section id="r34-vertical" style="max-width:1120px;margin:3rem auto;padding:clamp(1rem,3vw,2rem);line-height:1.6">
 <style>
