@@ -535,6 +535,28 @@ python -B verify_all.py</code></pre>
 </ul></div>
 </div>
 </section>
+<!-- MARAVAL-R43-START -->
+<section id="r43-service-stress" style="max-width:1120px;margin:3rem auto;padding:clamp(1rem,3vw,2rem);line-height:1.6">
+<style>
+#r43-service-stress figure{margin:1.4rem 0;padding:1rem;background:white;border:1px solid #cbd5df;border-radius:12px;color:#17304b}
+#r43-service-stress img{display:block;width:100%;height:auto}
+#r43-service-stress .note{border-left:4px solid #b75e28;padding:.7rem 1rem;background:#fff5e9;color:#553317}
+#r43-service-stress table{border-collapse:collapse;width:100%;background:white;color:#17304b}
+#r43-service-stress th,#r43-service-stress td{padding:.7rem;text-align:left;border-bottom:1px solid #cbd5df}
+</style>
+<p style="letter-spacing:.12em;font-weight:700;color:#007e83">R43 · SERVICE STRESS REVIEW</p>
+<h2>How assumed prestress loss changes service stress</h2>
+<p class="note"><strong>Trial elastic analysis.</strong> Loss percentages and live-load shares are assumed. The historical comparison limits require confirmation against the governing design criteria. No construction design is established.</p>
+<figure><img src="research/R43/service_loss_sensitivity.svg" alt="Bottom girder Service III stress versus assumed prestress loss for three trial spans"><figcaption>Minimum bottom-fibre Service III stress at 45% assumed live share. Compression is positive and tension is negative.</figcaption></figure>
+<h3>Selected trial results</h3>
+<p>At 20% assumed loss and 45% assumed live share, the sampled minimum bottom-fibre Service III stresses are shown below.</p>
+<div style="overflow-x:auto"><table><thead><tr><th>Trial span</th><th>Minimum stress</th><th>Historical example tension reference</th></tr></thead>
+<tbody><tr><td>15 m</td><td>+5.98 MPa</td><td>−3.35 MPa</td></tr><tr><td>20 m</td><td>+1.51 MPa</td><td>−3.35 MPa</td></tr><tr><td>25 m</td><td>−3.90 MPa</td><td>−3.35 MPa</td></tr></tbody></table></div>
+<p>The 25 m scenario falls below the historical example tension reference. The model assumes constant prestress along the member and uncracked elastic behaviour. End transfer, development, time-dependent losses and cracking need separate checks.</p>
+<p><a href="research/R43/README.md">Method and limitations</a> · <a href="research/R43/stress_summary.csv">Stress summaries</a> · <a href="research/R43/service_stress.py">Calculation code</a> · <a href="research/R43/test_service_stress.py">Tests</a></p>
+</section>
+<!-- MARAVAL-R43-END -->
+
 <!-- MARAVAL-R42-START -->
 <section id="r42-structural-review" style="max-width:1120px;margin:3rem auto;padding:clamp(1rem,3vw,2rem);line-height:1.6">
 <style>
