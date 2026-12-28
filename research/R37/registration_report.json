@@ -1,0 +1,10 @@
+{
+  "horizontal_context_crs": "EPSG:2067",
+  "horizontal_operation": "Inverse of UTM zone 20N + Naparima 1955 to WGS 84 (2) + axis order change (2D)",
+  "operation_accuracy_m": 1.0,
+  "registration": "single approximate map anchor, assumed grid north and drawing scale",
+  "vertical_conversion": "none",
+  "warning": "No surveyed tie or independent registration check. DEM is a coarse surface model.",
+  "road_unique_cells": 5,
+  "river_unique_cells": 4
+}

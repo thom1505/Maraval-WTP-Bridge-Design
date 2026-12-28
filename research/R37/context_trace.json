@@ -1,0 +1,61 @@
+{
+  "description": "Approximate access-road centreline traced from the context PDF, in GDAL rendered page pixels, top-left origin. Not surveyed.",
+  "render_size_px": [
+    2100,
+    1275
+  ],
+  "points_px": [
+    [
+      645,
+      860
+    ],
+    [
+      668,
+      770
+    ],
+    [
+      703,
+      693
+    ],
+    [
+      740,
+      635
+    ],
+    [
+      778,
+      590
+    ],
+    [
+      815,
+      557
+    ],
+    [
+      880,
+      547
+    ],
+    [
+      930,
+      540
+    ],
+    [
+      1000,
+      526
+    ],
+    [
+      1075,
+      508
+    ],
+    [
+      1150,
+      489
+    ],
+    [
+      1233,
+      475
+    ]
+  ],
+  "bridge_symbol_anchor_px": [
+    880,
+    547
+  ]
+}
