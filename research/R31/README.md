@@ -2,7 +2,7 @@
 
 The user identifies Layout2 as the drawing produced and verified by the surveying team. The verification scope, control coordinates and datum are not documented in the supplied PDF.
 
-The drawing overlay reproduces a crop of the supplied Layout2 plan and adds the approximate R30 reference axes. The location map is from the second supplied PDF. Neither is a new survey. R30's plotted points are projections of printed label centres, not measured ground points. The vertical datum, bed levels, bearing positions and hydraulic design levels remain unconfirmed.
+The drawing overlay reproduces a crop of the supplied Layout2 plan and adds the approximate R30 reference axes. The full original Layout2 PDF and a rendered sheet are included as Layout2_Survey_Drawing.pdf and survey_layout2_full.png. The location map is from the second supplied PDF. Neither is a new survey. R30's plotted points are projections of printed label centres, not measured ground points. The vertical datum, bed levels, bearing positions and hydraulic design levels remain unconfirmed.
 
 ## Design screening
 
@@ -12,7 +12,7 @@ The trial section and loads are unchanged from R10. The R10 factors, prestress, 
 
 ## Reproduce
 
-From `research/R31` run `python design_screen.py` and `python -m unittest test_design_screen.py`. The script requires the existing R22 archive. To recreate the figures, install pymupdf, pillow and matplotlib, then run `python build_figures.py --layout "path/to/Layout2.pdf" --context "path/to/context.pdf"` using the original supplied PDFs. These source PDFs are not included here. R30's reference axes and label tables are also required.
+From `research/R31` run `python design_screen.py` and `python -m unittest test_design_screen.py`. The script requires the existing R22 archive. To recreate the figures, install pymupdf, pillow and matplotlib, then run `python build_figures.py --layout "path/to/Layout2.pdf" --context "path/to/context.pdf"` using the original supplied PDFs. Layout2_Survey_Drawing.pdf is included here. The separate location-context PDF is not included. R30's reference axes and label tables are also required.
 
 ## Design work remaining
 
