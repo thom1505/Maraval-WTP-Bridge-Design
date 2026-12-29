@@ -535,6 +535,30 @@ python -B verify_all.py</code></pre>
 </ul></div>
 </div>
 </section>
+<!-- MARAVAL-R50-START -->
+<section id="r50-service-shear" style="max-width:1120px;margin:3rem auto;padding:clamp(1rem,3vw,2rem);line-height:1.6">
+<style>
+#r50-service-shear table{border-collapse:collapse;width:100%;background:white;color:#17304b}
+#r50-service-shear th,#r50-service-shear td{padding:.7rem;text-align:left;border-bottom:1px solid #cbd5df}
+#r50-service-shear figure{margin:1.4rem 0;padding:1rem;background:white;border:1px solid #cbd5df;border-radius:12px;color:#17304b}
+#r50-service-shear img{display:block;width:100%;height:auto}
+#r50-service-shear .note{border-left:4px solid #b75e28;padding:.7rem 1rem;background:#fff5e9;color:#553317}
+</style>
+<p style="letter-spacing:.12em;font-weight:700;color:#007e83">R50 · DECK SERVICE AND SHEAR</p>
+<h2>Trial slab stresses and shear demand</h2>
+<p>The transverse deck model now estimates cracked elastic steel stress under trial service loading and evaluates factored one-way shear at illustrative support cuts. The results depend on the assumed longitudinal distribution width.</p>
+<figure><img src="research/R50/service_stress.svg" alt="Trial bottom-face steel stresses versus bar spacing for two distribution widths"><figcaption>Trial 16 mm bars with 50 mm cover. The dashed line is a historical FHWA stress reference, subject to confirmation of the applicable criteria.</figcaption></figure>
+<div style="overflow-x:auto"><table><thead><tr><th>Trial width</th><th>Service moment + / −</th><th>Bottom / top stress*</th><th>Peak |shear| at face + d</th></tr></thead><tbody>
+<tr><td>1.0 m</td><td>28.52 / −17.15 kN·m/m</td><td>219 / 132 MPa</td><td>128.55 kN/m</td></tr>
+<tr><td>1.5 m</td><td>19.15 / −11.66 kN·m/m</td><td>147 / 90 MPa</td><td>86.00 kN/m</td></tr>
+<tr><td>2.0 m</td><td>14.47 / −8.91 kN·m/m</td><td>111 / 68 MPa</td><td>64.73 kN/m</td></tr>
+</tbody></table></div>
+<p>*Cracked elastic stresses at 200 mm trial spacing. Shear is the largest absolute demand among the sampled face-plus-depth cuts for each width.</p>
+<p class="note"><strong>Design remains open.</strong> Shear resistance, local punching, barrier collision and anchorage require verified geometry and governing criteria. The trial bar spacing is not a reinforcement specification.</p>
+<p><a href="research/R50/README.md">Method and assumptions</a> · <a href="research/R50/service_summary.csv">Service moments</a> · <a href="research/R50/crack_sensitivity.csv">Stress sensitivity</a> · <a href="research/R50/shear_demand.csv">Shear demands</a> · <a href="research/R50/barrier_inputs.csv">Barrier inputs</a> · <a href="research/R50/service_check.py">Stress code</a> · <a href="research/R50/shear_demand.py">Shear code</a> · <a href="research/R50/test_service_shear.py">Tests</a></p>
+</section>
+<!-- MARAVAL-R50-END -->
+
 <!-- MARAVAL-R49-START -->
 <section id="r49-deck" style="max-width:1120px;margin:3rem auto;padding:clamp(1rem,3vw,2rem);line-height:1.6">
 <style>
