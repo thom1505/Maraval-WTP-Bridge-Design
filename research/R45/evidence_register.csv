@@ -1,0 +1,11 @@
+Input,Available evidence,Status,Required confirmation
+Plan scale,Layout2 states 1:500 and metres,Printed scale only,Survey control and original CAD alignment
+Elevation datum,Layout2 datum field appears blank; user reports mean sea level,Unconfirmed,Named vertical datum benchmark and level tie
+Horizontal reference,Context map contains geospatial viewport metadata; Layout2 has a measurement viewport,Partial,CRS and survey control linking the sheets
+Spot levels,Printed labels digitised in R30,Position and feature uncertain,Point IDs coordinates levels codes and survey accuracy
+Channel bed,No verified bed cross section established from supplied sheets,Missing,Surveyed cross sections and thalweg with dates
+Bridge opening,Drawn bridge edges do not establish hydraulic opening,Missing,Abutment faces skew soffit and channel geometry
+Design discharge,No approved flood hydrograph or peak established,Missing,Hydrology study design and check events
+Downstream boundary,No verified stage or rating established,Missing,Downstream rating or stage hydrograph
+Bed material,No verified gradation or erodibility established,Missing,Grain size distribution and cohesive or rock assessment
+Foundations,No geotechnical investigation established,Missing,Boreholes foundation parameters and scour resistance

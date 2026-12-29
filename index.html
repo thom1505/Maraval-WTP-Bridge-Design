@@ -535,6 +535,32 @@ python -B verify_all.py</code></pre>
 </ul></div>
 </div>
 </section>
+<!-- MARAVAL-R45-START -->
+<section id="r45-hydraulic-evidence" style="max-width:1120px;margin:3rem auto;padding:clamp(1rem,3vw,2rem);line-height:1.6">
+<style>
+#r45-hydraulic-evidence table{border-collapse:collapse;width:100%;background:white;color:#17304b}
+#r45-hydraulic-evidence th,#r45-hydraulic-evidence td{padding:.7rem;text-align:left;border-bottom:1px solid #cbd5df}
+#r45-hydraulic-evidence .note{border-left:4px solid #b75e28;padding:.7rem 1rem;background:#fff5e9;color:#553317}
+#r45-hydraulic-evidence figure{margin:1.4rem 0;padding:1rem;background:white;border:1px solid #cbd5df;border-radius:12px;color:#17304b}
+#r45-hydraulic-evidence img{display:block;width:100%;height:auto}
+</style>
+<p style="letter-spacing:.12em;font-weight:700;color:#007e83">R45 · HYDRAULICS AND SCOUR</p>
+<h2>What the survey drawings support</h2>
+<p>Layout2 provides plan linework and printed level labels. The separate context map contains geospatial metadata. The detailed sheet's measurement viewport does not establish a coordinate system or vertical datum. The R30 label profiles remain approximate.</p>
+<div style="overflow-x:auto"><table><thead><tr><th>Evidence</th><th>Use and outstanding information</th></tr></thead><tbody>
+<tr><td>Plan and levels</td><td>Use for orientation and preliminary profiles. Obtain survey point IDs, codes, coordinates and accuracy.</td></tr>
+<tr><td>Datum</td><td>Mean sea level was reported. Confirm the named vertical datum, benchmark and coordinate reference system.</td></tr>
+<tr><td>River and crossing</td><td>Obtain surveyed bed cross sections, abutment faces, soffit and upstream and downstream levels.</td></tr>
+<tr><td>Flood and foundations</td><td>Obtain approved design and check flows, downstream boundary conditions, bed material and geotechnical information.</td></tr>
+</tbody></table></div>
+<h3>Illustrative contraction scour sensitivity</h3>
+<p>The calculation applies the FHWA HEC-18 clear-water equation only where a preliminary velocity comparison indicates a clear-water candidate. All scenario inputs are hypothetical.</p>
+<figure><img src="research/R45/hypothetical_scour.svg" alt="Hypothetical motion thresholds and clear-water contraction estimates"><figcaption>Assumed approach 20 m wide and 2 m deep, opening 12.5 m wide and 2 m deep. Curves stop where the clear-water screening condition is no longer met.</figcaption></figure>
+<p class="note"><strong>No site scour depth is established.</strong> The screen excludes live-bed and local scour, long-term bed change, pressure flow, debris and overtopping. It cannot determine foundation depth or approve the bridge opening.</p>
+<p><a href="research/R45/README.md">Method and limitations</a> · <a href="research/R45/evidence_register.csv">Evidence register</a> · <a href="research/R45/hypothetical_sensitivity.csv">Scenario results</a> · <a href="research/R45/scour_screen.py">Code</a> · <a href="research/R45/test_scour_screen.py">Tests</a></p>
+</section>
+<!-- MARAVAL-R45-END -->
+
 <!-- MARAVAL-R44-START -->
 <section id="r44-equilibrium" style="max-width:1120px;margin:3rem auto;padding:clamp(1rem,3vw,2rem);line-height:1.6">
 <style>
