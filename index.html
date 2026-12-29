@@ -535,6 +535,29 @@ python -B verify_all.py</code></pre>
 </ul></div>
 </div>
 </section>
+<!-- MARAVAL-R48-START -->
+<section id="r48-transverse" style="max-width:1120px;margin:3rem auto;padding:clamp(1rem,3vw,2rem);line-height:1.6">
+<style>
+#r48-transverse table{border-collapse:collapse;width:100%;background:white;color:#17304b}
+#r48-transverse th,#r48-transverse td{padding:.7rem;text-align:left;border-bottom:1px solid #cbd5df}
+#r48-transverse figure{margin:1.4rem 0;padding:1rem;background:white;border:1px solid #cbd5df;border-radius:12px;color:#17304b}
+#r48-transverse img{display:block;width:100%;height:auto}
+#r48-transverse .note{border-left:4px solid #b75e28;padding:.7rem 1rem;background:#fff5e9;color:#553317}
+</style>
+<p style="letter-spacing:.12em;font-weight:700;color:#007e83">R48 · TRANSVERSE LOAD PATH</p>
+<h2>How the trial deck distributes live load</h2>
+<p>A continuous transverse beam model checks the three-girder R32 arrangement. The model calculates rigid-support reactions as wheel and lane loads move across the trial deck. Separate placement maxima give a conditional bound within this model.</p>
+<figure><img src="research/R48/transverse_comparison.svg" alt="Historical 45 percent share compared with R48 edge and centre moment ratios"><figcaption>Trial midspan moment divided by historical R41 resistance. The 25 m edge comparison exceeds 1.0 under the stated assumptions.</figcaption></figure>
+<div style="overflow-x:auto"><table><thead><tr><th>Trial span</th><th>Edge live share bound</th><th>Centre live share bound</th><th>Edge ratio</th><th>Centre ratio</th></tr></thead><tbody>
+<tr><td>15 m</td><td>49.0%</td><td>36.9%</td><td>0.474</td><td>0.398</td></tr>
+<tr><td>20 m</td><td>48.4%</td><td>37.2%</td><td>0.765</td><td>0.657</td></tr>
+<tr><td>25 m</td><td>47.8%</td><td>37.5%</td><td>1.101</td><td>0.964</td></tr>
+</tbody></table></div>
+<p class="note"><strong>Design implication.</strong> The 25 m edge trial needs further analysis. The model assumes rigid girder supports, uniform deck stiffness and separate maxima for wheel and lane placement. It applies interior dead loads to edge girders. Actual distribution and edge resistance remain unverified.</p>
+<p><a href="research/R48/README.md">Method and assumptions</a> · <a href="research/R48/transverse_results.csv">Results</a> · <a href="research/R48/transverse_screen.py">Calculation code</a> · <a href="research/R48/test_transverse_screen.py">Tests</a></p>
+</section>
+<!-- MARAVAL-R48-END -->
+
 <!-- MARAVAL-R47-START -->
 <section id="r47-opening" style="max-width:1120px;margin:3rem auto;padding:clamp(1rem,3vw,2rem);line-height:1.6">
 <style>
