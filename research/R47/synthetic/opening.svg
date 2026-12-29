@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 380" role="img">
+<defs><clipPath id="aboveBed"><polygon points="80.00,252.00 380.00,300.00 680.00,252.00 680.00,252.00 680.00,324.00 80.00,324.00 80.00,252.00"/></clipPath>
+<clipPath id="belowSoffit"><polygon points="80.00,108.00 380.00,132.00 680.00,108.00 680.00,108.00 680.00,60.00 80.00,60.00 80.00,108.00"/></clipPath></defs>
+<rect width="760" height="380" fill="white"/>
+<g font-family="sans-serif" fill="#17304b">
+<text x="380" y="28" font-size="17" text-anchor="middle">Synthetic opening at a supplied water level</text>
+<g clip-path="url(#aboveBed)"><rect x="80" y="120.0" width="600" height="204.0" fill="#e7ad69" opacity=".7"/>
+<g clip-path="url(#belowSoffit)"><rect x="80" y="120.0" width="600" height="204.0" fill="#75c8d3"/></g></g>
+<polyline points="80.00,252.00 380.00,300.00 680.00,252.00" stroke="#a6522d" stroke-width="3" fill="none"/>
+<polyline points="80.00,108.00 380.00,132.00 680.00,108.00" stroke="#17304b" stroke-width="4" fill="none"/>
+<path d="M80 120.0 H680" stroke="#007e83" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="82" y="113.0" font-size="12">Supplied stage</text>
+<text x="82" y="91" font-size="12">Soffit</text>
+<text x="385" y="336" font-size="13" text-anchor="middle">Opening station (m)</text>
+<text x="20" y="205" font-size="13" transform="rotate(-90 20 205)" text-anchor="middle">Elevation (m)</text>
+<rect x="165" y="350" width="15" height="12" fill="#75c8d3"/><text x="187" y="361" font-size="12">Geometric open area</text>
+<rect x="400" y="350" width="15" height="12" fill="#e7ad69"/><text x="422" y="361" font-size="12">Area above soffit</text>
+</g></svg>

@@ -1,0 +1,8 @@
+{
+  "vertical_datum": "Synthetic local datum",
+  "source": "Constructed example, unrelated to Maraval",
+  "bed": [[0,1],[5,0],[10,1]],
+  "soffit": [[0,4],[5,3.5],[10,4]],
+  "stage_m": [3,3.75,4.5],
+  "road_crest_m": 5.2
+}

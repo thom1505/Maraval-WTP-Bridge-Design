@@ -535,6 +535,29 @@ python -B verify_all.py</code></pre>
 </ul></div>
 </div>
 </section>
+<!-- MARAVAL-R47-START -->
+<section id="r47-opening" style="max-width:1120px;margin:3rem auto;padding:clamp(1rem,3vw,2rem);line-height:1.6">
+<style>
+#r47-opening table{border-collapse:collapse;width:100%;background:white;color:#17304b}
+#r47-opening th,#r47-opening td{padding:.7rem;text-align:left;border-bottom:1px solid #cbd5df}
+#r47-opening figure{margin:1.4rem 0;padding:1rem;background:white;border:1px solid #cbd5df;border-radius:12px;color:#17304b}
+#r47-opening img{display:block;width:100%;height:auto}
+#r47-opening .note{border-left:4px solid #b75e28;padding:.7rem 1rem;background:#fff5e9;color:#553317}
+</style>
+<p style="letter-spacing:.12em;font-weight:700;color:#007e83">R47 · OPENING GEOMETRY</p>
+<h2>Bridge clearance at a supplied water level</h2>
+<p>The geometric check integrates the space between a surveyed bed line and soffit, using water levels supplied by a hydraulic study. It reports the minimum soffit margin and the width of potential contact.</p>
+<figure><img src="research/R47/synthetic/opening.svg" alt="Synthetic bridge opening with a sloped soffit and supplied water level"><figcaption>Constructed example at a 3.75 m water level. The coloured areas show the geometric opening and the uncapped area above the soffit.</figcaption></figure>
+<div style="overflow-x:auto"><table><thead><tr><th>Synthetic level</th><th>Minimum soffit margin</th><th>Geometric open area</th></tr></thead><tbody>
+<tr><td>3.00 m</td><td>+0.50 m</td><td>25.00 m²</td></tr>
+<tr><td>3.75 m</td><td>−0.25 m</td><td>31.875 m²</td></tr>
+<tr><td>4.50 m</td><td>−1.00 m</td><td>32.50 m²</td></tr>
+</tbody></table></div>
+<p class="note"><strong>Illustrative geometry only.</strong> These levels and dimensions are synthetic. Maraval requires surveyed bed and soffit lines and independently determined flood levels. The check cannot calculate pressure flow or bridge backwater.</p>
+<p><a href="research/R47/README.md">Method and input guide</a> · <a href="research/R47/opening_geometry.py">Calculation code</a> · <a href="research/R47/templates/opening.json">Input template</a> · <a href="research/R47/synthetic/results.csv">Example results</a> · <a href="research/R47/test_opening_geometry.py">Tests</a></p>
+</section>
+<!-- MARAVAL-R47-END -->
+
 <!-- MARAVAL-R46-START -->
 <section id="r46-profile" style="max-width:1120px;margin:3rem auto;padding:clamp(1rem,3vw,2rem);line-height:1.6">
 <style>

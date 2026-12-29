@@ -1,0 +1,4 @@
+stage_m,opening_width_m,min_soffit_m,min_soffit_minus_stage_m,uncapped_wetted_area_m2,geometric_open_area_m2,area_above_soffit_m2,contact_or_submerged_width_m,road_crest_minus_stage_m
+3.0,10.0,3.5,0.5,25.0,25.0,0.0,0.0,2.2
+3.75,10.0,3.5,-0.25,32.5,31.875,0.625,5.0,1.4500000000000002
+4.5,10.0,3.5,-1.0,40.0,32.5,7.5,10.0,0.7000000000000002
