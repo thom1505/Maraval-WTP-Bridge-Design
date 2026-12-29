@@ -535,6 +535,30 @@ python -B verify_all.py</code></pre>
 </ul></div>
 </div>
 </section>
+<!-- MARAVAL-R49-START -->
+<section id="r49-deck" style="max-width:1120px;margin:3rem auto;padding:clamp(1rem,3vw,2rem);line-height:1.6">
+<style>
+#r49-deck table{border-collapse:collapse;width:100%;background:white;color:#17304b}
+#r49-deck th,#r49-deck td{padding:.7rem;text-align:left;border-bottom:1px solid #cbd5df}
+#r49-deck figure{margin:1.4rem 0;padding:1rem;background:white;border:1px solid #cbd5df;border-radius:12px;color:#17304b}
+#r49-deck img{display:block;width:100%;height:auto}
+#r49-deck .note{border-left:4px solid #b75e28;padding:.7rem 1rem;background:#fff5e9;color:#553317}
+</style>
+<p style="letter-spacing:.12em;font-weight:700;color:#007e83">R49 · DECK SLAB</p>
+<h2>Transverse slab bending and steel sensitivity</h2>
+<p>The R32 trial deck is analysed as the R48 continuous transverse beam. A moving axle produces positive and negative bending envelopes. Trial longitudinal strip widths test the sensitivity of the calculated demand.</p>
+<figure><img src="research/R49/deck_bending.svg" alt="Trial factored transverse slab bending envelopes"><figcaption>Sampled envelope for a 1.5 m trial distribution width. Dashed vertical lines mark the three girder axes.</figcaption></figure>
+<div style="overflow-x:auto"><table><thead><tr><th>Trial width</th><th>Positive moment</th><th>Negative moment</th><th>Bottom steel*</th><th>Top steel*</th></tr></thead><tbody>
+<tr><td>1.0 m</td><td>49.72 kN·m/m</td><td>−29.73 kN·m/m</td><td>973 mm²/m</td><td>570 mm²/m</td></tr>
+<tr><td>1.5 m</td><td>33.33 kN·m/m</td><td>−20.11 kN·m/m</td><td>641 mm²/m</td><td>382 mm²/m</td></tr>
+<tr><td>2.0 m</td><td>25.14 kN·m/m</td><td>−15.30 kN·m/m</td><td>480 mm²/m</td><td>289 mm²/m</td></tr>
+</tbody></table></div>
+<p>*Flexure-only mathematical areas using trial material, cover and resistance assumptions.</p>
+<p class="note"><strong>Design remains open.</strong> Strip widths are unverified. The checks exclude minimum steel, cracking, shear, development, barrier collision and detailing. Review the actual design sections and governing criteria before specifying reinforcement.</p>
+<p><a href="research/R49/README.md">Method and assumptions</a> · <a href="research/R49/reference_sections.csv">Reference sections</a> · <a href="research/R49/steel_sensitivity.csv">Steel calculations</a> · <a href="research/R49/deck_bending.py">Bending code</a> · <a href="research/R49/steel_sensitivity.py">Steel code</a> · <a href="research/R49/test_deck_bending.py">Tests</a></p>
+</section>
+<!-- MARAVAL-R49-END -->
+
 <!-- MARAVAL-R48-START -->
 <section id="r48-transverse" style="max-width:1120px;margin:3rem auto;padding:clamp(1rem,3vw,2rem);line-height:1.6">
 <style>
