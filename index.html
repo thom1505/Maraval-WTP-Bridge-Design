@@ -535,6 +535,29 @@ python -B verify_all.py</code></pre>
 </ul></div>
 </div>
 </section>
+<!-- MARAVAL-R46-START -->
+<section id="r46-profile" style="max-width:1120px;margin:3rem auto;padding:clamp(1rem,3vw,2rem);line-height:1.6">
+<style>
+#r46-profile table{border-collapse:collapse;width:100%;background:white;color:#17304b}
+#r46-profile th,#r46-profile td{padding:.7rem;text-align:left;border-bottom:1px solid #cbd5df}
+#r46-profile .note{border-left:4px solid #b75e28;padding:.7rem 1rem;background:#fff5e9;color:#553317}
+#r46-profile figure{margin:1.4rem 0;padding:1rem;background:white;border:1px solid #cbd5df;border-radius:12px;color:#17304b}
+#r46-profile img{display:block;width:100%;height:auto}
+</style>
+<p style="letter-spacing:.12em;font-weight:700;color:#007e83">R46 · HYDRAULIC PROFILE PROTOTYPE</p>
+<h2>From surveyed sections to a water surface</h2>
+<p>A restricted steady-flow solver accepts surveyed cross sections, discharge, roughness and a downstream water level. It calculates a subcritical energy profile with Manning friction.</p>
+<figure><img src="research/R46/synthetic/profile.svg" alt="Synthetic uniform-flow water surface and minimum bed"><figcaption>Constructed uniform-flow test. The lines show synthetic water levels and minimum bed elevations. This is not a Maraval flood profile.</figcaption></figure>
+<div style="overflow-x:auto"><table><thead><tr><th>Required input</th><th>Maraval status</th></tr></thead><tbody>
+<tr><td>Cross sections and datum</td><td>Survey point data, bed sections and benchmark tie still require confirmation.</td></tr>
+<tr><td>Discharge and boundary</td><td>Design and check flows and downstream water levels remain unverified.</td></tr>
+<tr><td>Bridge geometry</td><td>Obtain surveyed soffit, abutments and opening for a bridge-capable model.</td></tr>
+</tbody></table></div>
+<p class="note"><strong>Prototype limitations.</strong> The solver excludes bridge losses, compound floodplains, unsteady flow and mixed regimes. It cannot establish bridge clearance, scour or flood extent.</p>
+<p><a href="research/R46/README.md">Method and input guide</a> · <a href="research/R46/profile_solver.py">Solver</a> · <a href="research/R46/templates/sections.csv">Section template</a> · <a href="research/R46/templates/scenario.json">Scenario template</a> · <a href="research/R46/test_profile_solver.py">Tests</a></p>
+</section>
+<!-- MARAVAL-R46-END -->
+
 <!-- MARAVAL-R45-START -->
 <section id="r45-hydraulic-evidence" style="max-width:1120px;margin:3rem auto;padding:clamp(1rem,3vw,2rem);line-height:1.6">
 <style>

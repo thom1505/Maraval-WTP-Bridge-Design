@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 380" role="img">
+<rect width="760" height="380" fill="#fff"/>
+<text x="380" y="28" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#17304b">Synthetic uniform-flow test — not Maraval</text>
+<path d="M80 310.00 H700" stroke="#d7e0e5"/><text x="70" y="314.00" text-anchor="end" font-size="11" font-family="sans-serif">-0.26</text>
+<path d="M80 262.00 H700" stroke="#d7e0e5"/><text x="70" y="266.00" text-anchor="end" font-size="11" font-family="sans-serif">0.28</text>
+<path d="M80 214.00 H700" stroke="#d7e0e5"/><text x="70" y="218.00" text-anchor="end" font-size="11" font-family="sans-serif">0.83</text>
+<path d="M80 166.00 H700" stroke="#d7e0e5"/><text x="70" y="170.00" text-anchor="end" font-size="11" font-family="sans-serif">1.37</text>
+<path d="M80 118.00 H700" stroke="#d7e0e5"/><text x="70" y="122.00" text-anchor="end" font-size="11" font-family="sans-serif">1.92</text>
+<path d="M80 70.00 H700" stroke="#d7e0e5"/><text x="70" y="74.00" text-anchor="end" font-size="11" font-family="sans-serif">2.46</text>
+<text x="80.00" y="328" text-anchor="middle" font-size="11" font-family="sans-serif">0</text>
+<text x="235.00" y="328" text-anchor="middle" font-size="11" font-family="sans-serif">50</text>
+<text x="390.00" y="328" text-anchor="middle" font-size="11" font-family="sans-serif">100</text>
+<text x="545.00" y="328" text-anchor="middle" font-size="11" font-family="sans-serif">150</text>
+<text x="700.00" y="328" text-anchor="middle" font-size="11" font-family="sans-serif">200</text>
+<polyline points="80.00,269.18 390.00,277.98 700.00,286.77" fill="none" stroke="#a6522d" stroke-width="3"/>
+<polyline points="80.00,93.23 390.00,102.02 700.00,110.82" fill="none" stroke="#007e83" stroke-width="3"/>
+<text x="390" y="350" text-anchor="middle" font-family="sans-serif" font-size="13">Downstream chainage (m)</text>
+<text x="18" y="190" transform="rotate(-90 18 190)" text-anchor="middle" font-family="sans-serif" font-size="13">Elevation (m)</text>
+<text x="110" y="58" fill="#007e83" font-family="sans-serif" font-size="12">Water surface</text>
+<text x="255" y="58" fill="#a6522d" font-family="sans-serif" font-size="12">Minimum bed</text>
+</svg>
