@@ -3,20 +3,40 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>R51 hydraulic modelling pilot | Maraval WTP Bridge</title>
+<title>R51 · Hydraulic model comparison | Maraval WTP Bridge</title>
+<meta name="description" content="Compare interpolation and Extra Trees on 432 simulated Maraval bridge cases, with 12 rainfall scenarios, model errors and downloadable data.">
 <style>
 *{box-sizing:border-box}body{margin:0;background:#f3f6f4;color:#173447;font:1rem/1.55 system-ui,-apple-system,"Segoe UI",sans-serif}header{background:#0c2838;color:white;padding:1.4rem 0 2.2rem}main,.wrap{width:min(990px,91%);margin:auto}a{color:#00695f;text-underline-offset:.18em;font-weight:650}header a{color:#bcead9}a:focus-visible,select:focus-visible{outline:3px solid #cb7b21;outline-offset:3px}h1,h2,p{margin:0}h1{font-size:clamp(2rem,5vw,3.45rem);line-height:1.05;letter-spacing:-.045em;margin:.55rem 0 1rem}h2{font-size:1.4rem;line-height:1.2;letter-spacing:-.025em;margin-bottom:.5rem}header p{max-width:75ch;color:#d6e7e7}.kicker{color:#93dfcc;font-size:.77rem;font-weight:750;letter-spacing:.13em;text-transform:uppercase;margin-top:2rem}main{padding:1.6rem 0 3rem}section{margin-bottom:1.5rem}.box{background:white;border:1px solid #d5e0dc;border-radius:16px;padding:clamp(1rem,3vw,1.7rem)}.filters[hidden]{display:none}.filters{display:flex;align-items:end;gap:1rem;flex-wrap:wrap;margin:1.15rem 0}label{font-weight:650;font-size:.88rem;flex:1 1 245px;min-width:0}select{display:block;width:100%;font:inherit;font-size:1rem;color:inherit;border-radius:7px;border:1px solid #9db4b3;background:white;padding:.62rem .4rem;margin-top:.3rem}.line{display:flex;justify-content:space-between;gap:.6rem;font-weight:700;margin:.85rem 0 .25rem;flex-wrap:wrap}.line output{font-variant-numeric:tabular-nums}.track{height:16px;border-radius:4px;background:#edf2f2;overflow:hidden}.bar{height:100%;background:#00776e}.blue{background:#315b89}.axis{display:flex;justify-content:space-between;color:#496271;font-size:.8rem;margin-top:.3rem}.muted{color:#496271;font-size:.92rem}.finding{background:#e3f3ec;border-left:4px solid #00776e;padding:.85rem 1rem;margin:1rem 0 .6rem}.note{padding:1rem 1.3rem;background:#fff4df;border-left:4px solid #b27b29;color:#60420f}.files{display:flex;flex-wrap:wrap;gap:.6rem 1.3rem}.cols{display:grid;grid-template-columns:1fr 1fr;gap:1.35rem;margin:0 0 1rem}.cols p{margin-top:.7rem}.cols section{margin:0}footer{border-top:1px solid #d5e0dc;padding-top:1rem}code{overflow-wrap:anywhere} @media(max-width:680px){.cols{grid-template-columns:1fr}.filters{gap:.5rem}.line{font-size:.92rem}}@media print{header{background:white;color:#173447}header p,header a,.kicker{color:#173447}.box{break-inside:avoid}.track{print-color-adjust:exact}.filters{display:none}}
+.metrics51{display:flex;flex-wrap:wrap;gap:.8rem 2.2rem;margin:1.5rem 0 0;border-top:1px solid #52808a;padding-top:1rem}
+.metrics51 div{display:flex;flex-direction:column-reverse}
+.metrics51 dt{color:#d5e6e9;font-size:.85rem}.metrics51 dd{font-size:1.6rem;font-weight:710;line-height:1.2;margin:0;color:#a3ead6}
+.compare-table{width:100%;table-layout:fixed;font-variant-numeric:tabular-nums;border-collapse:collapse;margin-top:1rem}
+.compare-table th,.compare-table td{text-align:right;border-bottom:1px solid #d9e5e1;padding:.65rem .7rem;vertical-align:middle}
+.compare-table th:first-child{text-align:left;width:21%}
+.compare-table thead th{background:#eaf1ee;font-size:.92rem;color:#344d5e}
+.compare-table .outside{background:#fff2db}
+.compare-table .first-model,.compare-table .second-model{display:block;font-size:.98rem;font-weight:700;line-height:1.5}
+.first-model{color:#006559}.second-model{color:#2d507c}
+.compare-table .second-model{font-weight:500}.key51{margin-top:.8rem;display:flex;gap:.5rem 1.3rem;flex-wrap:wrap;font-size:.91rem}.key51 span{display:inline-flex;gap:.45rem;align-items:center}.key51 span:before{content:"";width:.7rem;height:.7rem;background:currentColor;border-radius:2px}
+.key51 .edge:before{background:#fff2db;border:1px solid #b68941}
+.story51{margin-top:1rem;max-width:76ch}.story51 strong{color:#005c57}
+.links51{display:flex;flex-wrap:wrap;gap:.7rem 1.2rem;margin-top:1.2rem}
+.links51 a{font-size:.92rem;color:#a3ead6}
+@media(max-width:550px){.compare-table th,.compare-table td{padding:.5rem .15rem}.compare-table thead th,.compare-table .first-model,.compare-table .second-model,.compare-table th{font-size:.82rem}.metrics51{gap:1rem}.metrics51 dt{font-size:.78rem}.metrics51 dd{font-size:1.4rem}.key51{font-size:.82rem}.links51{gap:.45rem 1rem}}
+@media print{.metrics51 dd,.metrics51 dt,.links51 a{color:#14344f}.links51{display:none}.compare-table{break-inside:avoid}}
 </style>
 </head>
 <body>
 <header><div class="wrap">
 <a href="../../index.html#r51-pilot">← Maraval WTP Access Bridge</a>
 <p class="kicker">R51 · Hydraulic modelling pilot</p>
-<h1>How well did the models match R07?</h1>
-<p>Simple interpolation gave a smaller average error than Extra Trees. Both methods lost accuracy when the test flows exceeded the range they had seen in training.</p>
+<h1>Can a model reproduce the hydraulic calculation?</h1>
+<p>Linear interpolation matched the R07 energy calculation more closely in 10 of 12 simulated storms. For the two storms outside the training flow range, both methods gave the same mean absolute error to four decimal places.</p>
+<dl class="metrics51"><div><dt>Rainfall scenarios</dt><dd>12</dd></div><div><dt>Hydrographs</dt><dd>36</dd></div><div><dt>Test cases</dt><dd>432</dd></div></dl>
+<nav class="links51" aria-label="R51 results"><a href="#compare">Compare models</a><a href="#all-storms">All 12 storms</a><a href="#downloads">Downloads</a></nav>
 </div></header>
 <main>
-<section class="box" aria-labelledby="chart-heading">
+<section class="box" id="compare" aria-labelledby="chart-heading">
 <h2 id="chart-heading">Error in the specific-energy margin</h2>
 <p class="muted">Compare two estimates with the original R07 calculation. Smaller errors show closer agreement.</p>
 <div class="filters" id="filters" hidden>
@@ -32,17 +52,29 @@
 <div class="axis" aria-hidden="true"><span>0 m</span><span id="limit">0.05 m</span></div>
 <p class="finding" id="finding">Interpolation gave the smaller error across the 432 cases.</p>
 </div>
-<p class="muted">Both bars use the same scale. Its upper limit changes with the selection. The 36 above-range rows represent a single hypothetical storm of 250 mm in 60 minutes.</p>
+<p class="muted">Both bars use the same scale. Its upper limit changes with the selection. Each test held out a whole rainfall scenario. The flow ranges refer to the other 11 scenarios used for training in that test.</p>
+</section>
+<section class="box" id="all-storms" aria-labelledby="storm-title">
+<h2 id="storm-title">Which storms account for the largest errors?</h2>
+<p class="muted" id="mat-desc">Mean absolute error in metres for each storm depth and duration. Each cell covers 36 cases. Read interpolation on the first line and Extra Trees on the second.</p>
+<div class="key51"><span class="first-model"><strong>Interpolation</strong></span><span class="second-model">Extra Trees</span><span class="edge">Outside training range</span></div>
+<table class="compare-table" aria-labelledby="storm-title" aria-describedby="mat-desc"><thead><tr><th scope="col">Depth</th><th scope="col">60 min</th><th scope="col">120 min</th><th scope="col">360 min</th></tr></thead>
+<tbody><tr><th scope="row">100 mm</th><td><span class="first-model">0.0017</span><span class="second-model">0.0057</span></td><td><span class="first-model">0.0005</span><span class="second-model">0.0028</span></td><td class="outside"><span class="first-model">0.1322</span><span class="second-model">0.1322</span></td></tr>
+<tr><th scope="row">150 mm</th><td><span class="first-model">0.0007</span><span class="second-model">0.0041</span></td><td><span class="first-model">0.0006</span><span class="second-model">0.0036</span></td><td><span class="first-model">0.0066</span><span class="second-model">0.0178</span></td></tr>
+<tr><th scope="row">200 mm</th><td><span class="first-model">0.0104</span><span class="second-model">0.0248</span></td><td><span class="first-model">0.0024</span><span class="second-model">0.0082</span></td><td><span class="first-model">0.0018</span><span class="second-model">0.0054</span></td></tr>
+<tr><th scope="row">250 mm</th><td class="outside"><span class="first-model">0.2958</span><span class="second-model">0.2958</span></td><td><span class="first-model">0.0011</span><span class="second-model">0.0063</span></td><td><span class="first-model">0.0002</span><span class="second-model">0.0019</span></td></tr></tbody></table>
+<p class="story51">Two storms put all 72 of their cases outside the training range. The <strong>250 mm in 60 minutes</strong> storm exceeded the highest training flow. The 100 mm in 360 minutes storm fell below the lowest.</p>
+<p class="story51">Those 72 cases made up one sixth of all cases but accounted for <strong>94.3% of the total absolute error for interpolation</strong> and <strong>84.1% for Extra Trees</strong>. These percentages compare errors within this simulation set only.</p>
 </section>
 <div class="cols">
 <section><h2>What the test measured</h2><p>The R07 margin is the available approach energy minus the minimum specific energy at the trial opening. Both methods used simulated peak discharge, approach width and opening width.</p><p>Interpolation used the two nearest bracketing flows for each pair of widths. Outside the training range it kept the nearest endpoint value.</p></section>
 <section><h2>How the test worked</h2><p>Each of the 12 tests held out one combination of storm depth and duration. That kept three related hydrographs and their 36 width cases together. The remaining 396 rows formed the training set.</p><p>The benchmark used NumPy and scikit-learn. The script includes an optional PyCaret run. All displayed scores come from the completed benchmark.</p></section>
 </div>
 <section class="note"><strong>Engineering limits.</strong> These simulations cannot establish actual flood levels, freeboard or bridge safety. Retain the original R07 calculation for this screening exercise. Field validation requires independent observations.</section>
-<section><h2>Reproduce the comparison</h2><div class="files">
+<section id="downloads"><h2>Reproduce the comparison</h2><div class="files">
 <a href="results/scores.csv" download>Scores (CSV)</a><a href="results/predictions.csv" download>Predictions (CSV)</a><a href="maraval_pilot.py" download>Python script</a><a href="r05_summary.csv" download>R05 inputs</a><a href="energy_screen.csv" download>R07 cases</a><a href="README.md" download>Run instructions</a>
 </div></section>
-<footer><a href="../../index.html#r51-pilot">Return to the bridge study</a></footer>
+<footer class="files"><a href="../../index.html#r51-pilot">← Return to the bridge study</a><a href="../../index.html#study-guide">Study guide</a><a href="../../index.html#r38-moving-flood">Flood illustration</a></footer>
 </main>
 <script>
 const data={"all":{"n":432,"interpolation":[0.0378228,0.1125601,0.8225287],"extra_trees":[0.0423895,0.1133067,0.8225287]},"above":{"n":36,"interpolation":[0.2958091,0.3563321,0.8225287],"extra_trees":[0.2958091,0.3563321,0.8225287]},"below":{"n":36,"interpolation":[0.1321542,0.1575692,0.3297934],"extra_trees":[0.1321542,0.1575692,0.3297934]},"within":{"n":360,"interpolation":[0.0025911,0.0048668,0.0232496],"extra_trees":[0.0080711,0.0150347,0.0757324]},"100mm_120min":{"n":36,"interpolation":[0.0005145,0.0006399,0.0014929],"extra_trees":[0.0027749,0.0043288,0.018736]},"100mm_360min":{"n":36,"interpolation":[0.1321542,0.1575692,0.3297934],"extra_trees":[0.1321542,0.1575692,0.3297934]},"100mm_60min":{"n":36,"interpolation":[0.0017307,0.0025927,0.0075003],"extra_trees":[0.0057401,0.0086023,0.0268434]},"150mm_120min":{"n":36,"interpolation":[0.0005536,0.0006712,0.0015889],"extra_trees":[0.0035796,0.0049353,0.0144981]},"150mm_360min":{"n":36,"interpolation":[0.0065527,0.0078981,0.0153473],"extra_trees":[0.0178167,0.0270326,0.0721974]},"150mm_60min":{"n":36,"interpolation":[0.0007137,0.0010384,0.0030722],"extra_trees":[0.0041034,0.0060367,0.013686]},"200mm_120min":{"n":36,"interpolation":[0.0023622,0.0030409,0.0075785],"extra_trees":[0.0082286,0.011536,0.0298481]},"200mm_360min":{"n":36,"interpolation":[0.0018151,0.0021962,0.0047753],"extra_trees":[0.0054336,0.0075494,0.0175231]},"200mm_60min":{"n":36,"interpolation":[0.0103977,0.0122223,0.0232496],"extra_trees":[0.0247933,0.0330394,0.0757324]},"250mm_120min":{"n":36,"interpolation":[0.0010936,0.0015212,0.004154],"extra_trees":[0.0063381,0.0093978,0.0282487]},"250mm_360min":{"n":36,"interpolation":[0.0001768,0.0002176,0.0004893],"extra_trees":[0.0019024,0.0024767,0.0062735]},"250mm_60min":{"n":36,"interpolation":[0.2958091,0.3563321,0.8225287],"extra_trees":[0.2958091,0.3563321,0.8225287]}};

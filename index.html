@@ -15,8 +15,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Integrated preliminary hydrology, hydraulics and structural research for the Maraval Water Treatment Plant access bridge.">
-<title>Maraval WTP Access Bridge | Integrated Engineering Study</title>
+<meta name="description" content="Explore preliminary flood and bridge studies for the Maraval Water Treatment Plant in Trinidad. Compare hydraulic model errors across 12 simulated storms in R51.">
+<title>Maraval WTP Access Bridge | Flood and bridge research</title>
 <style>
 :root{--ink:#173447;--muted:#496271;--navy:#103346;--deep:#0c2838;--teal:#00776e;--mint:#dff1eb;--paper:#f3f6f4;--line:#d5e0dc;--white:#fff;--amber:#805313;--sand:#fff4df;--radius:18px}
 *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:92px}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}a{color:#006b65;text-underline-offset:.18em}a:hover{color:#034b49}a:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #da9c40;outline-offset:3px}
@@ -163,6 +163,43 @@ footer{background:var(--deep);color:#c6d9dc;padding:1.8rem 0}footer a{color:#bce
 @media(max-width:620px){.clearance-figs{grid-template-columns:minmax(0,1fr)}}
 
 </style>
+<style>
+/* Maraval research navigation and R51 overview */
+.hero-grid{padding-block:clamp(2.1rem,4vw,3.8rem)}
+.hero h1{font-size:clamp(2.45rem,4.6vw,4.3rem);letter-spacing:-.05em}
+.hero .btn{padding:.68rem 1rem}.hero .btn.ghost:hover{background:#ffffff16}
+.hero-art{background:#0a243359;border-color:#85bcb04a}
+#main{padding-top:1.7rem}
+#r51-pilot{display:grid;grid-template-columns:1.07fr 1fr;align-items:center;gap:clamp(1.4rem,4vw,3.4rem);padding:clamp(1.25rem,3vw,2rem);border-radius:var(--radius);background:#fff;border:1px solid var(--line);margin-bottom:2.7rem;scroll-margin-top:1rem}
+#r51-pilot h2{font-size:clamp(1.6rem,2.7vw,2.12rem)}
+#r51-pilot p{margin-bottom:.75rem}#r51-pilot p:last-child{margin-bottom:0}
+#r51-pilot .comparison{margin:0;background:var(--paper);padding:1.15rem;border-radius:12px}
+#r51-pilot .comparison figcaption{font-weight:700;margin:0 0 .65rem;color:var(--ink);font-size:.95rem}
+#r51-pilot .bar-title{display:flex;justify-content:space-between;gap:.6rem;align-items:baseline;font-size:.9rem;margin:.55rem 0 .25rem}
+#r51-pilot .bar-title strong{font-variant-numeric:tabular-nums;white-space:nowrap}
+#r51-pilot .track{height:10px;border-radius:3px;background:#dce6e3;overflow:hidden}
+#r51-pilot .track i{display:block;height:100%;background:#00776e}
+#r51-pilot .track .trees{background:#315b89}
+#r51-pilot .small{font-size:.85rem;color:#425b67;margin-top:.9rem}
+#r51-pilot a{font-weight:700}
+#study-guide{scroll-margin-top:1rem;margin:0 0 3.1rem}
+#study-guide h2{font-size:clamp(1.6rem,3vw,2.15rem);margin-bottom:1.15rem}
+.study-links{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.5rem}
+.study-links article{border-top:2px solid var(--teal);padding-top:.85rem}
+.study-links h3{font-size:1.12rem}
+.study-links a{display:flex;align-items:baseline;gap:.8rem;justify-content:space-between;font-weight:600;text-decoration:none;padding:.68rem 0;border-bottom:1px solid var(--line);line-height:1.35;font-size:.94rem}
+.study-links a:hover{text-decoration:underline}.study-links small{font-variant-numeric:tabular-nums;color:#526b74;white-space:nowrap}
+#code .r51-run{margin:1rem 0;overflow-wrap:anywhere}#code .r51-run pre{overflow:auto;background:#edf4f1;padding:.65rem .8rem}
+#progress .research-timeline{grid-template-columns:repeat(4,minmax(0,1fr))}
+#main :is(section,article)[id]{scroll-margin-top:1rem}
+.top .desktop-nav a{padding-inline:clamp(.32rem,.7vw,.65rem)}
+@media(min-width:851px) and (max-width:965px){.top .desktop-nav{gap:.05rem}.top .desktop-nav a{font-size:.82rem;padding-inline:.28rem}}
+@media(max-width:850px){#progress .research-timeline{grid-template-columns:repeat(2,minmax(0,1fr))}.hero-grid{grid-template-columns:1fr 40%;padding-block:2rem;gap:1.1rem}.hero .lead{font-size:1rem}.hero-art{padding:.6rem}.mobile-nav nav{max-height:70vh;overflow:auto}}
+@media(max-width:740px){#r51-pilot,.study-links,.hero-grid{grid-template-columns:minmax(0,1fr)}.hero-art{width:100%;max-width:480px;margin:auto}.hero-art svg{max-height:200px}.hero-grid{padding-block:1.75rem}#r51-pilot{gap:1rem;margin-bottom:2rem}.study-links{gap:1.4rem}.hero-art figcaption{text-align:left}.hero .actions{gap:.5rem}.hero .btn{font-size:.92rem}}
+@media(max-width:540px){#progress .research-timeline{grid-template-columns:1fr}.hero h1{font-size:clamp(2.05rem,9.6vw,2.85rem)}#r51-pilot .comparison{padding:.85rem}#main{padding-top:1rem}.top .brand{font-size:.93rem}}
+@media(max-width:365px){.top .brand svg{display:none}.hero .btn{width:100%}}
+@media print{#r51-pilot,.study-links{break-inside:avoid}.track{print-color-adjust:exact}}
+</style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -170,13 +207,13 @@ footer{background:var(--deep);color:#c6d9dc;padding:1.8rem 0}footer a{color:#bce
 <a class="brand" href="#top" aria-label="Maraval bridge study home">
 <svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="11" fill="#103346"/><path d="M5 20h30M8 20v6m24-6v6M8 16c7-8 17-8 24 0M6 30c5-4 9 4 14 0s9 4 14 0" fill="none" stroke="#9ce2d0" stroke-width="2.2" stroke-linecap="round"/></svg>
 Maraval WTP Bridge</a>
-<nav class="desktop-nav" aria-label="Page sections"><a href="#evidence">Evidence</a><a href="#maps">Maps</a><a href="#basis">Design basis</a><a href="#results">Results</a><a href="#progress">Progress</a><a href="#next">Next steps</a><a href="#code">Code</a></nav><details class="mobile-nav"><summary>Sections</summary><nav aria-label="Mobile page sections"><a href="#evidence">Evidence</a><a href="#maps">Maps</a><a href="#basis">Design basis</a><a href="#results">Results</a><a href="#progress">Progress</a><a href="#next">Next steps</a><a href="#code">Code</a></nav></details>
+<nav class="desktop-nav" aria-label="Page sections"><a href="#r51-pilot">R51</a><a href="#study-guide">Study guide</a><a href="#maps">Maps</a><a href="#basis">Design basis</a><a href="#results">Structure</a><a href="#progress">Progress</a><a href="#next">Next steps</a><a href="#code">Code</a></nav><details class="mobile-nav"><summary>Sections</summary><nav aria-label="Mobile page sections"><a href="#r51-pilot">R51</a><a href="#study-guide">Study guide</a><a href="#maps">Maps</a><a href="#basis">Design basis</a><a href="#results">Structure</a><a href="#progress">Progress</a><a href="#next">Next steps</a><a href="#code">Code</a></nav></details>
 </div></header>
 <section class="hero" id="top"><div class="wrap hero-grid">
-<div><p class="eyebrow">Trinidad and Tobago · Preliminary engineering study</p>
+<div><p class="eyebrow">Trinidad and Tobago · Preliminary study</p>
 <h1>Maraval WTP Access Bridge</h1>
-<p class="lead">An integrated research record for reliable access to the water treatment plant, from catchment evidence and flood modelling to trial bridge performance.</p>
-<div class="actions"><a class="btn" href="#r51-pilot">R51 modelling pilot</a><a class="btn ghost" href="#evidence">Explore the evidence</a><a class="btn ghost" href="#results">View R22 results</a></div>
+<p class="lead">How can the bridge maintain access to the Maraval Water Treatment Plant during high flows? Explore the catchment, trial bridge designs and the evidence still needed to assess the crossing.</p>
+<div class="actions"><a class="btn" href="research/R51/index.html">Explore R51 results →</a><a class="btn ghost" href="#study-guide">Study guide</a></div>
 </div>
 <figure class="hero-art">
 <svg viewBox="0 0 500 270" role="img" aria-label="Conceptual illustration of a bridge crossing a river, not a surveyed design">
@@ -195,10 +232,53 @@ Maraval WTP Bridge</a>
 <path d="M104 151v-14m78 5v-14m80 5v-14m80 4v-14m80 4v-14" stroke="#d4e5df" stroke-width="2"/>
 <path d="M104 137 422 102" stroke="#d4e5df" stroke-width="2"/>
 </svg>
-<figcaption>Concept illustration · not a surveyed bridge drawing</figcaption>
+<figcaption>Concept illustration · Dimensions and levels remain preliminary</figcaption>
 </figure>
 </div></section>
 <main id="main" class="wrap">
+<!-- MARAVAL-R51-START -->
+<section id="r51-pilot" aria-labelledby="r51-heading">
+<div>
+<p class="eyebrow">Latest study · R51</p>
+<h2 id="r51-heading">Where the models lose accuracy</h2>
+<p>Across 432 simulated cases, linear interpolation reproduced the R07 energy calculation more closely than Extra Trees. Both methods struggled when the test flows exceeded the training range.</p>
+<p><a href="research/R51/index.html">Compare 12 rainfall scenarios →</a></p>
+<p class="small">This test measures agreement with a simplified equation. It cannot establish flood levels, bridge clearance or safety.</p>
+</div>
+<figure class="comparison">
+<figcaption>Mean absolute error in the specific-energy margin</figcaption>
+<div class="bar-title"><span>Linear interpolation</span><strong>0.0378 m</strong></div>
+<div class="track" aria-hidden="true"><i style="width:75.6457%"></i></div>
+<div class="bar-title"><span>Extra Trees</span><strong>0.0424 m</strong></div>
+<div class="track" aria-hidden="true"><i class="trees" style="width:84.779%"></i></div>
+<p class="small">Both bars run from 0 to 0.05 m. Smaller errors mean closer agreement. For the 36 cases above the training range, both methods averaged <strong>0.2958 m</strong> of absolute error.</p>
+</figure>
+</section>
+<!-- MARAVAL-R51-END -->
+<section id="study-guide" aria-labelledby="guide-title">
+<p class="eyebrow">Study guide</p>
+<h2 id="guide-title">Explore the crossing</h2>
+<div class="study-links">
+<article><h3>Catchment and flooding</h3>
+<a href="#maps">Catchment maps <small>GIS atlas</small></a>
+<a href="#evidence">Rainfall and runoff <small>Hydrology</small></a>
+<a href="#r38-moving-flood">Illustrative flood animation <small>R38</small></a>
+<a href="research/R51/index.html">Model comparison <small>R51</small></a>
+</article>
+<article><h3>Survey and hydraulics</h3>
+<a href="#r37-georeferenced">Crossing profiles <small>R37</small></a>
+<a href="#r45-hydraulic-evidence">Survey evidence <small>R45</small></a>
+<a href="#r46-profile">Water surface prototype <small>R46</small></a>
+<a href="#r47-opening">Opening and clearance <small>R47</small></a>
+</article>
+<article><h3>Bridge and deck</h3>
+<a href="#r32-concept">Bridge arrangement <small>R32</small></a>
+<a href="#r48-transverse">Load distribution <small>R48</small></a>
+<a href="#r49-deck">Slab bending <small>R49</small></a>
+<a href="#r50-service-shear">Service stress and shear <small>R50</small></a>
+</article>
+</div>
+</section>
 <section class="chapter" id="evidence">
 <div class="section-title"><span class="num">01</span><div><p class="eyebrow">From terrain to flow</p><h2>Catchment and flood evidence</h2><p class="sub">The analysis starts upstream. Terrain, rainfall and runoff studies provide a preliminary range of flows for hydraulic investigation.</p></div></div>
 <section id="maps" class="map-collection" aria-label="Maraval GIS atlas"><div class="map-grid">
@@ -514,7 +594,8 @@ Maraval WTP Bridge</a>
 <a class="source" href="https://github.com/thom1505/Maraval-WTP-Bridge-Design/blob/main/research/R29/README.md">Method and limitations ↗</a><a class="source" href="https://github.com/thom1505/Maraval-WTP-Bridge-Design/blob/main/research/R29/resistance_benchmark.py">Analysis code ↗</a><a class="source" href="https://github.com/thom1505/Maraval-WTP-Bridge-Design/blob/main/research/R29/test_resistance_benchmark.py">Tests ↗</a><a class="source" href="https://github.com/thom1505/Maraval-WTP-Bridge-Design/blob/main/research/R29/draw_resistance.py">Chart code ↗</a>
 </section>
 
-<section class="chapter" id="progress"><div class="section-title"><span class="num">04</span><div><p class="eyebrow">Traceable development</p><h2>Research progression</h2><p class="sub">Follow the trial studies from catchment assumptions to interface force balance and resistance benchmarks.</p></div></div><ol class="research-timeline"><li><span class="label">R04–R07</span><h3>Hydrology and hydraulics</h3><p>Trial geometry, hypothetical hydrographs and exploratory channel and contraction screens.</p><a class="source" href="https://github.com/thom1505/Maraval-WTP-Bridge-Design/blob/main/revisions/R07/README.md">View technical record ↗</a></li><li><span class="label">R08–R15</span><h3>Loads and service response</h3><p>Whole-bridge loads, stresses, shear, deflection, losses and concrete properties.</p><a class="source" href="https://github.com/thom1505/Maraval-WTP-Bridge-Design/blob/main/revisions/R15/README.md">View technical record ↗</a></li><li><span class="label">R16–R18</span><h3>Verification and alternatives</h3><p>Tension screens, one-dimensional numerical checks and depth and prestress alternatives.</p><a class="source" href="https://github.com/thom1505/Maraval-WTP-Bridge-Design/blob/main/research/R22/README.md">View technical record ↗</a></li><li><span class="label">R19–R20</span><h3>Distribution and profiles</h3><p>Transverse grillage and a prestress profile sweep for trial spans.</p><a class="source" href="https://github.com/thom1505/Maraval-WTP-Bridge-Design/blob/main/research/R22/revisions/R19/grillage.py">View technical record ↗</a></li><li><span class="label">R21–R23</span><h3>Resistance and clearance</h3><p>Resistance, strain compatibility, strand packing and sectional profile clearance.</p><a class="source" href="https://github.com/thom1505/Maraval-WTP-Bridge-Design/blob/main/research/R22/revisions/R22/compatibility.py">View technical record ↗</a></li></ol></section>
+<section class="chapter" id="progress"><div class="section-title"><span class="num">04</span><div><p class="eyebrow">Traceable development</p><h2>Research progression</h2><p class="sub">Follow the work from early runoff estimates to deck calculations and the R51 modelling pilot. Each link opens the supporting study.</p></div></div><ol class="research-timeline"><li><span class="label">R04–R07</span><h3>Hydrology and hydraulics</h3><p>Trial geometry, hypothetical hydrographs and exploratory channel and contraction screens.</p><a class="source" href="https://github.com/thom1505/Maraval-WTP-Bridge-Design/blob/main/revisions/R07/README.md">View technical record ↗</a></li><li><span class="label">R08–R15</span><h3>Loads and service response</h3><p>Whole-bridge loads, stresses, shear, deflection, losses and concrete properties.</p><a class="source" href="https://github.com/thom1505/Maraval-WTP-Bridge-Design/blob/main/revisions/R15/README.md">View technical record ↗</a></li><li><span class="label">R16–R18</span><h3>Verification and alternatives</h3><p>Tension screens, one-dimensional numerical checks and depth and prestress alternatives.</p><a class="source" href="https://github.com/thom1505/Maraval-WTP-Bridge-Design/blob/main/research/R22/README.md">View technical record ↗</a></li><li><span class="label">R19–R20</span><h3>Distribution and profiles</h3><p>Transverse grillage and a prestress profile sweep for trial spans.</p><a class="source" href="https://github.com/thom1505/Maraval-WTP-Bridge-Design/blob/main/research/R22/revisions/R19/grillage.py">View technical record ↗</a></li><li><span class="label">R21–R23</span><h3>Resistance and clearance</h3><p>Resistance, strain compatibility, strand packing and sectional profile clearance.</p><a class="source" href="https://github.com/thom1505/Maraval-WTP-Bridge-Design/blob/main/research/R22/revisions/R22/compatibility.py">View technical record ↗</a></li>
+<li><span class="label">R24–R29</span><h3>Prestress and shear</h3><p>Trial strand layouts, transfer lengths and interface shear checks.</p><a class="source" href="#resistance-benchmark">Shear benchmark →</a></li><li><span class="label">R30–R34</span><h3>Bridge geometry</h3><p>Concept drawings, opening geometry and trial deck elevations.</p><a class="source" href="#r32-concept">General arrangement →</a></li><li><span class="label">R35–R40</span><h3>Terrain and flooding</h3><p>Approach gradients, mapped profiles and illustrative flood extents.</p><a class="source" href="#r38-moving-flood">Flood illustration →</a></li><li><span class="label">R41–R44</span><h3>Bridge load effects</h3><p>Moving loads, prestress sensitivity and an equilibrium check.</p><a class="source" href="#r44-equilibrium">Equilibrium check →</a></li><li><span class="label">R45–R47</span><h3>Channel and opening</h3><p>Survey evidence, a prototype water profile and clearance at a supplied water level.</p><a class="source" href="#r47-opening">Clearance check →</a></li><li><span class="label">R48–R50</span><h3>Deck response</h3><p>Vehicle load distribution, slab bending and trial shear demand.</p><a class="source" href="#r50-service-shear">Deck calculations →</a></li><li><span class="label">R51</span><h3>Machine learning</h3><p>Comparison of Extra Trees and interpolation against the R07 equation.</p><a class="source" href="#r51-pilot">Model comparison →</a></li></ol></section>
 <section class="chapter" id="next">
 <div class="section-title"><span class="num">05</span><div><p class="eyebrow">From research to verification</p><h2>What remains before design use</h2><p class="sub">The study is preliminary. No span, flood level, strand layout, foundation or construction design has been approved.</p></div></div>
 <div class="grid">
@@ -525,6 +606,10 @@ Maraval WTP Bridge</a>
 </section>
 <section class="chapter" id="code">
 <div class="section-title"><span class="num">06</span><div><p class="eyebrow">Traceable research</p><h2>Code and technical record</h2><p class="sub">Use the revision files to reproduce the trial studies. The full technical record retains the detailed methods, figures and historical results.</p></div></div>
+<div class="panel r51-run"><h3>Reproduce the R51 benchmark</h3>
+<p>From the <code>research/R51</code> folder, run the Python script with NumPy, pandas and scikit-learn. The optional PyCaret run is separate. The published results cover interpolation and scikit-learn Extra Trees.</p>
+<pre><code>python maraval_pilot.py</code></pre>
+<a class="source" href="research/R51/README.md" download>Instructions</a><a class="source" href="research/R51/maraval_pilot.py" download>Python script</a><a class="source" href="research/R51/results/scores.csv" download>Scores (CSV)</a><a class="source" href="research/R51/results/predictions.csv" download>Predictions (CSV)</a></div>
 <div class="two">
 <div class="panel"><h3>Reproduce R22</h3><p>Install the package requirements and run the verification script from the R22 folder.</p>
 <pre style="background:#eaf1ed;border-radius:10px;padding:.8rem;overflow:auto;margin:.5rem 0"><code>python -m pip install -r requirements.txt
@@ -535,22 +620,6 @@ python -B verify_all.py</code></pre>
 </ul></div>
 </div>
 </section>
-<!-- MARAVAL-R51-START -->
-<section class="chapter" id="r51-pilot" aria-labelledby="r51-heading">
-<div class="section-title"><span class="num">51</span><div>
-<p class="eyebrow">R51 · Machine learning pilot</p>
-<h2 id="r51-heading">Can a model reproduce the hydraulic calculation?</h2>
-<p class="sub">We compared interpolation and Extra Trees on 432 simulated cases from R07. Each test held out one of 12 rainfall scenarios, including every associated hydrograph and width combination.</p>
-</div></div>
-<div class="two">
-<article class="panel"><span class="label">Linear interpolation</span><span class="metric">0.0378 m</span><p>Mean absolute error in the specific-energy margin across all cases. Interpolation used neighbouring flows at the same two widths.</p></article>
-<article class="panel"><span class="label">Extra Trees · scikit-learn</span><span class="metric">0.0424 m</span><p>Mean absolute error across the same cases. For flows above the training range, both methods averaged 0.2958 m of absolute error.</p></article>
-</div>
-<p class="notice"><strong>Keep the hydraulic calculation.</strong> Interpolation gave smaller average errors. This pilot measures agreement with a simplified equation. It cannot establish actual flood levels, freeboard or bridge safety.</p>
-<p style="margin-top:1.1rem"><a class="btn" href="research/R51/index.html">Explore the R51 results →</a> &nbsp; <a class="source" href="research/R51/results/scores.csv">Scores (CSV)</a><a class="source" href="research/R51/maraval_pilot.py">Python and optional PyCaret code</a></p>
-</section>
-<!-- MARAVAL-R51-END -->
-
 <!-- MARAVAL-R50-START -->
 <section id="r50-service-shear" style="max-width:1120px;margin:3rem auto;padding:clamp(1rem,3vw,2rem);line-height:1.6">
 <style>
