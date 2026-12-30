@@ -1,0 +1,1 @@
+event_id,location_id,timestamp_with_offset,discharge_m3s,water_level_m,vertical_datum,benchmark_id,stage_uncertainty_m,quality,calibration_or_validation,source

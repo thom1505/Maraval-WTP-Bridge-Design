@@ -1,0 +1,13 @@
+item,location_or_task,information_needed,why_it_matters,source_or_file,review_status
+Control,Entire reach,Horizontal coordinate system and named vertical datum and benchmark ID with independent check and accuracy,Keep road and river and structure elevations comparable,,Open
+XS1,Downstream fully expanded flow,Bed and both banks and connected overbanks with offsets and reach lengths,Define downstream transition,,Open
+XS2,Near downstream embankment outside abrupt expansion,Section geometry and ineffective areas with evidence,Represent the downstream bridge face and transition,,Open
+XS3,Near upstream embankment outside abrupt contraction,Section geometry and ineffective areas with evidence,Represent upstream approach to opening,,Open
+XS4,Upstream fully effective flow,Approach channel and both overbanks with offsets and reach lengths,Define the upstream transition,,Open
+Reach,Upstream and downstream extensions,Additional cross sections and boundary data with extent justified by sensitivity testing,Check influence of model limits,,Open
+Bridge,Existing and proposed layouts,Opening stations and profiles for soffit and road crest and abutments and piers if present plus skew and alignment,Separate geometric clear width from structural bearing span,,Open
+Resistance,Channel and floodplain,Photographed bed and bank materials and land cover with seasonal roughness ranges,Constrain conveyance and energy losses,,Open
+Flow,Hydrology,Reviewed design events and hydrographs including their source and units,Replace uncalibrated peaks for site evaluation,,Open
+Boundary,Downstream control,Stage record or rating curve tied to the survey datum with times and uncertainty,Represent backwater,,Open
+Validation,Independent local events,Paired discharges and stages or surveyed high-water marks with location time and quality,Separate calibration from validation,,Open
+Comparison,Existing versus proposed,Matched boundary conditions and event definitions plus computed water levels and controls,Compare afflux and clearance after the data checks,,Open
