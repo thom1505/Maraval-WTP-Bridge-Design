@@ -1,0 +1,24 @@
+{
+  "source_sha256": "d3767db031118a6eeb62e3af5592a657f852f6ec52e4590a4ddbf6c6a7073820",
+  "context_sha256": "31a5c00d77185c761ea3c46743c369702ae2626602de7c797f667cb9318132be",
+  "transform": "Inverse of UTM zone 20N + Naparima 1955 to WGS 84 (2) + axis order change (2D)",
+  "grid": "relative to mapped axis intersection, metres",
+  "height": "Copernicus GLO-30 EGM2008 surface in metres",
+  "gap_stations_m": [
+    2.51,
+    17.221
+  ],
+  "gap_length_m": 14.711,
+  "difference_from_R37_anchor_m": 2.405,
+  "crossing": {
+    "profile": "river",
+    "station_m": 0.0,
+    "east_local_m": 0.0,
+    "north_local_m": 0.0,
+    "cell": "17-17",
+    "surface_EGM2008_m": 51.215,
+    "local_min_m": 51.001,
+    "local_max_m": 69.734,
+    "on_join": 0
+  }
+}
