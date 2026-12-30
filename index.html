@@ -176,7 +176,7 @@ Maraval WTP Bridge</a>
 <div><p class="eyebrow">Trinidad and Tobago · Preliminary engineering study</p>
 <h1>Maraval WTP Access Bridge</h1>
 <p class="lead">An integrated research record for reliable access to the water treatment plant, from catchment evidence and flood modelling to trial bridge performance.</p>
-<div class="actions"><a class="btn" href="#evidence">Explore the evidence</a><a class="btn ghost" href="#results">View R22 results</a></div>
+<div class="actions"><a class="btn" href="#r51-pilot">R51 modelling pilot</a><a class="btn ghost" href="#evidence">Explore the evidence</a><a class="btn ghost" href="#results">View R22 results</a></div>
 </div>
 <figure class="hero-art">
 <svg viewBox="0 0 500 270" role="img" aria-label="Conceptual illustration of a bridge crossing a river, not a surveyed design">
@@ -535,6 +535,22 @@ python -B verify_all.py</code></pre>
 </ul></div>
 </div>
 </section>
+<!-- MARAVAL-R51-START -->
+<section class="chapter" id="r51-pilot" aria-labelledby="r51-heading">
+<div class="section-title"><span class="num">51</span><div>
+<p class="eyebrow">R51 · Machine learning pilot</p>
+<h2 id="r51-heading">Can a model reproduce the hydraulic calculation?</h2>
+<p class="sub">We compared interpolation and Extra Trees on 432 simulated cases from R07. Each test held out one of 12 rainfall scenarios, including every associated hydrograph and width combination.</p>
+</div></div>
+<div class="two">
+<article class="panel"><span class="label">Linear interpolation</span><span class="metric">0.0378 m</span><p>Mean absolute error in the specific-energy margin across all cases. Interpolation used neighbouring flows at the same two widths.</p></article>
+<article class="panel"><span class="label">Extra Trees · scikit-learn</span><span class="metric">0.0424 m</span><p>Mean absolute error across the same cases. For flows above the training range, both methods averaged 0.2958 m of absolute error.</p></article>
+</div>
+<p class="notice"><strong>Keep the hydraulic calculation.</strong> Interpolation gave smaller average errors. This pilot measures agreement with a simplified equation. It cannot establish actual flood levels, freeboard or bridge safety.</p>
+<p style="margin-top:1.1rem"><a class="btn" href="research/R51/index.html">Explore the R51 results →</a> &nbsp; <a class="source" href="research/R51/results/scores.csv">Scores (CSV)</a><a class="source" href="research/R51/maraval_pilot.py">Python and optional PyCaret code</a></p>
+</section>
+<!-- MARAVAL-R51-END -->
+
 <!-- MARAVAL-R50-START -->
 <section id="r50-service-shear" style="max-width:1120px;margin:3rem auto;padding:clamp(1rem,3vw,2rem);line-height:1.6">
 <style>
