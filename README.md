@@ -8,9 +8,17 @@ modelling, hydraulic screening and structural load assessment. The aim is to
 identify the evidence needed to select and verify a crossing that can support
 reliable plant access during flooding.
 
-**Current checkpoint** — [R15 concrete-strength screening and code register](revisions/R15/README.md).
-The latest work is conceptual. No final span, flood level, girder design,
-foundation or construction approval has been established.
+**Current checkpoint** — [R54 satellite profiles](research/R54/README.md) · [Four-page atlas](research/R54/Maraval_R54_Satellite_Profiles.pdf) · [Interactive profiles](https://thom1505.github.io/Maraval-WTP-Bridge-Design/#r54-profiles)
+
+Follow the 600 m river corridor and 235.7 m access road, then compare five
+240 m transects. The central 20 m of the crossing transect spans only two
+Copernicus GLO-30 cells. Resolve bed, road and bridge elevations by survey
+before assessing clearance. All geometry remains preliminary.
+
+[Read the R53 paper](research/R53/Manuscript_R53.md) or
+[reproduce the PyCaret study](research/R53/README.md). The numerical
+experiments use simulated flows and hypothetical sections. The satellite
+profiles supply map context only.
 
 ## Progress to date
 
