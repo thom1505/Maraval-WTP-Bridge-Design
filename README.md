@@ -550,3 +550,26 @@ scenarios and 2,160 conditional energy-balance scenarios.
 All results remain conditional on hypothetical geometry
 and are not approved engineering design values.
 
+
+<!-- MARAVAL-R58-STATUS -->
+
+## R58 - Longitudinal Hydraulic Profiles and Afflux
+
+R58 introduces standard-step water surface profiles and
+192 paired comparisons of unrestricted and restricted
+hypothetical river geometry.
+
+- [Technical report](research/R58/README.md)
+- [Web report](research/R58/index.html)
+- [Scenario summary](research/R58/scenario_summary.csv)
+- [Longitudinal profiles](research/R58/longitudinal_profiles.csv)
+- [Python model](research/R58/standard_step.py)
+
+![Water surface profiles](research/R58/R58_01_Water_Surface.png)
+
+![Conditional afflux](research/R58/R58_02_Afflux.png)
+
+Research-stage calculations only. Survey geometry,
+field calibration and independent hydraulic comparison
+remain necessary.
+

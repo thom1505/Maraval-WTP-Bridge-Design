@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Maraval Bridge | R58 Hydraulic Profiles</title>
+<style>
+body{margin:0;background:#f1f5f9;color:#183247;
+font:16px system-ui,sans-serif;line-height:1.6}
+main{max-width:1100px;margin:auto;padding:25px}
+header{background:#12334c;color:white;padding:35px;
+border-radius:12px}
+section{background:white;padding:25px;margin:20px 0;
+border-radius:12px}
+img{max-width:100%;height:auto}
+figure{margin:25px 0}
+table{width:100%;border-collapse:collapse}
+td,th{padding:12px;border-bottom:1px solid #ddd}
+a{color:#17618b}
+.metrics{display:flex;gap:20px;flex-wrap:wrap}
+.metric{flex:1;padding:20px;background:#eaf1f6}
+.metric strong{display:block;font-size:32px}
+</style>
+</head>
+<body><main>
+<header>
+<p>MARAVAL WTP BRIDGE | RESEARCH PROGRAMME</p>
+<h1>R58 - Longitudinal Hydraulic Profiles</h1>
+<p>Standard-step energy balance and conditional bridge afflux.</p>
+</header>
+<section class="metrics">
+<div class="metric"><strong>192</strong>Paired scenarios</div>
+<div class="metric"><strong>80</strong>Solved profiles</div>
+<div class="metric"><strong>112</strong>Unresolved</div>
+</section>
+<section>
+<h2>Trial 20 m bridge opening</h2>
+<p>Reference discharge: 108.694 m3/s.</p>
+<table>
+<tr><th>Width loss</th><th>Afflux (m)</th>
+<th>Depth (m)</th><th>Velocity (m/s)</th></tr>
+<tr><td>0%</td><td>0.483</td><td>1.569</td><td>3.464</td></tr><tr><td>10%</td><td>Unresolved</td><td>Unresolved</td><td>Unresolved</td></tr><tr><td>25%</td><td>Unresolved</td><td>Unresolved</td><td>Unresolved</td></tr><tr><td>40%</td><td>Unresolved</td><td>Unresolved</td><td>Unresolved</td></tr>
+</table>
+</section>
+<section>
+<h2>Hydraulic research figures</h2>
+<figure><img src="R58_01_Water_Surface.png" alt="R58_01_Water_Surface"><figcaption>R58 01 Water Surface | <a href="R58_01_Water_Surface.pdf">PDF</a> | <a href="R58_01_Water_Surface.svg">SVG</a></figcaption></figure><figure><img src="R58_02_Afflux.png" alt="R58_02_Afflux"><figcaption>R58 02 Afflux | <a href="R58_02_Afflux.pdf">PDF</a> | <a href="R58_02_Afflux.svg">SVG</a></figcaption></figure><figure><img src="R58_03_Energy_Grade.png" alt="R58_03_Energy_Grade"><figcaption>R58 03 Energy Grade | <a href="R58_03_Energy_Grade.pdf">PDF</a> | <a href="R58_03_Energy_Grade.svg">SVG</a></figcaption></figure><figure><img src="R58_04_Velocity.png" alt="R58_04_Velocity"><figcaption>R58 04 Velocity | <a href="R58_04_Velocity.pdf">PDF</a> | <a href="R58_04_Velocity.svg">SVG</a></figcaption></figure><figure><img src="R58_05_Backwater.png" alt="R58_05_Backwater"><figcaption>R58 05 Backwater | <a href="R58_05_Backwater.pdf">PDF</a> | <a href="R58_05_Backwater.svg">SVG</a></figcaption></figure>
+</section>
+<section>
+<h2>Research data</h2>
+<p><a href="scenario_summary.csv">Scenario summary</a></p>
+<p><a href="longitudinal_profiles.csv">Longitudinal profiles</a></p>
+<p><a href="standard_step.py">Reproducible Python code</a></p>
+</section>
+<section>
+<h2>Engineering limitations</h2>
+<p>Hypothetical geometry and relative elevations only.
+Not a calibrated HEC-RAS model or an approved bridge design.
+Unresolved cases are not predictions of actual failure.</p>
+</section>
+</main></body></html>
