@@ -1,4 +1,4 @@
-﻿import csv
+import csv
 import math
 from pathlib import Path
 from itertools import product
@@ -730,3 +730,75 @@ for r in reference:
         "afflux =",fmt(r["maximum_upstream_afflux_m"]),
         "m"
     )
+
+
+# R58 METHODOLOGY PRESERVATION
+
+import re as _documentation_re
+
+_method_file = OUT / "METHODOLOGY.md"
+
+if _method_file.exists():
+
+    _method = _method_file.read_text(
+        encoding="utf-8-sig"
+    ).strip()
+
+    _report = OUT / "README.md"
+
+    _text = _report.read_text(
+        encoding="utf-8-sig"
+    )
+
+    _pattern = (
+        r"(?ms)^## (?:Numerical methodology|"
+        r"Hydraulic Modelling Methodology)\s*\n"
+        r".*?(?=^## Reproducibility)"
+    )
+
+    _updated, _count = _documentation_re.subn(
+        _pattern,
+        lambda m: _method + "\n\n",
+        _text,
+        count=1
+    )
+
+    if _count != 1:
+        raise RuntimeError(
+            "Methodology preservation failed"
+        )
+
+    _report.write_text(
+        _updated, encoding="utf-8"
+    )
+
+    _web = OUT / "index.html"
+
+    if _web.exists():
+
+        _page = _web.read_text(
+            encoding="utf-8-sig"
+        )
+
+        if "R58-METHODOLOGY-LINK" not in _page:
+
+            _link = (
+                '<section id="methodology">'
+                '<!-- R58-METHODOLOGY-LINK -->'
+                '<h2>Hydraulic Modelling Methodology</h2>'
+                '<p>Read the detailed hydraulic formulation, '
+                'numerical methods, boundary conditions '
+                'and engineering limitations.</p>'
+                '<p><a href="methodology.html">'
+                'Read full methodology</a></p>'
+                '</section>'
+            )
+
+            _page = _page.replace(
+                "</main>", _link + "</main>", 1
+            )
+
+            _web.write_text(
+                _page, encoding="utf-8"
+            )
+
