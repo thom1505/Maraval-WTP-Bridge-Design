@@ -619,3 +619,24 @@ unresolved subcritical hydraulic scenarios.
 Solver resolution does not establish physical bridge safety.
 Independent hydraulic validation remains outstanding.
 
+
+<!-- MARAVAL-R58C-STATUS -->
+
+## R58C - Independent HEC-RAS Benchmark Preparation
+
+Ten synthetic hydraulic benchmark scenarios have been
+prepared for independent model comparison.
+
+- [Technical protocol](research/R58C/README.md)
+- [Web report](research/R58C/index.html)
+- [Benchmark cases](research/R58C/benchmark_cases.csv)
+- [Cross-section geometry](research/R58C/cross_section_metadata.csv)
+- [Station elevations](research/R58C/station_elevation_points.csv)
+- [Steady-flow conditions](research/R58C/steady_flow_conditions.csv)
+- [Python reference profiles](research/R58C/python_reference_profiles.csv)
+- [Comparison program](research/R58C/compare_hecras.py)
+
+![Benchmark profiles](research/R58C/R58C_01_Reference_Profiles.png)
+
+HEC-RAS execution and independent comparison remain pending.
+

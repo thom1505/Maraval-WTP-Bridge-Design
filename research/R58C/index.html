@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport"
+content="width=device-width,initial-scale=1">
+<title>Maraval Bridge | R58C Benchmark</title>
+<style>
+body{background:#f1f5f9;color:#183247;
+font:16px system-ui,sans-serif;line-height:1.65}
+main{max-width:1100px;margin:auto;padding:25px}
+header{background:#12334c;color:white;padding:35px;
+border-radius:12px}
+section{background:white;padding:25px;margin:20px 0;
+border-radius:12px;overflow:auto}
+img{max-width:100%;height:auto}
+table{width:100%;border-collapse:collapse}
+td,th{padding:10px;border-bottom:1px solid #ddd}
+a{color:#17618b}
+</style>
+</head>
+<body><main>
+<header>
+<p>MARAVAL WTP BRIDGE | RESEARCH PROGRAMME</p>
+<h1>R58C - Independent Hydraulic Benchmark</h1>
+<p>HEC-RAS model preparation and comparison protocol.</p>
+</header>
+<section>
+<h2>Verification status</h2>
+<p>Python reference results generated.</p>
+<p>HEC-RAS simulations have not been executed.</p>
+<p>Independent model agreement is not established.</p>
+</section>
+<section>
+<h2>Benchmark scenarios</h2>
+<table>
+<tr><th>Case</th><th>Discharge</th><th>Opening</th>
+<th>Width loss</th><th>Python status</th>
+<th>HEC-RAS status</th></tr>
+<tr><td>B01</td><td>108.694</td><td>30</td><td>0%</td><td>solved</td><td>Not run</td></tr><tr><td>B02</td><td>108.694</td><td>20</td><td>0%</td><td>solved</td><td>Not run</td></tr><tr><td>B03</td><td>108.694</td><td>15</td><td>0%</td><td>unresolved_at_310.00m</td><td>Not run</td></tr><tr><td>B04</td><td>108.694</td><td>25</td><td>0%</td><td>solved</td><td>Not run</td></tr><tr><td>B05</td><td>108.694</td><td>20</td><td>25%</td><td>unresolved_at_310.00m</td><td>Not run</td></tr><tr><td>B06</td><td>146.911</td><td>20</td><td>40%</td><td>unresolved_at_310.00m</td><td>Not run</td></tr><tr><td>B07</td><td>75.366</td><td>20</td><td>0%</td><td>solved</td><td>Not run</td></tr><tr><td>B08</td><td>108.694</td><td>20</td><td>0%</td><td>unresolved_at_310.00m</td><td>Not run</td></tr><tr><td>B09</td><td>108.694</td><td>20</td><td>0%</td><td>solved</td><td>Not run</td></tr><tr><td>B10</td><td>108.694</td><td>20</td><td>0%</td><td>solved</td><td>Not run</td></tr>
+</table>
+</section>
+<section>
+<h2>Reference profiles</h2>
+<img src="R58C_01_Reference_Profiles.png"
+alt="Python reference profiles">
+<img src="R58C_02_Benchmark_Geometry.png"
+alt="Synthetic benchmark geometry">
+</section>
+<section>
+<h2>Model preparation and data</h2>
+<p><a href="README.md">Technical protocol</a></p>
+<p><a href="cross_section_metadata.csv">
+Cross-section metadata</a></p>
+<p><a href="station_elevation_points.csv">
+Station-elevation coordinates</a></p>
+<p><a href="steady_flow_conditions.csv">
+Flow conditions</a></p>
+<p><a href="python_reference_profiles.csv">
+Python reference profiles</a></p>
+<p><a href="hecras_results_template.csv">
+HEC-RAS results template</a></p>
+<p><a href="compare_hecras.py">
+Independent comparison program</a></p>
+</section>
+</main></body></html>

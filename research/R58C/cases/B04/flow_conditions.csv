@@ -1,0 +1,2 @@
+case_id,discharge_m3s,downstream_boundary_type,downstream_water_surface_relative_m,downstream_normal_depth_m,bed_slope,flow_regime
+B04,108.694,known_water_surface,1.7286326453921501,1.7286326453921501,0.003,subcritical_initial_test
