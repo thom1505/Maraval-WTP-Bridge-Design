@@ -511,3 +511,22 @@ material model. The conditional results do not establish a design resistance.
 [Code and assumptions](research/R22/README.md) |
 [Flexure sensitivity](research/R22/revisions/R22/flexure_sensitivity.csv) |
 [Shear sensitivity](research/R22/revisions/R22/shear_sensitivity.csv)
+<!-- MARAVAL-R56-STATUS -->
+
+## R56 - Bridge Opening and Hydraulic Energy Sensitivity
+
+R56 evaluates 80 deterministic hydraulic scenarios covering
+five exploratory discharges, four bridge openings and four
+assumed effective width loss conditions.
+
+- [R56 technical report](research/R56/README.md)
+- [Complete simulation dataset](research/R56/critical_energy_sensitivity.csv)
+- [Reproducible Python code](research/R56/hydraulic_sensitivity.py)
+
+![R56 opening sensitivity](research/R56/R56_01_Opening_Sensitivity.png)
+
+![R56 energy threshold](research/R56/R56_02_Energy_Threshold.png)
+
+These are idealised analytical results, not approved design
+flood levels or verified bridge capacity.
+
