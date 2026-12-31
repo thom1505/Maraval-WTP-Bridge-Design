@@ -597,3 +597,25 @@ verification of the standard-step hydraulic model.
 Research-stage results. Independent hydraulic
 validation remains outstanding.
 
+
+<!-- MARAVAL-R58B-STATUS -->
+
+## R58B - Hydraulic Control and Solver Diagnostics
+
+R58B reproduces the R58A experiment and investigates
+unresolved subcritical hydraulic scenarios.
+
+- [Technical report](research/R58B/README.md)
+- [Web report](research/R58B/index.html)
+- [Hydraulic diagnostics](research/R58B/hydraulic_diagnostics.csv)
+- [Diagnostic summary](research/R58B/diagnostic_summary.csv)
+- [PyCaret candidate dataset](research/R58B/pycaret_candidate_dataset.csv)
+- [Python source](research/R58B/diagnostics.py)
+
+![Hydraulic diagnostics](research/R58B/R58B_01_Diagnostics.png)
+
+![Numerical resolution map](research/R58B/R58B_04_Resolution_Map.png)
+
+Solver resolution does not establish physical bridge safety.
+Independent hydraulic validation remains outstanding.
+
