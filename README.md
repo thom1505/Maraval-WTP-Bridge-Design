@@ -8,7 +8,17 @@ modelling, hydraulic screening and structural load assessment. The aim is to
 identify the evidence needed to select and verify a crossing that can support
 reliable plant access during flooding.
 
-**Current checkpoint** — [R54 satellite profiles](research/R54/README.md) · [Four-page atlas](research/R54/Maraval_R54_Satellite_Profiles.pdf) · [Interactive profiles](https://thom1505.github.io/Maraval-WTP-Bridge-Design/#r54-profiles)
+**Current checkpoint** — [R55 drawing and satellite comparison](research/R55/README.md) · [Interactive comparison](https://thom1505.github.io/Maraval-WTP-Bridge-Design/#r55-reconciliation)
+
+The original PDF contains 25 printed levels. Four overlapping or obscured
+readings are now legible and await point identification. The 21 earlier
+label positions sample seven satellite cells under the R37 placement.
+A single height adjustment leaves a worst discrepancy of at least 9.43 m
+across those pairs. No correction has been applied. The [survey records
+request](research/R55/field_request.md) identifies Field Book 148 and the
+benchmark records needed to proceed.
+
+[R54 satellite profiles](research/R54/README.md) · [Four-page atlas](research/R54/Maraval_R54_Satellite_Profiles.pdf) · [Interactive profiles](https://thom1505.github.io/Maraval-WTP-Bridge-Design/#r54-profiles)
 
 Follow the 600 m river corridor and 235.7 m access road, then compare five
 240 m transects. The central 20 m of the crossing transect spans only two
