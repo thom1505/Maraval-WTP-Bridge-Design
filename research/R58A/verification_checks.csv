@@ -1,0 +1,9 @@
+test,spacing_m,maximum_error_m,status
+uniform_flow,2.5,9.041214665828079e-09,PASS
+unrestricted_equivalence,2.5,0.0,PASS
+uniform_flow,5,1.244540914768777e-08,PASS
+unrestricted_equivalence,5,0.0,PASS
+uniform_flow,10,1.4147506499639917e-08,PASS
+unrestricted_equivalence,10,0.0,PASS
+uniform_flow,20,1.5424079347070574e-08,PASS
+unrestricted_equivalence,20,0.0,PASS

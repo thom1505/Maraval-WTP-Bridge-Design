@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport"
+content="width=device-width,initial-scale=1">
+<title>Maraval WTP Bridge | R58A Verification</title>
+<style>
+body{margin:0;background:#f1f5f9;color:#183247;
+font:16px system-ui,sans-serif;line-height:1.65}
+main{max-width:1100px;margin:auto;padding:25px}
+header{background:#12334c;color:white;padding:35px;
+border-radius:12px}
+section{background:white;padding:25px;margin:20px 0;
+border-radius:12px}
+img{max-width:100%;height:auto}
+figure{margin:25px 0}
+table{width:100%;border-collapse:collapse}
+td,th{padding:12px;border-bottom:1px solid #ddd}
+a{color:#17618b}
+.metrics{display:flex;gap:20px;flex-wrap:wrap}
+.metric{flex:1;background:#edf3f7;padding:20px}
+.metric strong{display:block;font-size:32px}
+</style>
+</head>
+<body><main>
+<header>
+<p>MARAVAL WTP BRIDGE | RESEARCH PROGRAMME</p>
+<h1>R58A - Numerical Verification and Uncertainty</h1>
+<p>Mesh sensitivity, analytical verification and hydraulic
+parameter uncertainty.</p>
+</header>
+<section class="metrics">
+<div class="metric"><strong>64</strong>
+Mesh comparisons</div>
+<div class="metric"><strong>28</strong>
+Sensitivity tests</div>
+<div class="metric"><strong>144</strong>
+Combined cases</div>
+</section>
+<section>
+<h2>Reference 20 m opening</h2>
+<p>Conditional results for Q = 108.694 m3/s.</p>
+<table>
+<tr><th>Spacing (m)</th><th>Afflux (m)</th>
+<th>Difference from finest mesh (m)</th><th>Status</th></tr>
+<tr><td>2.5</td><td>0.4897</td><td>0.0000</td><td>solved</td></tr><tr><td>5</td><td>0.4981</td><td>0.0084</td><td>solved</td></tr><tr><td>10</td><td>0.5151</td><td>0.0253</td><td>solved</td></tr><tr><td>20</td><td>0.5151</td><td>0.0253</td><td>solved</td></tr>
+</table>
+</section>
+<section>
+<h2>Publication figures</h2>
+<figure><img src="R58A_01_Mesh_Convergence.png" alt="R58A_01_Mesh_Convergence"><figcaption>R58A 01 Mesh Convergence | <a href="R58A_01_Mesh_Convergence.pdf">PDF</a> | <a href="R58A_01_Mesh_Convergence.svg">SVG</a></figcaption></figure><figure><img src="R58A_02_Uncertainty_Envelope.png" alt="R58A_02_Uncertainty_Envelope"><figcaption>R58A 02 Uncertainty Envelope | <a href="R58A_02_Uncertainty_Envelope.pdf">PDF</a> | <a href="R58A_02_Uncertainty_Envelope.svg">SVG</a></figcaption></figure><figure><img src="R58A_Sensitivity_q.png" alt="R58A_Sensitivity_q"><figcaption>R58A Sensitivity q | <a href="R58A_Sensitivity_q.pdf">PDF</a> | <a href="R58A_Sensitivity_q.svg">SVG</a></figcaption></figure><figure><img src="R58A_Sensitivity_opening.png" alt="R58A_Sensitivity_opening"><figcaption>R58A Sensitivity opening | <a href="R58A_Sensitivity_opening.pdf">PDF</a> | <a href="R58A_Sensitivity_opening.svg">SVG</a></figcaption></figure><figure><img src="R58A_Sensitivity_blockage.png" alt="R58A_Sensitivity_blockage"><figcaption>R58A Sensitivity blockage | <a href="R58A_Sensitivity_blockage.pdf">PDF</a> | <a href="R58A_Sensitivity_blockage.svg">SVG</a></figcaption></figure><figure><img src="R58A_Sensitivity_n.png" alt="R58A_Sensitivity_n"><figcaption>R58A Sensitivity n | <a href="R58A_Sensitivity_n.pdf">PDF</a> | <a href="R58A_Sensitivity_n.svg">SVG</a></figcaption></figure><figure><img src="R58A_Sensitivity_boundary.png" alt="R58A_Sensitivity_boundary"><figcaption>R58A Sensitivity boundary | <a href="R58A_Sensitivity_boundary.pdf">PDF</a> | <a href="R58A_Sensitivity_boundary.svg">SVG</a></figcaption></figure><figure><img src="R58A_Sensitivity_kc.png" alt="R58A_Sensitivity_kc"><figcaption>R58A Sensitivity kc | <a href="R58A_Sensitivity_kc.pdf">PDF</a> | <a href="R58A_Sensitivity_kc.svg">SVG</a></figcaption></figure><figure><img src="R58A_Sensitivity_ke.png" alt="R58A_Sensitivity_ke"><figcaption>R58A Sensitivity ke | <a href="R58A_Sensitivity_ke.pdf">PDF</a> | <a href="R58A_Sensitivity_ke.svg">SVG</a></figcaption></figure>
+</section>
+<section>
+<h2>Research datasets</h2>
+<p><a href="verification_checks.csv">Verification checks</a></p>
+<p><a href="mesh_convergence.csv">Mesh sensitivity</a></p>
+<p><a href="parameter_sensitivity.csv">Parameter sensitivity</a></p>
+<p><a href="combined_uncertainty.csv">Combined uncertainty</a></p>
+<p><a href="verification.py">Python source code</a></p>
+</section>
+<section>
+<h2>Engineering limitations</h2>
+<p>Hypothetical geometry and boundary conditions.
+The uncertainty envelope is not a confidence interval.
+Numerical checks do not constitute physical validation.
+Independent HEC-RAS comparison remains outstanding.</p>
+</section>
+</main></body></html>

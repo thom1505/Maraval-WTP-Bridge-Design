@@ -1,0 +1,5 @@
+discharge_m3s,nominal_opening_m,width_loss_pct,effective_width_m,manning_n,status,maximum_upstream_afflux_m,afflux_10m_upstream_m,bridge_depth_m,maximum_velocity_ms,conditional_depth_plus_1m_freeboard_m
+108.694,20,0,20,0.035,solved,0.48341543175506985,0.48341543175506985,1.5686907735275755,3.4644813953860267,2.5686907735275755
+108.694,20,10.0,18.0,0.035,unresolved_at_station_300,,,,,
+108.694,20,25.0,15.0,0.035,unresolved_at_station_300,,,,,
+108.694,20,40.0,12.0,0.035,unresolved_at_station_300,,,,,

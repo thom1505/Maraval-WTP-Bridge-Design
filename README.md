@@ -573,3 +573,27 @@ Research-stage calculations only. Survey geometry,
 field calibration and independent hydraulic comparison
 remain necessary.
 
+
+<!-- MARAVAL-R58A-STATUS -->
+
+## R58A - Numerical Verification and Uncertainty
+
+R58A investigates computational mesh sensitivity,
+hydraulic parameter uncertainty and analytical
+verification of the standard-step hydraulic model.
+
+- [Technical report](research/R58A/README.md)
+- [Web report](research/R58A/index.html)
+- [Verification checks](research/R58A/verification_checks.csv)
+- [Mesh sensitivity](research/R58A/mesh_convergence.csv)
+- [Parameter sensitivity](research/R58A/parameter_sensitivity.csv)
+- [Combined uncertainty](research/R58A/combined_uncertainty.csv)
+- [Python source](research/R58A/verification.py)
+
+![Mesh sensitivity](research/R58A/R58A_01_Mesh_Convergence.png)
+
+![Uncertainty envelope](research/R58A/R58A_02_Uncertainty_Envelope.png)
+
+Research-stage results. Independent hydraulic
+validation remains outstanding.
+
