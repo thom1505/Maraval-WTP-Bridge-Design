@@ -1,0 +1,12 @@
+parameter,required_evidence,status
+Cross sections,Surveyed station-elevation coordinates,verification_required
+River stations,Verified chainage and flow direction,verification_required
+Vertical datum,Benchmark and mean sea level reconciliation,verification_required
+Bank stations,Surveyed channel and floodplain limits,verification_required
+Reach lengths,"Left, channel and right flow path lengths",verification_required
+Bridge deck,Verified low chord and deck elevations,verification_required
+Abutments,Actual geometry and alignment,verification_required
+Roughness,Field-based channel and floodplain estimates,verification_required
+Boundary conditions,Observed stage or defensible rating data,verification_required
+Calibration,Observed water levels and flood evidence,verification_required
+Scour,Bed material and geotechnical investigation,verification_required

@@ -530,3 +530,23 @@ assumed effective width loss conditions.
 These are idealised analytical results, not approved design
 flood levels or verified bridge capacity.
 
+
+<!-- MARAVAL-R57-STATUS -->
+
+## R57 - Hydraulic Geometry and Energy Balance
+
+R57 extends the hydraulic research to 720 normal-depth
+scenarios and 2,160 conditional energy-balance scenarios.
+
+- [Technical report](research/R57/README.md)
+- [Interactive-browser report](research/R57/index.html)
+- [Normal-depth dataset](research/R57/normal_depth_scenarios.csv)
+- [Energy-balance dataset](research/R57/energy_balance_scenarios.csv)
+- [HEC-RAS data requirements](research/R57/hecras_data_requirements.csv)
+- [Reproducible Python code](research/R57/hydraulic_geometry.py)
+
+![R57 specific energy](research/R57/R57_02_Specific_Energy.png)
+
+All results remain conditional on hypothetical geometry
+and are not approved engineering design values.
+

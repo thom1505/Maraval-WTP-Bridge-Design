@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Maraval WTP Bridge | R57</title>
+<style>
+body{font:16px system-ui,sans-serif;background:#f4f7fa;
+color:#172b3d;margin:0;line-height:1.65}
+main{max-width:1100px;margin:auto;padding:32px}
+header{background:#12334c;color:white;padding:35px;
+border-radius:12px}
+section{background:white;padding:24px;margin:20px 0;
+border-radius:10px}
+.metrics{display:flex;gap:20px;flex-wrap:wrap}
+.metric{flex:1;min-width:150px;padding:20px;background:#edf3f7}
+.metric strong{display:block;font-size:32px}
+table{border-collapse:collapse;width:100%}
+td,th{padding:12px;border-bottom:1px solid #ddd;text-align:right}
+img{max-width:100%;height:auto}
+figure{margin:24px 0}
+a{color:#17618b}
+.warning{border-left:5px solid #b8860b}
+</style>
+</head>
+<body><main>
+<header>
+<p>MARAVAL WTP BRIDGE | RESEARCH PROGRAMME</p>
+<h1>R57 - Hydraulic Geometry and Energy Balance</h1>
+<p>Numerical open-channel hydraulics and conditional contraction sensitivity.</p>
+</header>
+<section class="metrics">
+<div class="metric"><strong>720</strong>Normal-depth cases</div>
+<div class="metric"><strong>2160</strong>Energy-balance cases</div>
+<div class="metric"><strong>2160</strong>Conditional solutions</div>
+</section>
+<section>
+<h2>Reference sensitivity case</h2>
+<p>Q = 108.694 m3/s, n = 0.035, slope = 0.003,
+side slope = 1H:1V.</p>
+<table>
+<tr><th>Width (m)</th><th>Normal depth (m)</th>
+<th>Critical depth (m)</th><th>Velocity (m/s)</th>
+<th>Froude</th></tr>
+<tr><td>15</td><td>2.509</td><td>1.683</td><td>2.474</td><td>0.533</td></tr><tr><td>20</td><td>2.119</td><td>1.410</td><td>2.319</td><td>0.532</td></tr><tr><td>25</td><td>1.855</td><td>1.224</td><td>2.182</td><td>0.529</td></tr><tr><td>30</td><td>1.662</td><td>1.089</td><td>2.066</td><td>0.525</td></tr>
+</table>
+</section>
+<section>
+<h2>Research figures</h2>
+<figure><img src="R57_01_Roughness.png" alt="R57_01_Roughness"><figcaption>R57 01 Roughness | <a href="R57_01_Roughness.pdf">PDF</a> | <a href="R57_01_Roughness.svg">SVG</a></figcaption></figure><figure><img src="R57_02_Specific_Energy.png" alt="R57_02_Specific_Energy"><figcaption>R57 02 Specific Energy | <a href="R57_02_Specific_Energy.pdf">PDF</a> | <a href="R57_02_Specific_Energy.svg">SVG</a></figcaption></figure><figure><img src="R57_03_Contraction.png" alt="R57_03_Contraction"><figcaption>R57 03 Contraction | <a href="R57_03_Contraction.pdf">PDF</a> | <a href="R57_03_Contraction.svg">SVG</a></figcaption></figure><figure><img src="R57_04_Flow_Regime.png" alt="R57_04_Flow_Regime"><figcaption>R57 04 Flow Regime | <a href="R57_04_Flow_Regime.pdf">PDF</a> | <a href="R57_04_Flow_Regime.svg">SVG</a></figcaption></figure>
+</section>
+<section>
+<h2>Open research data</h2>
+<p><a href="normal_depth_scenarios.csv">Normal-depth CSV</a></p>
+<p><a href="energy_balance_scenarios.csv">Energy-balance CSV</a></p>
+<p><a href="hecras_data_requirements.csv">HEC-RAS data requirements</a></p>
+<p><a href="hydraulic_geometry.py">Python source code</a></p>
+</section>
+<section class="warning">
+<h2>Engineering limitations</h2>
+<p>All geometries are hypothetical. Results do not establish
+actual flood elevations, bridge afflux, safe freeboard,
+structural adequacy or approved design capacity.</p>
+<p>Surveyed geometry and hydraulic validation are required.</p>
+</section>
+</main></body></html>
