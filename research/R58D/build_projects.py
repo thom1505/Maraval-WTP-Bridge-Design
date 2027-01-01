@@ -71,7 +71,8 @@ def build(case, out, metadata, points, flows):
             f"Type RM Length L Ch R = 1 ,{s},{lengths[0]:g},{lengths[1]:g},{lengths[2]:g}",
             f"#Sta/Elev= {len(xyz)}", fixed(vals),
             "#Mann= 3 , 0 , 0",
-            fixed([0, n, 0, b/2, n, 0, b, n, 0]),
+            fixed([0, n, 0, number(r["left_bank_station_m"]), n, 0,
+                   number(r["right_bank_station_m"]), n, 0]),
             f"Bank Sta={number(r['left_bank_station_m']):g},{number(r['right_bank_station_m']):g}",
             f"Exp/Cntr={number(r['expansion_coefficient']):g},{number(r['contraction_coefficient']):g}"
         ])

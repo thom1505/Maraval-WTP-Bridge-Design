@@ -35,3 +35,9 @@ The input geometry is hypothetical. Equivalent input tables do not guarantee ide
 
 - USACE HEC-RAS documentation https://www.hec.usace.army.mil/software/hec-ras/
 - HEC-RAS file-format examples https://github.com/gpt-cmdr/ras-commander/tree/main/docs/reference
+
+## R58E checked Windows launcher
+
+Run `research/R58D/run_checked_windows.ps1` from a current clone in Windows PowerShell. It generates fresh B01 and B02 inputs under the home directory, checks section counts, Manning records, bank stations and the downstream boundary, and copies the B01 project path to the clipboard. Open that path in HEC-RAS and follow the steady-plan steps above.
+
+The generator now places Manning breakpoints at the bank stations. Earlier drafts used the channel midpoint for the second station. Generate fresh projects for this revision. Static checks passed for B01–B10 in a Python environment. They do not establish HEC-RAS compatibility or hydraulic agreement. No native computation has been run as part of these checks.
