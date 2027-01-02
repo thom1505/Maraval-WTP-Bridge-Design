@@ -1,0 +1,109 @@
+{
+  "B01": {
+    "sections": 121,
+    "regime": "Subcritical",
+    "finished_message": true,
+    "geometry_max_absolute_difference": 9.155273446026513e-07,
+    "flow_range_m3s": [
+      108.69396209716797,
+      108.69396209716797
+    ],
+    "max_derived_froude": 0.5090625304462727,
+    "metrics": {
+      "ws_m": {
+        "rmse": 0.0003655161051282987,
+        "mae": 0.00033863984912238087,
+        "bias": 0.00033028912272076757,
+        "max_absolute": 0.000468427825282447
+      },
+      "eg_m": {
+        "rmse": 0.0003431012701564499,
+        "mae": 0.0003228481666399112,
+        "bias": 0.00032210232270467055,
+        "max_absolute": 0.0004504686459352314
+      },
+      "velocity_ms": {
+        "rmse": 0.0004536396014346026,
+        "mae": 0.0004113453565607851,
+        "bias": -0.0003978168403901623,
+        "max_absolute": 0.0007296403455581135
+      },
+      "froude": {
+        "rmse": 0.00016565103201329263,
+        "mae": 0.0001502411060331157,
+        "bias": -0.00014537670051429266,
+        "max_absolute": 0.00026625155952608726
+      }
+    },
+    "worst_ws_station": 575,
+    "worst_ws_signed_m": 0.000468427825282447
+  },
+  "B02": {
+    "sections": 121,
+    "regime": "Subcritical",
+    "finished_message": true,
+    "geometry_max_absolute_difference": 9.155273446026513e-07,
+    "flow_range_m3s": [
+      108.69396209716797,
+      108.69396209716797
+    ],
+    "max_derived_froude": 0.9167061690822607,
+    "metrics": {
+      "ws_m": {
+        "rmse": 0.028644343338149657,
+        "mae": 0.019463363900407142,
+        "bias": 0.019248019033026288,
+        "max_absolute": 0.10085714852058825
+      },
+      "eg_m": {
+        "rmse": 0.02120650191380871,
+        "mae": 0.015173458298520655,
+        "bias": 0.01513976890521202,
+        "max_absolute": 0.040816098343393836
+      },
+      "velocity_ms": {
+        "rmse": 0.035075803947133485,
+        "mae": 0.019947599320498458,
+        "bias": -0.019461495631822544,
+        "max_absolute": 0.18715180499641004
+      },
+      "froude": {
+        "rmse": 0.012381001372066509,
+        "mae": 0.006865666535446547,
+        "bias": -0.006678186730078207,
+        "max_absolute": 0.06854785098565919
+      }
+    },
+    "worst_ws_station": 295,
+    "worst_ws_signed_m": 0.10085714852058825
+  },
+  "afflux_at_rs320": {
+    "river_station": 320,
+    "distance_from_upstream_m": 280,
+    "python_afflux_m": 0.49811501069425423,
+    "hecras_afflux_m": 0.5224199295043945,
+    "difference_m": 0.024304918810140297
+  },
+  "peak_upstream_afflux": {
+    "python": {
+      "river_station": 315,
+      "distance_from_upstream_m": 285,
+      "python_afflux_m": 0.5075944189937305,
+      "hecras_afflux_m": 0.5313420295715332,
+      "difference_m": 0.023747610577802725
+    },
+    "hecras": {
+      "river_station": 315,
+      "distance_from_upstream_m": 285,
+      "python_afflux_m": 0.5075944189937305,
+      "hecras_afflux_m": 0.5313420295715332,
+      "difference_m": 0.023747610577802725
+    }
+  },
+  "afflux_metrics": {
+    "rmse": 0.02835035164180717,
+    "mae": 0.019131327452647333,
+    "bias": 0.01891772991030552,
+    "max_absolute": 0.10047160453014481
+  }
+}

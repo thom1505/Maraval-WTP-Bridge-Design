@@ -251,13 +251,13 @@ footer{background:var(--deep);color:#c6d9dc;padding:1.8rem 0}footer a{color:#bce
 <a class="brand" href="#top" aria-label="Maraval bridge study home">
 <svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="11" fill="#103346"/><path d="M5 20h30M8 20v6m24-6v6M8 16c7-8 17-8 24 0M6 30c5-4 9 4 14 0s9 4 14 0" fill="none" stroke="#9ce2d0" stroke-width="2.2" stroke-linecap="round"/></svg>
 Maraval WTP Bridge</a>
-<nav class="desktop-nav" aria-label="Page sections"><a href="#r55-reconciliation">Levels</a><a href="#r54-profiles">Profiles</a><a href="#study-guide">Study guide</a><a href="#maps">Maps</a><a href="#basis">Design basis</a><a href="#results">Structure</a><a href="#progress">Progress</a><a href="#next">Next steps</a><a href="#code">Code</a></nav><details class="mobile-nav"><summary>Sections</summary><nav aria-label="Mobile page sections"><a href="#r55-reconciliation">Levels</a><a href="#r54-profiles">Profiles</a><a href="#study-guide">Study guide</a><a href="#maps">Maps</a><a href="#basis">Design basis</a><a href="#results">Structure</a><a href="#progress">Progress</a><a href="#next">Next steps</a><a href="#code">Code</a></nav></details>
+<nav class="desktop-nav" aria-label="Page sections"><a href="#latest-research">Latest</a><a href="#r55-reconciliation">Levels</a><a href="#r54-profiles">Profiles</a><a href="#study-guide">Study guide</a><a href="#maps">Maps</a><a href="#basis">Design basis</a><a href="#results">Structure</a><a href="#progress">Progress</a><a href="#next">Next steps</a><a href="#code">Code</a></nav><details class="mobile-nav"><summary>Sections</summary><nav aria-label="Mobile page sections"><a href="#latest-research">Latest</a><a href="#r55-reconciliation">Levels</a><a href="#r54-profiles">Profiles</a><a href="#study-guide">Study guide</a><a href="#maps">Maps</a><a href="#basis">Design basis</a><a href="#results">Structure</a><a href="#progress">Progress</a><a href="#next">Next steps</a><a href="#code">Code</a></nav></details>
 </div></header>
 <section class="hero" id="top"><div class="wrap hero-grid">
-<div><p class="eyebrow">Trinidad and Tobago Ã‚Â· Preliminary study</p>
+<div><p class="eyebrow">Trinidad and Tobago &middot; Preliminary study</p>
 <h1>Maraval WTP Access Bridge</h1>
 <p class="lead">How can the bridge maintain access to the Maraval Water Treatment Plant during high flows? Explore the catchment, trial bridge designs and the evidence still needed to assess the crossing.</p>
-<div class="actions"><a class="btn" href="#r55-reconciliation">Compare drawing levels Ã¢â€ â€™</a><a class="btn ghost" href="#r54-profiles">Satellite profiles</a></div>
+<div class="actions"><a class="btn" href="#r55-reconciliation">Compare drawing levels &rarr;</a><a class="btn ghost" href="#r54-profiles">Satellite profiles</a></div>
 </div>
 <figure class="hero-art">
 <svg viewBox="0 0 500 270" role="img" aria-label="Conceptual illustration of a bridge crossing a river, not a surveyed design">
@@ -276,10 +276,32 @@ Maraval WTP Bridge</a>
 <path d="M104 151v-14m78 5v-14m80 5v-14m80 4v-14m80 4v-14" stroke="#d4e5df" stroke-width="2"/>
 <path d="M104 137 422 102" stroke="#d4e5df" stroke-width="2"/>
 </svg>
-<figcaption>Concept illustration Ã‚Â· Dimensions and levels remain preliminary</figcaption>
+<figcaption>Concept illustration &middot; Dimensions and levels remain preliminary</figcaption>
 </figure>
 </div></section>
 <main id="main" class="wrap">
+<!-- MARAVAL-LATEST-RESEARCH -->
+<section id="latest-research" class="panel" aria-labelledby="latest-title">
+<p class="eyebrow">Latest research &nbsp; / &nbsp; R58F–R59A</p>
+<h2 id="latest-title">From model comparison to satellite checks</h2>
+<p class="sub">The Maraval study now links a synthetic hydraulic benchmark with checks of the satellite surface profiles. Together they clarify what the models reproduce and what still needs to be measured at the crossing.</p>
+<div class="grid">
+<article class="tile"><span class="label">R58F / Hydraulic comparison</span>
+<h3>Two HEC-RAS cases compared</h3>
+<p>Across 121 sections per case, the uniform control had a water-surface RMSE of 0.000366 m. The idealised 20 m restriction had an RMSE of 0.028644 m. Differences are HEC-RAS minus Python.</p>
+<a class="source" href="research/R58F/comparison/index.html">Read the comparison and data</a></article>
+<article class="tile"><span class="label">R59A / Satellite validation</span>
+<h3>Raster extraction reproduced</h3>
+<p>Checks covered 1,089 cell footprints and 2,044 station records with no station cell mismatches. The nominal 20 m crossing test intersects two GLO-30 cells.</p>
+<a class="source" href="research/R59A/index.html">Explore the satellite checks</a></article>
+<article class="tile"><span class="label">Next / Site evidence</span>
+<h3>Survey and flow data remain essential</h3>
+<p>The surface grid cannot establish the riverbed or bridge freeboard. Confirm survey datums, channel sections, structure levels and flow boundaries before building the site model.</p>
+<a class="source" href="research/R59A/README.md">Review the survey checklist</a></article>
+</div>
+<p><a href="research/R58F/comparison/Maraval-R58F-Hydraulic-Comparison.pdf">Download the hydraulic comparison PDF</a> &nbsp; &middot; &nbsp; <a href="research/R59A/validation.json">View satellite validation results</a></p>
+</section>
+
 <section id="r55-reconciliation" class="panel" aria-labelledby="r55-title">
 <p class="eyebrow">R55 &nbsp; / &nbsp; Drawing and satellite comparison</p>
 <h2 id="r55-title">Can one height adjustment reconcile the profiles?</h2>
@@ -1648,12 +1670,7 @@ style="max-width:100%;height:auto">
 
 </section>
 
-<!-- MARAVAL-R59A-WEB -->
-<section id="r59a-satellite" style="max-width:1100px;margin:30px auto;padding:25px;border:1px solid #dce3e8;border-radius:12px">
-<h2>R59A - Satellite Validation</h2>
-<p>Copernicus GLO-30 raster checks reproduce 2,044 station records and 18 crossing shift trials. The satellite surface cannot establish channel bed levels or bridge freeboard.</p>
-<p><a href="research/R59A/index.html">Open the satellite validation report</a></p>
-</section>
+
 </body></html>
 
 

@@ -3,34 +3,60 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Maraval WTP bridge research, satellite raster checks and the survey evidence needed for site-specific hydraulic modelling.">
 <title>Maraval R59A | Satellite validation</title>
 <style>
-body{font:17px/1.6 system-ui,sans-serif;color:#183042;background:#f4f7f8;margin:0}
-main{max-width:900px;margin:auto;padding:32px 20px}
-section{background:white;padding:22px 26px;margin:18px 0;border:1px solid #d6e1e6;border-radius:12px}
-h1,h2{line-height:1.2;color:#163a4b}a{color:#086580}table{border-collapse:collapse;width:100%}
-td,th{text-align:left;padding:9px;border-bottom:1px solid #d6e1e6}
+:root{--ink:#173447;--muted:#496271;--teal:#006b65;--line:#d5e0dc;--paper:#f3f6f4}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 system-ui,sans-serif}
+main,header .inner{width:min(960px,calc(100% - 36px));margin:auto}
+header{background:#103346;color:white;padding:24px 0 38px}
+header a{color:#bce8dd}header h1{font-size:clamp(2rem,5vw,3.4rem);line-height:1.12;letter-spacing:-.04em;margin:.5rem 0}
+header p{max-width:72ch;color:#d4e9e7}a{color:var(--teal);text-underline-offset:.18em}
+section{background:white;border:1px solid var(--line);border-radius:16px;padding:clamp(18px,4vw,30px);margin:18px 0}
+h2{line-height:1.25;margin-top:0}h3{line-height:1.3}.kicker{font-size:.78rem;text-transform:uppercase;letter-spacing:.12em;font-weight:700}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:10px}
+.stat{background:#e2f1eb;padding:15px;border-radius:10px}.stat strong{display:block;font-size:1.65rem;line-height:1.3}
+.note{border-left:4px solid #a76d1b;padding:10px 15px;background:#fff4df}
+footer{color:var(--muted);font-size:.9rem;padding:10px 0 30px}
 </style>
 </head>
-<body><main>
+<body>
+<header><div class="inner">
 <p><a href="../../index.html">Maraval research home</a></p>
-<h1>R59A · Satellite validation</h1>
-<p>Copernicus GLO-30 surface data and site survey requirements.</p>
-<section><h2>Raster consistency verified</h2>
-<table><tr><th>Check</th><th>Result</th></tr>
-<tr><td>Matching raster windows</td><td>1</td></tr>
-<tr><td>Cell footprints checked</td><td>1,089</td></tr>
-<tr><td>Station records checked</td><td>2,044</td></tr>
-<tr><td>Station cell mismatches</td><td>0</td></tr>
-<tr><td>Shift trials reproduced</td><td>18</td></tr></table>
-<p><a href="validation.json">Detailed validation results</a></p></section>
-<section><h2>Limits at the bridge</h2>
-<p>The nominal 20 m crossing test intersects two satellite cells with a 2.340 m surface difference. Illustrative shifts intersect one to three cells. These differences describe surface sampling and do not quantify uncertainty.</p>
-<p>The raster cannot establish bed levels, bridge freeboard or flood capacity. Survey control, channel sections and flow evidence remain necessary.</p></section>
-<section><h2>Continue the design</h2>
-<p>Collect surveyed sections, structure levels and flow boundary evidence. Reconcile vertical datums, then build and review the site-specific hydraulic model.</p>
-<p><a href="README.md">Methods and reproduction instructions</a> · <a href="survey_inputs.template.json">Survey input template</a> · <a href="check_survey_inputs.py">Input preflight</a></p>
+<div class="kicker">Maraval WTP / R59A</div>
+<h1>What the satellite data can confirm</h1>
+<p>The Copernicus GLO-30 surface profiles were checked against the source raster. The checks reproduce the published extraction and show why a site survey is still needed for bridge design.</p>
+</div></header>
+<main>
+<section><h2>Verified raster checks</h2>
+<div class="stats">
+<div class="stat"><strong>1,089</strong>Cell footprints checked</div>
+<div class="stat"><strong>2,044</strong>Station records checked</div>
+<div class="stat"><strong>0</strong>Station cell mismatches</div>
+<div class="stat"><strong>18</strong>Shift trials reproduced</div>
+</div>
+<p>The published local coordinates and elevations agree with the source within their rounding precision. This checks the extraction and calculations. Independent survey control remains unverified.</p>
+<p><a href="validation.json">Detailed validation results</a> &middot; <a href="README.md">Methods and reproduction</a></p>
 </section>
-<p><a href="https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM">Copernicus DEM</a> · <a href="https://doi.org/10.5270/ESA-c5d3d65">Source DOI</a></p>
-<p>Produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.</p>
+<section><h2>Why the crossing needs field evidence</h2>
+<p>The nominal 20 m crossing test intersects two raster cells whose surface values differ by 2.340 m. Illustrative shifts of the line intersect one to three cells. The difference reflects sampled surface values and does not measure vertical error.</p>
+<p class="note">GLO-30 represents the top reflective surface, which can include vegetation and structures. It cannot establish the riverbed, bridge low chord, flood capacity or a 1 m freeboard margin.</p>
+</section>
+<section><h2>How the hydraulic benchmark fits</h2>
+<p>R58F compared Python and HEC-RAS results for a synthetic uniform reach and an idealised restriction. The control agreed closely, while the restricted case showed larger differences. The comparison checks model behaviour under shared assumptions. It does not validate the real crossing.</p>
+<p><a href="../R58F/comparison/index.html">Read the hydraulic comparison and access its data</a></p>
+</section>
+<section><h2>Next steps for the site model</h2>
+<ol>
+<li>Confirm survey control, the horizontal coordinate system and the vertical benchmark. Document any datum transformation.</li>
+<li>Survey the riverbed, banks, floodplain, approaches and bridge levels. Confirm flow direction and section orientation.</li>
+<li>Establish design discharge and downstream boundary evidence, then build and review the surveyed hydraulic model.</li>
+<li>Check water levels, afflux, freeboard, blockage and scour with the appropriate engineering reviews.</li>
+</ol>
+<p><a href="survey_inputs.template.json">Survey input template</a> &middot; <a href="check_survey_inputs.py">Input preflight script</a></p>
+</section>
+<footer>
+<p><a href="https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM">Copernicus DEM</a> &middot; <a href="https://doi.org/10.5270/ESA-c5d3d65">Source DOI</a></p>
+<p>Produced using Copernicus WorldDEM-30 &copy; DLR e.V. 2010-2014 and &copy; Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.</p>
+</footer>
 </main></body></html>

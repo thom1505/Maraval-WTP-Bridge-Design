@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Maraval R58F | Hydraulic benchmark comparison</title>
+<style>
+body{margin:0;background:#f3f6f4;color:#173447;font:16px/1.6 system-ui,sans-serif}
+main{max-width:950px;margin:auto;padding:28px 20px}
+section{background:#fff;border:1px solid #d5e0dc;border-radius:16px;padding:22px;margin:16px 0}
+h1,h2{line-height:1.2}a{color:#006b65;text-underline-offset:.2em}
+table{border-collapse:collapse;width:100%}td,th{text-align:left;padding:9px;border-bottom:1px solid #d5e0dc}
+small{color:#496271}.scroll{overflow:auto}
+</style>
+</head>
+<body><main>
+<p><a href="../../../index.html">Maraval research home</a> &middot; <a href="../../R59A/index.html">Satellite validation</a></p>
+<small>Hydraulic research / R58F</small>
+<h1>Comparison of Python and HEC-RAS profiles</h1>
+<p>Two synthetic, subcritical steady-flow cases were compared across 121 matching sections each. B01 is a uniform control and B02 contains an idealised 20 m restriction.</p>
+<section><h2>Water-surface differences</h2>
+<div class="scroll"><table><thead><tr><th>Case</th><th>RMSE</th><th>Largest absolute difference</th></tr></thead>
+<tbody><tr><td>B01 control</td><td>0.000366 m</td><td>0.000468 m</td></tr>
+<tr><td>B02 restriction</td><td>0.028644 m</td><td>0.100857 m</td></tr></tbody></table></div>
+<p>At river station 320 m, the simulated afflux was 0.498115 m in Python and 0.522420 m in HEC-RAS. Afflux here is the difference between the two cases at the same station.</p>
+</section>
+<section><h2>Interpretation</h2>
+<p>The uniform control agrees closely. Differences grow near the restriction. Exploratory changes to the friction and transition-loss formulation reduced the discrepancy, but the precise cause has not been established. Retain the original plans and test settings separately.</p>
+<p>These are synthetic model comparisons. They do not establish actual flood levels, bridge capacity or field calibration.</p></section>
+<section><h2>Reports and data</h2>
+<ul>
+<li><a href="Maraval-R58F-Hydraulic-Comparison.pdf">Three-page comparison report (PDF)</a></li>
+<li><a href="data/metrics.json">Summary metrics</a></li>
+<li><a href="data/section_comparison.csv">Section-by-section results</a></li>
+<li><a href="data/afflux_comparison.csv">Afflux comparison</a></li>
+<li><a href="data/sensitivity_metrics.csv">Sensitivity results</a></li>
+<li><a href="README.md">Methods and reproduction instructions</a></li>
+</ul></section>
+</main></body></html>
