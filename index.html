@@ -251,7 +251,7 @@ footer{background:var(--deep);color:#c6d9dc;padding:1.8rem 0}footer a{color:#bce
 <a class="brand" href="#top" aria-label="Maraval bridge study home">
 <svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="11" fill="#103346"/><path d="M5 20h30M8 20v6m24-6v6M8 16c7-8 17-8 24 0M6 30c5-4 9 4 14 0s9 4 14 0" fill="none" stroke="#9ce2d0" stroke-width="2.2" stroke-linecap="round"/></svg>
 Maraval WTP Bridge</a>
-<nav class="desktop-nav" aria-label="Page sections"><a href="#latest-research">Latest</a><a href="#r55-reconciliation">Levels</a><a href="#r54-profiles">Profiles</a><a href="#latest-research">R62 research</a><a href="#r61-research">R61 research</a><a href="#study-guide">Study guide</a><a href="#maps">Maps</a><a href="#basis">Design basis</a><a href="#results">Structure</a><a href="#progress">Progress</a><a href="#next">Next steps</a><a href="#code">Code</a></nav><details class="mobile-nav"><summary>Sections</summary><nav aria-label="Mobile page sections"><a href="#latest-research">Latest</a><a href="#r55-reconciliation">Levels</a><a href="#r54-profiles">Profiles</a><a href="#latest-research">R62 research</a><a href="#r61-research">R61 research</a><a href="#study-guide">Study guide</a><a href="#maps">Maps</a><a href="#basis">Design basis</a><a href="#results">Structure</a><a href="#progress">Progress</a><a href="#next">Next steps</a><a href="#code">Code</a></nav></details>
+<nav class="desktop-nav" aria-label="Page sections"><a href="#r63-audit">Latest</a><a href="#r55-reconciliation">Levels</a><a href="#r54-profiles">Profiles</a><a href="#latest-research">R62 research</a><a href="#r61-research">R61 research</a><a href="#study-guide">Study guide</a><a href="#maps">Maps</a><a href="#basis">Design basis</a><a href="#results">Structure</a><a href="#progress">Progress</a><a href="#next">Next steps</a><a href="#code">Code</a></nav><details class="mobile-nav"><summary>Sections</summary><nav aria-label="Mobile page sections"><a href="#r63-audit">Latest</a><a href="#r55-reconciliation">Levels</a><a href="#r54-profiles">Profiles</a><a href="#latest-research">R62 research</a><a href="#r61-research">R61 research</a><a href="#study-guide">Study guide</a><a href="#maps">Maps</a><a href="#basis">Design basis</a><a href="#results">Structure</a><a href="#progress">Progress</a><a href="#next">Next steps</a><a href="#code">Code</a></nav></details>
 </div></header>
 <section class="hero" id="top"><div class="wrap hero-grid">
 <div><p class="eyebrow">Trinidad and Tobago &middot; Preliminary study</p>
@@ -293,6 +293,26 @@ h1,h2,h3{font-family:Georgia,"Times New Roman",serif}
 #latest-research .r62-links a:first-child{background:var(--teal);color:white}
 @media(max-width:720px){#latest-research .r62-feature{grid-template-columns:1fr}}
 </style>
+<style>
+#r63-audit .r63-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:center}
+#r63-audit img{width:100%;max-width:400px;display:block;margin:auto}
+#r63-audit .r63-links{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0}
+#r63-audit .r63-links a{border:1px solid #08766f;padding:8px 12px;border-radius:6px;font-weight:650;text-decoration:none}
+@media(max-width:720px){#r63-audit .r63-grid{grid-template-columns:1fr}}
+</style>
+<section id="r63-audit" class="panel" aria-labelledby="r63-title">
+<p class="eyebrow">Research update · R63</p>
+<h2 id="r63-title">Local hydraulic energy closure</h2>
+<p class="sub">A section-by-section audit of the B01 and B02 schematic HEC-RAS profiles.</p>
+<div class="r63-grid">
+<div><h3>Where the methods diverge</h3>
+<p>In B02, average conveyance produced a mean absolute residual of 0.122 mm, compared with 0.247 mm for arithmetic averaging. Differences concentrate near the restricted reach.</p>
+<div class="r63-links"><a href="research/R63-native-audit/index.html">Explore R63</a><a href="research/R63-native-audit/Maraval-R63-Journal-Draft.docx">Word manuscript</a><a href="research/R63-native-audit/README.md">Methods and data</a></div>
+</div>
+<figure><img src="research/R63-native-audit/figures/B02_residuals.svg" alt="Local and cumulative B02 energy residuals for four friction rules"><figcaption>Local and cumulative residuals. Shading identifies stations 290–310 m.</figcaption></figure>
+</div>
+<div class="notice"><strong>Scope</strong> · The audit uses station differences as length proxies and assumed transition coefficients. It does not identify HEC-RAS internals or establish site safety.</div>
+</section>
 <section id="latest-research" class="panel" aria-labelledby="latest-title">
 <p class="eyebrow">Research update &nbsp; / &nbsp; R62</p>
 <h2 id="latest-title">Hydraulic threshold prediction</h2>

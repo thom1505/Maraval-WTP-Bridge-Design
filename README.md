@@ -8,7 +8,11 @@ modelling, hydraulic screening and structural load assessment. The aim is to
 identify the evidence needed to select and verify a crossing that can support
 reliable plant access during flooding.
 
-**Current research update** — [R62 manuscript and experiments](research/R62/index.html) · [Methods and data](research/R62/README.md) · [Editable manuscript](research/R62/Maraval-Hydraulic-Threshold-Extended-IEEE.docx) · [Interactive landing page](https://thom1505.github.io/Maraval-WTP-Bridge-Design/#latest-research)
+**Current research update** — [R63 native energy audit](research/R63-native-audit/index.html) · [Editable R63 manuscript](research/R63-native-audit/Maraval-R63-Journal-Draft.docx) · [R63 methods and data](research/R63-native-audit/README.md)
+
+R63 maps local and cumulative energy residuals in two schematic profiles. Its loss assumptions and station-length proxies limit interpretation.
+
+**R62 research** — [R62 manuscript and experiments](research/R62/index.html) · [Methods and data](research/R62/README.md) · [Editable manuscript](research/R62/Maraval-Hydraulic-Threshold-Extended-IEEE.docx) · [Interactive landing page](https://thom1505.github.io/Maraval-WTP-Bridge-Design/#latest-research)
 
 R62 adds an analytical grid-resolution audit and a synthetic trapezoidal-opening experiment with three random seeds. The results remain idealised and do not establish site-specific bridge adequacy.
 

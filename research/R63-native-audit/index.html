@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>R63 Native Energy Audit | Maraval Research</title>
+<meta name="description" content="Local and cumulative energy-balance diagnostics for two schematic Maraval hydraulic profiles.">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f6f4;color:#173447;font:16px/1.6 system-ui,Segoe UI,sans-serif}
+header{background:#103346;color:white;padding:18px max(24px,calc((100vw - 1000px)/2))}
+header a{color:white}main{max-width:1048px;margin:auto;padding:32px 24px 60px}
+h1,h2{font-family:Georgia,serif;line-height:1.18}h1{font-size:clamp(2.1rem,5vw,3.5rem);margin:8px 0 16px}
+h2{font-size:1.7rem}.eyebrow{color:#08766f;font-weight:750;letter-spacing:.12em;font-size:.8rem;text-transform:uppercase}
+section,figure{background:white;border:1px solid #d5e0dc;border-radius:14px;padding:24px;margin:22px 0}
+a{color:#076b65;text-underline-offset:.18em}a:focus-visible{outline:3px solid #b66c22}
+img{display:block;width:min(100%,560px);height:auto;margin:auto}figcaption{margin-top:16px;color:#496271}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+th,td{text-align:left;padding:9px;border-bottom:1px solid #d5e0dc}th{font-size:.9rem}
+.links{display:flex;gap:14px;flex-wrap:wrap}.note{border-left:4px solid #08766f;padding-left:14px}
+</style>
+</head>
+<body>
+<header><a href="../../index.html">Maraval WTP Bridge</a> / R63 research</header>
+<main>
+<p class="eyebrow">Hydraulic research · R63</p>
+<h1>Local energy closure in schematic profiles</h1>
+<p>Compare four friction averaging rules using adjacent sections in the published B01 and B02 HEC-RAS output snapshot.</p>
+<figure>
+<img src="figures/B02_residuals.svg" alt="B02 local and cumulative signed energy residuals for four friction methods. Differences concentrate near stations 290 to 310 metres.">
+<figcaption>B02 local residuals (a) and cumulative signed residuals (b). Shading marks stations 290–310 m. River-station differences approximate reach lengths. <a href="figures/B02_residuals.pdf">Vector PDF</a> · <a href="figures/B02_residuals.svg">SVG</a></figcaption>
+</figure>
+<section>
+<h2>Mean absolute residual</h2>
+<table><thead><tr><th>Friction rule</th><th>B01 (mm)</th><th>B02 (mm)</th></tr></thead>
+<tbody>
+<tr><td>Arithmetic</td><td>0.0112</td><td>0.2472</td></tr>
+<tr><td>Geometric</td><td>0.0112</td><td>0.1585</td></tr>
+<tr><td>Harmonic</td><td>0.0112</td><td>0.1465</td></tr>
+<tr><td>Average conveyance</td><td>0.0112</td><td>0.1220</td></tr>
+</tbody></table>
+<p class="note">Each case contains 120 adjacent-section edges. The reconstruction assumes transition coefficients of 0.3 and 0.5. Agreement depends on these assumptions and the station-length proxy. The results do not establish the internal HEC-RAS formulation or site safety.</p>
+</section>
+<section>
+<h2>Research materials</h2>
+<div class="links"><a href="Maraval-R63-Journal-Draft.docx">Editable journal draft</a><a href="README.md">Methods and reproduction</a><a href="results/edges.csv">Edge data</a><a href="results/summary.csv">Summary data</a><a href="../R62/index.html">R62 study</a></div>
+</section>
+</main>
+</body>
+</html>
