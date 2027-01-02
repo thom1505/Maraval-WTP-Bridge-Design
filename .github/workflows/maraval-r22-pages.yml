@@ -4,39 +4,11 @@ on:
     branches: ["main"]
     paths:
       - "index.html"
+      - "research/**"
+      - "tools/check_site_encoding.py"
       - "03_GIS_Mapping/**"
       - "revisions/**"
       - "01_Project_Information/*.csv"
-      - "research/R22/**"
-      - "research/R23/**"
-      - "research/R24/**"
-      - "research/R25/**"
-      - "research/R26/**"
-      - "research/R27/**"
-      - "research/R28/**"
-      - "research/R29/**"
-      - "research/R30/**"
-      - "research/R31/**"
-      - "research/R32/**"
-      - "research/R33/**"
-      - "research/R34/**"
-      - "research/R35/**"
-      - "research/R36/**"
-      - "research/R37/**"
-      - "research/R38/**"
-      - "research/R39/**"
-      - "research/R40/**"
-      - "research/R41/**"
-      - "research/R42/**"
-      - "research/R43/**"
-      - "research/R44/**"
-      - "research/R45/**"
-      - "research/R46/**"
-      - "research/R47/**"
-      - "research/R48/**"
-      - "research/R49/**"
-      - "research/R50/**"
-      - "research/R51/**"
       - ".github/workflows/maraval-r22-pages.yml"
       - ".github/workflows/maraval-r20-pages.yml"
       - ".github/workflows/maraval-r21-pages.yml"
@@ -56,6 +28,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/configure-pages@v5
+      - name: Check text encoding
+        run: python3 tools/check_site_encoding.py
       - name: Prepare site
         run: |
           mkdir -p _site/research
@@ -63,36 +37,7 @@ jobs:
           cp -R 03_GIS_Mapping _site/
           find revisions -type f -name '*.csv' -exec cp --parents -t _site {} +
           cp --parents 01_Project_Information/Design_Parameters.csv _site/
-          cp -R research/R22 _site/research/
-          cp -R research/R23 _site/research/
-          cp -R research/R24 _site/research/
-          cp -R research/R25 _site/research/
-          cp -R research/R26 _site/research/
-          cp -R research/R27 _site/research/
-          cp -R research/R28 _site/research/
-          cp -R research/R29 _site/research/
-          cp -R research/R30 _site/research/
-          cp -R research/R31 _site/research/
-          cp -R research/R32 _site/research/
-          cp -R research/R33 _site/research/
-          cp -R research/R34 _site/research/
-          cp -R research/R35 _site/research/
-          cp -R research/R36 _site/research/
-          cp -R research/R37 _site/research/
-          cp -R research/R38 _site/research/
-          cp -R research/R39 _site/research/
-          cp -R research/R40 _site/research/
-          cp -R research/R41 _site/research/
-          cp -R research/R42 _site/research/
-          cp -R research/R43 _site/research/
-          cp -R research/R44 _site/research/
-          cp -R research/R45 _site/research/
-          cp -R research/R46 _site/research/
-          cp -R research/R47 _site/research/
-          cp -R research/R48 _site/research/
-          cp -R research/R49 _site/research/
-          cp -R research/R50 _site/research/
-          cp -R research/R51 _site/research/
+          cp -R research/R* _site/research/
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
