@@ -1,0 +1,8 @@
+source,locator,evidence,use,limitation
+Phillip et al 2008,Table 1 and Figure 2,Water quality sampling counts and land use maps,Catchment context,No measured flood stage or discharge
+Martin Ellis Delpesh 2016,Abstract p 32,Survey of 119 Maraval residents,Hazard context,Uploaded file is first page only
+Khan and Cooper 2014,Conference abstracts p 38,June 2011 flood and hydraulic mitigation at Princess Elizabeth Centre,Historical event context,Abstract only and different site
+Ministry of Works and Transport 2023,PDF pp 79-80,Reports DHI assessment and monitoring recommendations,Prior work and data requests,Original DHI model not obtained
+R53 repository,README and scripts,Simulated flow scenarios and analytical energy margins,PyCaret training and testing,No field observations
+R58C repository,Python reference profiles and cases,Schematic steady profiles,Comparison reference,Arbitrary relative datum
+R58F supplied archive,B01 and B02 plan HDF,Native computed schematic profiles,Model-to-model comparison,Two correlated profiles and no field validation
