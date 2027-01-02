@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Maraval R59A | Satellite validation</title>
+<style>
+body{font:17px/1.6 system-ui,sans-serif;color:#183042;background:#f4f7f8;margin:0}
+main{max-width:900px;margin:auto;padding:32px 20px}
+section{background:white;padding:22px 26px;margin:18px 0;border:1px solid #d6e1e6;border-radius:12px}
+h1,h2{line-height:1.2;color:#163a4b}a{color:#086580}table{border-collapse:collapse;width:100%}
+td,th{text-align:left;padding:9px;border-bottom:1px solid #d6e1e6}
+</style>
+</head>
+<body><main>
+<p><a href="../../index.html">Maraval research home</a></p>
+<h1>R59A · Satellite validation</h1>
+<p>Copernicus GLO-30 surface data and site survey requirements.</p>
+<section><h2>Raster consistency verified</h2>
+<table><tr><th>Check</th><th>Result</th></tr>
+<tr><td>Matching raster windows</td><td>1</td></tr>
+<tr><td>Cell footprints checked</td><td>1,089</td></tr>
+<tr><td>Station records checked</td><td>2,044</td></tr>
+<tr><td>Station cell mismatches</td><td>0</td></tr>
+<tr><td>Shift trials reproduced</td><td>18</td></tr></table>
+<p><a href="validation.json">Detailed validation results</a></p></section>
+<section><h2>Limits at the bridge</h2>
+<p>The nominal 20 m crossing test intersects two satellite cells with a 2.340 m surface difference. Illustrative shifts intersect one to three cells. These differences describe surface sampling and do not quantify uncertainty.</p>
+<p>The raster cannot establish bed levels, bridge freeboard or flood capacity. Survey control, channel sections and flow evidence remain necessary.</p></section>
+<section><h2>Continue the design</h2>
+<p>Collect surveyed sections, structure levels and flow boundary evidence. Reconcile vertical datums, then build and review the site-specific hydraulic model.</p>
+<p><a href="README.md">Methods and reproduction instructions</a> · <a href="survey_inputs.template.json">Survey input template</a> · <a href="check_survey_inputs.py">Input preflight</a></p>
+</section>
+<p><a href="https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM">Copernicus DEM</a> · <a href="https://doi.org/10.5270/ESA-c5d3d65">Source DOI</a></p>
+<p>Produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.</p>
+</main></body></html>

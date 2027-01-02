@@ -1,0 +1,27 @@
+{
+  "units": "SI",
+  "control": {
+    "horizontal_crs": "",
+    "vertical_datum": "",
+    "benchmark_id": "",
+    "benchmark_elevation_m": null,
+    "survey_reference": ""
+  },
+  "flow": {
+    "discharge_m3s": null,
+    "discharge_source": "",
+    "boundary_type": "",
+    "downstream_stage_m": null,
+    "stage_vertical_datum": "",
+    "energy_slope": null,
+    "slope_source": "",
+    "boundary_source": ""
+  },
+  "structure": {
+    "clear_opening_m": null,
+    "low_chord_elevation_m": null,
+    "vertical_datum": "",
+    "survey_reference": ""
+  },
+  "sections": []
+}
