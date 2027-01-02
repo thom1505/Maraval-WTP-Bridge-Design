@@ -251,7 +251,7 @@ footer{background:var(--deep);color:#c6d9dc;padding:1.8rem 0}footer a{color:#bce
 <a class="brand" href="#top" aria-label="Maraval bridge study home">
 <svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="11" fill="#103346"/><path d="M5 20h30M8 20v6m24-6v6M8 16c7-8 17-8 24 0M6 30c5-4 9 4 14 0s9 4 14 0" fill="none" stroke="#9ce2d0" stroke-width="2.2" stroke-linecap="round"/></svg>
 Maraval WTP Bridge</a>
-<nav class="desktop-nav" aria-label="Page sections"><a href="#latest-research">Latest</a><a href="#r55-reconciliation">Levels</a><a href="#r54-profiles">Profiles</a><a href="#r61-research">R61 research</a><a href="#study-guide">Study guide</a><a href="#maps">Maps</a><a href="#basis">Design basis</a><a href="#results">Structure</a><a href="#progress">Progress</a><a href="#next">Next steps</a><a href="#code">Code</a></nav><details class="mobile-nav"><summary>Sections</summary><nav aria-label="Mobile page sections"><a href="#latest-research">Latest</a><a href="#r55-reconciliation">Levels</a><a href="#r54-profiles">Profiles</a><a href="#r61-research">R61 research</a><a href="#study-guide">Study guide</a><a href="#maps">Maps</a><a href="#basis">Design basis</a><a href="#results">Structure</a><a href="#progress">Progress</a><a href="#next">Next steps</a><a href="#code">Code</a></nav></details>
+<nav class="desktop-nav" aria-label="Page sections"><a href="#latest-research">Latest</a><a href="#r55-reconciliation">Levels</a><a href="#r54-profiles">Profiles</a><a href="#latest-research">R62 research</a><a href="#r61-research">R61 research</a><a href="#study-guide">Study guide</a><a href="#maps">Maps</a><a href="#basis">Design basis</a><a href="#results">Structure</a><a href="#progress">Progress</a><a href="#next">Next steps</a><a href="#code">Code</a></nav><details class="mobile-nav"><summary>Sections</summary><nav aria-label="Mobile page sections"><a href="#latest-research">Latest</a><a href="#r55-reconciliation">Levels</a><a href="#r54-profiles">Profiles</a><a href="#latest-research">R62 research</a><a href="#r61-research">R61 research</a><a href="#study-guide">Study guide</a><a href="#maps">Maps</a><a href="#basis">Design basis</a><a href="#results">Structure</a><a href="#progress">Progress</a><a href="#next">Next steps</a><a href="#code">Code</a></nav></details>
 </div></header>
 <section class="hero" id="top"><div class="wrap hero-grid">
 <div><p class="eyebrow">Trinidad and Tobago &middot; Preliminary study</p>
@@ -281,25 +281,34 @@ Maraval WTP Bridge</a>
 </div></section>
 <main id="main" class="wrap">
 <!-- MARAVAL-LATEST-RESEARCH -->
+<style>
+/* Scholarly typography and research summary */
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif}
+#latest-research .r62-feature{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:1.4rem;align-items:center;margin:1.3rem 0}
+#latest-research .r62-feature figure{margin:0;padding:.85rem;border:1px solid var(--line);border-radius:14px;background:#fff}
+#latest-research .r62-feature img{display:block;width:100%;height:auto}
+#latest-research .r62-feature figcaption{font-size:.83rem;color:var(--muted);padding:.5rem .25rem 0}
+#latest-research .r62-links{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1rem}
+#latest-research .r62-links a{border:1px solid var(--teal);border-radius:8px;padding:.55rem .85rem;text-decoration:none;font-weight:700}
+#latest-research .r62-links a:first-child{background:var(--teal);color:white}
+@media(max-width:720px){#latest-research .r62-feature{grid-template-columns:1fr}}
+</style>
 <section id="latest-research" class="panel" aria-labelledby="latest-title">
-<p class="eyebrow">Latest research &nbsp; / &nbsp; R58F–R59A</p>
-<h2 id="latest-title">From model comparison to satellite checks</h2>
-<p class="sub">The Maraval study now links a synthetic hydraulic benchmark with checks of the satellite surface profiles. Together they clarify what the models reproduce and what still needs to be measured at the crossing.</p>
-<div class="grid">
-<article class="tile"><span class="label">R58F / Hydraulic comparison</span>
-<h3>Two HEC-RAS cases compared</h3>
-<p>Across 121 sections per case, the uniform control had a water-surface RMSE of 0.000366 m. The idealised 20 m restriction had an RMSE of 0.028644 m. Differences are HEC-RAS minus Python.</p>
-<a class="source" href="research/R58F/comparison/index.html">Read the comparison and data</a></article>
-<article class="tile"><span class="label">R59A / Satellite validation</span>
-<h3>Raster extraction reproduced</h3>
-<p>Checks covered 1,089 cell footprints and 2,044 station records with no station cell mismatches. The nominal 20 m crossing test intersects two GLO-30 cells.</p>
-<a class="source" href="research/R59A/index.html">Explore the satellite checks</a></article>
-<article class="tile"><span class="label">Next / Site evidence</span>
-<h3>Survey and flow data remain essential</h3>
-<p>The surface grid cannot establish the riverbed or bridge freeboard. Confirm survey datums, channel sections, structure levels and flow boundaries before building the site model.</p>
-<a class="source" href="research/R59A/README.md">Review the survey checklist</a></article>
+<p class="eyebrow">Research update &nbsp; / &nbsp; R62</p>
+<h2 id="latest-title">Hydraulic threshold prediction</h2>
+<p class="sub">A comparative study of machine learning and physics-based methods, with a new test of trapezoidal openings and an audit of numerical search resolution.</p>
+<div class="r62-feature">
+<div><h3>What the experiments show</h3>
+<p>Across 12 held-out synthetic flow groups, the tested tree models became less accurate as opening side slopes moved beyond the training range. Rounding the analytical rectangular threshold to the search grid explained much of the earlier adaptive error.</p>
+<div class="r62-links"><a href="research/R62/index.html">Explore R62 research</a><a href="research/R62/Maraval-Hydraulic-Threshold-Extended-IEEE.docx">Editable manuscript</a><a href="research/R62/README.md">Methods and data</a></div></div>
+<figure><img src="research/R62/figures/Fig07_geometry.png" alt="Threshold prediction errors for trapezoidal side slopes with and without geometry as a model input"><figcaption>Threshold error across test side slopes. Tree results show the mean and range across three seeds.</figcaption></figure>
 </div>
-<p><a href="research/R58F/comparison/Maraval-R58F-Hydraulic-Comparison.pdf">Download the hydraulic comparison PDF</a> &nbsp; &middot; &nbsp; <a href="research/R59A/validation.json">View satellite validation results</a></p>
+<div class="notice"><strong>Research scope</strong> · These are idealised, lossless tests. Satellite surfaces and schematic HEC-RAS comparisons do not establish surveyed riverbed levels, flood stages or bridge freeboard.</div>
+<div class="grid" style="margin-top:1.2rem">
+<article class="tile"><span class="label">R62 / Methods</span><h3>Reproduce the experiments</h3><p>Review the code, numerical checks and grouped test results.</p><a class="source" href="research/R62/README.md">Open the reproduction guide</a></article>
+<article class="tile"><span class="label">R61 / Maps</span><h3>Explore the corridor</h3><p>Review the approximate river and road traces and the crossing raster cells.</p><a class="source" href="research/R61/index.html">Open the maps and figures</a></article>
+<article class="tile"><span class="label">Survey / Next steps</span><h3>Confirm site conditions</h3><p>Survey sections north and south of the bridge and confirm levels, flows and boundary conditions.</p><a class="source" href="research/R55/field_request.md">Review the survey records request</a></article>
+</div>
 </section>
 
 <section id="r55-reconciliation" class="panel" aria-labelledby="r55-title">

@@ -8,7 +8,11 @@ modelling, hydraulic screening and structural load assessment. The aim is to
 identify the evidence needed to select and verify a crossing that can support
 reliable plant access during flooding.
 
-**Current checkpoint** — [R55 drawing and satellite comparison](research/R55/README.md) · [Interactive comparison](https://thom1505.github.io/Maraval-WTP-Bridge-Design/#r55-reconciliation)
+**Current research update** — [R62 manuscript and experiments](research/R62/index.html) · [Methods and data](research/R62/README.md) · [Editable manuscript](research/R62/Maraval-Hydraulic-Threshold-Extended-IEEE.docx) · [Interactive landing page](https://thom1505.github.io/Maraval-WTP-Bridge-Design/#latest-research)
+
+R62 adds an analytical grid-resolution audit and a synthetic trapezoidal-opening experiment with three random seeds. The results remain idealised and do not establish site-specific bridge adequacy.
+
+**Survey checkpoint** — [R55 drawing and satellite comparison](research/R55/README.md) · [Interactive comparison](https://thom1505.github.io/Maraval-WTP-Bridge-Design/#r55-reconciliation)
 
 The original PDF contains 25 printed levels. Four overlapping or obscured
 readings are now legible and await point identification. The 21 earlier
